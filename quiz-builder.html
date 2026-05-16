@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Quiz Builder - Tạo đề trắc nghiệm từ PDF</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="quiz-builder.css">
+</head>
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">PDF Quiz Builder</p>
+      <h1>Tạo đề trắc nghiệm từ PDF</h1>
+      <p class="subtitle">Tải lên tài liệu PDF, để AI tạo câu hỏi trắc nghiệm, sau đó chỉnh sửa và làm bài ngay.</p>
+    </header>
+
+    <!-- WIZARD STEPS INDICATOR -->
+    <div class="wizard-steps" id="wizard-steps">
+      <span class="wizard-step active" data-step="0"><span class="step-num">1</span> Tải PDF</span>
+      <span class="wizard-step-connector"></span>
+      <span class="wizard-step" data-step="1"><span class="step-num">2</span> Cấu hình</span>
+      <span class="wizard-step-connector"></span>
+      <span class="wizard-step" data-step="2"><span class="step-num">3</span> Tạo câu hỏi</span>
+      <span class="wizard-step-connector"></span>
+      <span class="wizard-step" data-step="3"><span class="step-num">4</span> Chỉnh sửa</span>
+    </div>
+
+    <!-- STEP 0: UPLOAD -->
+    <section class="panel wizard-content active" id="step-0">
+      <div class="panel-head">
+        <h2>Bước 1: Tải lên tài liệu PDF</h2>
+        <p>Chọn file PDF từ máy tính của bạn. Hỗ trợ tối đa 20MB.</p>
+      </div>
+      <div class="upload-zone" id="upload-zone">
+        <span class="upload-icon">📄</span>
+        <p class="upload-text">Kéo thả file PDF vào đây</p>
+        <p class="upload-hint">hoặc nhấp để chọn file</p>
+        <input type="file" id="pdf-input" accept=".pdf">
+        <div class="file-info" id="file-info" style="display: none;">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-size" id="file-size"></span>
+        </div>
+      </div>
+      <div class="action-row end">
+        <button class="btn btn-ghost" onclick="window.location.href='index.html'">← Quay lại</button>
+        <button class="btn btn-primary" id="upload-next-btn" disabled>Tiếp theo →</button>
+      </div>
+    </section>
+
+    <!-- STEP 1: CONFIGURE -->
+    <section class="panel wizard-content" id="step-1">
+      <div class="panel-head">
+        <h2>Bước 2: Cấu hình đề</h2>
+        <p>Tùy chỉnh số lượng, loại câu hỏi và các tham số cho đề trắc nghiệm.</p>
+      </div>
+      <div class="config-grid">
+        <div class="config-field">
+          <label for="q-count">Số lượng câu hỏi</label>
+          <input type="number" id="q-count" min="5" max="50" value="10">
+        </div>
+        <div class="config-field">
+          <label for="q-difficulty">Độ khó</label>
+          <select id="q-difficulty">
+            <option value="mixed">Hỗn hợp</option>
+            <option value="easy">Dễ</option>
+            <option value="medium">Trung bình</option>
+            <option value="hard">Khó</option>
+          </select>
+        </div>
+        <div class="config-field">
+          <label for="q-language">Ngôn ngữ</label>
+          <select id="q-language">
+            <option value="auto">Tự động</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+        <div class="config-field">
+          <label for="q-pages">Khoảng trang (VD: 1-20)</label>
+          <input type="text" id="q-pages" placeholder="Để trống = tất cả">
+        </div>
+        <div class="config-field full-width">
+          <label>Loại câu hỏi</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" id="type-mcq" checked> Trắc nghiệm</label>
+            <label><input type="checkbox" id="type-truefalse" checked> Đúng/Sai</label>
+            <label><input type="checkbox" id="type-fillblank" checked> Điền khuyết</label>
+          </div>
+        </div>
+        <div class="config-field full-width">
+          <label for="q-context">Hướng dẫn thêm (tùy chọn)</label>
+          <textarea id="q-context" placeholder="VD: Tập trung vào chương tuần hoàn, ưu tiên câu hỏi về cấu trúc tim..."></textarea>
+        </div>
+      </div>
+      <div class="action-row between">
+        <button class="btn btn-ghost" id="config-back-btn">← Quay lại</button>
+        <button class="btn btn-primary" id="config-generate-btn">Tạo câu hỏi →</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: GENERATING -->
+    <section class="panel wizard-content" id="step-2">
+      <div class="loading-container">
+        <div class="spinner"></div>
+        <p class="loading-text" id="loading-text">Đang tạo câu hỏi...</p>
+        <p class="loading-hint" id="loading-hint">AI đang phân tích nội dung PDF và tạo câu hỏi trắc nghiệm</p>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill"></div>
+        </div>
+      </div>
+      <div class="action-row center">
+        <button class="btn btn-secondary" id="generate-cancel-btn">Hủy</button>
+      </div>
+    </section>
+
+    <!-- STEP 3: EDITOR -->
+    <section class="panel wizard-content" id="step-3">
+      <div class="panel-head">
+        <h2>Bước 4: Chỉnh sửa câu hỏi</h2>
+        <p>Nhấp vào câu hỏi bên trái để chỉnh sửa chi tiết. Mọi thay đổi được tự động lưu.</p>
+      </div>
+
+      <div class="builder-toolbar" id="builder-toolbar">
+        <button class="btn btn-sm btn-secondary" id="add-question-btn">+ Thêm câu hỏi</button>
+        <button class="btn btn-sm btn-secondary" id="regenerate-all-btn">🔄 Tạo lại tất cả</button>
+        <button class="btn btn-sm btn-secondary" id="download-json-btn">⬇ Tải JSON</button>
+        <button class="btn btn-sm btn-success" id="take-quiz-btn">▶ Làm bài ngay</button>
+      </div>
+
+      <div class="editor-layout">
+        <div class="editor-preview">
+          <div class="editor-preview-header">Danh sách câu hỏi (<span id="q-count-display">0</span>)</div>
+          <div class="editor-preview-list" id="preview-list">
+            <div class="editor-detail-empty">
+              <span class="empty-icon">📋</span>
+              <p>Chưa có câu hỏi nào. Hãy tạo câu hỏi từ PDF trước.</p>
+            </div>
+          </div>
+        </div>
+        <div class="editor-detail" id="editor-detail">
+          <div class="editor-detail-empty" id="detail-empty-state">
+            <span class="empty-icon">👆</span>
+            <p>Chọn một câu hỏi từ danh sách bên trái để chỉnh sửa</p>
+          </div>
+          <div id="detail-form" style="display: none;"></div>
+        </div>
+      </div>
+
+      <div class="action-row between">
+        <button class="btn btn-ghost" id="editor-back-btn">← Quay lại cấu hình</button>
+        <button class="btn btn-success" id="editor-take-quiz-btn">▶ Làm bài ngay</button>
+      </div>
+    </section>
+
+    <!-- SAVED QUIZZES LIST -->
+    <section class="panel" id="saved-quizzes-panel">
+      <div class="panel-head">
+        <h2>Bộ đề đã tạo</h2>
+        <p>Các đề trắc nghiệm đã được lưu trên trình duyệt của bạn.</p>
+      </div>
+      <div id="saved-quiz-list" class="quiz-list">
+        <p class="empty-state" style="color: var(--muted); text-align: center; padding: 20px; font-style: italic;">Chưa có bộ đề nào. Tạo bộ đề đầu tiên bằng cách tải lên PDF!</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div id="app-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3 id="modal-title"></h3>
+      <p id="modal-message"></p>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="btn btn-secondary">Hủy</button>
+        <button id="modal-confirm-btn" class="btn btn-primary">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="quiz-builder.js"></script>
+</body>
+</html>

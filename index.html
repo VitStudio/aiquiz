@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc Nghiệm Sinh Lý 2</title>
+
+  <!-- Tích hợp Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <main class="app-shell home-shell">
+    <header class="app-header">
+      <p class="eyebrow">Ngân Hàng Ôn Tập</p>
+      <h1>Trắc Nghiệm Sinh Lý 2</h1>
+      <p class="subtitle">Ôn tập theo chương, làm bài nhanh, xem kết quả chi tiết và thống kê tiến độ học.</p>
+    </header>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Chọn nội dung ôn tập</h2>
+        <p>Bạn có thể chọn một hoặc nhiều chương trước khi bắt đầu.</p>
+      </div>
+      <form id="chapter-form" class="chapter-form">
+        <div class="chapter-groups">
+          <details class="chapter-group" open>
+            <summary class="group-summary">
+              <h3>Tài liệu tổng hợp</h3>
+              <span class="toggle-icon"></span>
+            </summary>
+            <div id="chapter-list" class="chapter-list-vertical">
+              <!-- Rendered via app.js -->
+            </div>
+          </details>
+
+          <details class="chapter-group">
+            <summary class="group-summary">
+              <h3>Tài liệu MCQ Sưu Tầm</h3>
+              <span class="toggle-icon"></span>
+            </summary>
+            <div id="chapter-list-azota" class="chapter-list-vertical">
+              <p class="empty-state" style="margin: 10px 0;">Đang chuẩn bị tài liệu...</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="quiz-options">
+          <label class="option-toggle" for="shuffle-questions">
+            <input id="shuffle-questions" type="checkbox" checked>
+            <span>Đảo câu hỏi</span>
+          </label>
+          <label class="option-toggle" for="shuffle-options">
+            <input id="shuffle-options" type="checkbox" checked>
+            <span>Đảo đáp án</span>
+          </label>
+        </div>
+
+        <div class="action-row">
+          <button id="start-btn" class="btn btn-primary" type="submit">Bắt đầu làm bài</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h2>🧠 Tạo đề từ PDF</h2>
+          <p>Tải lên tài liệu PDF, AI sẽ tạo câu hỏi trắc nghiệm, bạn chỉnh sửa và làm bài ngay.</p>
+        </div>
+        <a href="quiz-builder.html" class="btn btn-primary" style="text-decoration:none;white-space:nowrap;">🚀 Vào PDF Quiz Builder</a>
+      </div>
+    </section>
+
+    <section id="analytics-screen" class="panel">
+      <div class="panel-head">
+        <h2>Thống kê ôn tập</h2>
+        <p>Lịch sử được lưu trên trình duyệt của bạn.</p>
+      </div>
+      <div id="analytics-list" class="analytics-list">
+        <!-- Rendered via app.js -->
+      </div>
+      <div class="action-row" style="margin-top: 20px;">
+        <button id="clear-all-local-data-btn" class="btn btn-secondary" type="button" style="width: 100%;">
+          Xóa toàn bộ dữ liệu cục bộ
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Xác nhận -->
+  <div id="app-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title"></h3>
+      <p id="modal-message"></p>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="btn btn-secondary" type="button">Hủy</button>
+        <button id="modal-confirm-btn" class="btn btn-primary" type="button">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+  <!-- Import the library -->
+  <script type="module"
+    src="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/assets/v0.0.39/search-snippet.es.js"></script>
+
+  <chat-bubble-snippet api-url="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/"
+    placeholder="Ask me Sinh Ly 2 for the test..." theme="dark" hide-branding="true">
+  </chat-bubble-snippet>
+  <script src="./app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,4760 @@
+{
+  "chapterId": "tiet-nieu",
+  "chapterTitle": "TIET NIEU",
+  "expectedCount": 198,
+  "actualCount": 198,
+  "questions": [
+    {
+      "id": "tiet-nieu-q1",
+      "ordinal": 1,
+      "prompt": "Chức năng của thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều hòa thăng bằng toan kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Điều hòa nội môi."
+        },
+        {
+          "key": "C",
+          "text": "Tạo máu"
+        },
+        {
+          "key": "D",
+          "text": "Đào thải các sản phẩm chuyển hóa."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q2",
+      "ordinal": 2,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nephron được thay mới sau mỗi 10 năm."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động giữa các nephron có mối liên hệ chặt chẽ với nhau."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng nephron giảm dần theo thời gian do số nephron mới được sinh ra để thay thế ít hơn số nephron đã bị mất đi."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt khi trẻ sinh ra đời."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q3",
+      "ordinal": 3,
+      "prompt": "Mức lọc cầu thận tăng lên là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Co tiểu động mạch vào."
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp suất thuỷ tĩnh của bao Bowman."
+        },
+        {
+          "key": "C",
+          "text": "Giảm nồng độ protein huyết tương."
+        },
+        {
+          "key": "D",
+          "text": "Giảm dòng máu thận."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q4",
+      "ordinal": 4,
+      "prompt": "Mức lọc cầu thận bị chi phối bởi các yếu tố sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận tăng làm tăng lọc."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất keo của huyết tương giảm làm giảm lọc."
+        },
+        {
+          "key": "C",
+          "text": "Co tiểu động mạch vào làm giảm lọc."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch hệ thống tăng >160mmHg làm tăng lọc cầu thận."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q5",
+      "ordinal": 5,
+      "prompt": "Mức lọc cầu thận sẽ tăng trong điều kiện:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích máu tuần hoàn giảm."
+        },
+        {
+          "key": "B",
+          "text": "Sức cản tiểu động mạch vào tăng."
+        },
+        {
+          "key": "C",
+          "text": "Sức cản tiểu động mạch ra giảm."
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ protein huyết tương giảm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q6",
+      "ordinal": 6,
+      "prompt": "Câu nào sau đây KHÔNG ĐÚNG với sự tái hấp thu glucose ở ống lượn gần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngưỡng glucose của thận là 180mg/dL."
+        },
+        {
+          "key": "B",
+          "text": "Nếu mức đường huyết trên ngưỡng, phần glucose trên ngưỡng sẽ bị đào thải hết."
+        },
+        {
+          "key": "C",
+          "text": "Glucose được vận chuyển tích cực thứ phát đồng vận chuyển với Na+ từ lòng ống vào tế bào biểu mô."
+        },
+        {
+          "key": "D",
+          "text": "Glucose được vận chuyển theo cơ chế khuếch tán tăng cường từ tế bào vào dịch kẽ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q7",
+      "ordinal": 7,
+      "prompt": "Khi thiếu ADH, phần nước lọc được tái hấp thu nhiều nhất tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp vỏ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q8",
+      "ordinal": 8,
+      "prompt": "Phần nào sau đây của ống thận KHÔNG vận chuyển tích cực Na+ từ lòng ống thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống gần."
+        },
+        {
+          "key": "B",
+          "text": "Ngành xuống của quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ngành lên của quai Henle."
+        },
+        {
+          "key": "D",
+          "text": "Ống xa và ống góp."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q9",
+      "ordinal": 9,
+      "prompt": "Trong ống xa, sự tái hấp thu Na+ tăng lên là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích thần kinh giao cảm thận."
+        },
+        {
+          "key": "B",
+          "text": "Bài tiết hormon lợi niệu natri của tâm nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Bài tiết ADH."
+        },
+        {
+          "key": "D",
+          "text": "Bài tiết Aldosteron."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q10",
+      "ordinal": 10,
+      "prompt": "Sự tái hấp thu các chất tại ống thận là như sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "65% Na+ được tái hấp thu ở ống gần."
+        },
+        {
+          "key": "B",
+          "text": "27% Na+ được tái hấp thu ở cành lên của quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ở quai Henle, sự tái hấp thu Na+ phụ thuộc vào aldosteron."
+        },
+        {
+          "key": "D",
+          "text": "Sự tái hấp thu Na+ diễn ra theo cơ chế tích cực thứ phát và khuếch tán đơn thuần ở bờ lòng ống."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q11",
+      "ordinal": 11,
+      "prompt": "Aldosteron làm giảm sự bài tiết của:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mg++"
+        },
+        {
+          "key": "B",
+          "text": "H+"
+        },
+        {
+          "key": "C",
+          "text": "Na+"
+        },
+        {
+          "key": "D",
+          "text": "K+"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q12",
+      "ordinal": 12,
+      "prompt": "Số lượng K+ được bài xuất bởi thận sẽ giảm trong điều kiện:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng dòng dịch trong ống lượn xa."
+        },
+        {
+          "key": "B",
+          "text": "Tăng mức Aldosteron máu tuần hoàn."
+        },
+        {
+          "key": "C",
+          "text": "Tăng chế độ ăn có K+."
+        },
+        {
+          "key": "D",
+          "text": "Giảm tái hấp thu Na+ bởi ống lượn xa."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q13",
+      "ordinal": 13,
+      "prompt": "Màng lọc cầu thận có cấu trúc sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào nội mô của mao mạch cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy."
+        },
+        {
+          "key": "C",
+          "text": "Các khoảng khe."
+        },
+        {
+          "key": "D",
+          "text": "Macula densa."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q14",
+      "ordinal": 14,
+      "prompt": "Câu nào sau đây đúng với Aldosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có tác dụng hoạt hóa AMP vòng."
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng bài tiết K+."
+        },
+        {
+          "key": "C",
+          "text": "Làm tăng tái hấp thu H+."
+        },
+        {
+          "key": "D",
+          "text": "Có tác dụng trên ống gần."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q15",
+      "ordinal": 15,
+      "prompt": "Aldosteron có tác dụng mạnh nhất ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Ống gần."
+        },
+        {
+          "key": "C",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp vỏ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q16",
+      "ordinal": 16,
+      "prompt": "Tác dụng của ADH trên thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng mức lọc cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Tăng bài xuất Na+."
+        },
+        {
+          "key": "C",
+          "text": "Tăng tính thấm của ống xa và ống góp đối với nước."
+        },
+        {
+          "key": "D",
+          "text": "Tăng tính thấm của quai Henle đối với nước."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q17",
+      "ordinal": 17,
+      "prompt": "Thể tích nước tiểu tăng lên trong các trường hợp sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bệnh đái tháo đường."
+        },
+        {
+          "key": "B",
+          "text": "Bệnh đái tháo nhạt."
+        },
+        {
+          "key": "C",
+          "text": "Uống nhiều nước."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch thận giảm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q18",
+      "ordinal": 18,
+      "prompt": "Sự tái hấp thu nước tại ống thận, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống gần tái hấp thu 65% nước."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle tái hấp thu 10% nước."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa tái hấp thu 20% nước."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp tái hấp thu 9% nước."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q19",
+      "ordinal": 19,
+      "prompt": "Nếu ADH được bài tiết nhiều sẽ gây ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+ huyết tương thấp do tác dụng pha loãng của nước."
+        },
+        {
+          "key": "B",
+          "text": "Na+ huyết tương thấp do tác dụng ức chế trực tiếp ADH trên sự tái hấp thu Na+ của ống lượn xa."
+        },
+        {
+          "key": "C",
+          "text": "Na+ huyết tương cao do tác dụng kích thích trực tiếp của ADH trên sự tái hấp thu Na+ của ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Na+ huyết tương cao do tác dụng của ADH làm tăng bài xuất nước ở ống góp."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q20",
+      "ordinal": 20,
+      "prompt": "Khi ADH được bài tiết quá mức sẽ có các tác dụng sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng nước toàn phần của cơ thể tăng."
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ Na+ huyết tương tăng."
+        },
+        {
+          "key": "C",
+          "text": "Độ thẩm thấu của nước tiểu tăng."
+        },
+        {
+          "key": "D",
+          "text": "Độ thẩm thấu của huyết tương giảm."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q21",
+      "ordinal": 21,
+      "prompt": "Các câu sau đây đều đúng với chức năng điều hòa nội môi của thận, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều hòa thành phần và nồng độ của các chất trong huyết tương."
+        },
+        {
+          "key": "B",
+          "text": "Điều hòa áp suất thẩm thấu của dịch ngoại bào."
+        },
+        {
+          "key": "C",
+          "text": "Điều hòa số lượng tiểu cầu."
+        },
+        {
+          "key": "D",
+          "text": "Điều hòa pH và huyết áp của cơ thể."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q22",
+      "ordinal": 22,
+      "prompt": "Mg++ được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q23",
+      "ordinal": 23,
+      "prompt": "Nếu nồng độ huyết tương của một chất được lọc tự do qua cầu thận, không được tái hấp thu và bài tiết bởi ống thận là 0,125mg/mL, nồng độ của nó trong nước tiểu là 25mg/mL và thể tích nước tiểu là 1ml/phút, thì mức lọc cầu thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "50 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "125 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "150 ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "200 ml/phút."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q24",
+      "ordinal": 24,
+      "prompt": "Lượng nước tiểu bài xuất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng lọc + Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "B",
+          "text": "Lượng lọc - Tái hấp thu - Bài tiết"
+        },
+        {
+          "key": "C",
+          "text": "Lượng lọc - Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "D",
+          "text": "Lượng lọc + Tái hấp thu - Bài tiết"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q25",
+      "ordinal": 25,
+      "prompt": "Nồng độ của chất X trong huyết tương là 10 mg/dL, nồng độ của nó trong nước tiểu là 100 mg/dL, dòng nước tiểu là 2ml/phút, tính độ thanh thải của chất đó:",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "10 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "20 ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "200 ml/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q26",
+      "ordinal": 26,
+      "prompt": "Một bệnh nhân có nồng độ creatinin nước tiểu 196 mg/dL, nồng độ creatinin huyết tương 1,4 mg/dL và dòng nước tiểu 1ml/phút, độ thanh thải creatinin là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "98 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "120 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "125 ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "140 ml/phút."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q27",
+      "ordinal": 27,
+      "prompt": "Một chất được lọc tự do, mà clearance lại nhỏ hơn clearance của inulin là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự tái hấp thu chất đó trong ống thận."
+        },
+        {
+          "key": "B",
+          "text": "Có sự bài tiết chất đó trong ống thận."
+        },
+        {
+          "key": "C",
+          "text": "Chất đó được gắn kết với protein trong ống thận."
+        },
+        {
+          "key": "D",
+          "text": "Chất đó được bài tiết trong ống gần nhiều hơn trong ống xa."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q28",
+      "ordinal": 28,
+      "prompt": "Sự bài xuất nước tiểu là kết quả của 3 quá trình:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lọc tại cầu thận, hấp thu tại ống lượn xa, bài tiết của ống góp."
+        },
+        {
+          "key": "B",
+          "text": "Lọc qua 2 lớp của màng lọc cầu thận, hấp thu và bài tiết của ống thận."
+        },
+        {
+          "key": "C",
+          "text": "Lọc tại cầu thận, hấp thu và bài tiết của ống thận."
+        },
+        {
+          "key": "D",
+          "text": "Lọc tại cầu thận, hấp thu tại ống lượn gần, bài tiết tại ống lượn xa và ống góp."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q29",
+      "ordinal": 29,
+      "prompt": "Lượng nước tiểu bài xuất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng lọc + Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "B",
+          "text": "Lượng lọc - Tái hấp thu - Bài tiết"
+        },
+        {
+          "key": "C",
+          "text": "Lượng lọc - Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "D",
+          "text": "Lượng lọc + Tái hấp thu - Bài tiết"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q30",
+      "ordinal": 30,
+      "prompt": "Màng lọc cầu thận gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào biểu mô mạch máu, màng đáy, lớp tế bào nội mô bao Bowman."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào nội mô mạch máu, màng đáy, lớp tế bào nội mô bao Bowman."
+        },
+        {
+          "key": "C",
+          "text": "Tế bào nội mô mạch máu, màng đáy, lớp tế bào biểu mô bao Bowman."
+        },
+        {
+          "key": "D",
+          "text": "Tế bào biểu mô mạch máu, màng đáy, lớp tế bào biểu mô bao Bowman."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q31",
+      "ordinal": 31,
+      "prompt": "Canxi được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q32",
+      "ordinal": 32,
+      "prompt": "Cơ chế tái hấp thu và bài tiết ure, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được tái hấp thu khoảng 50% tại ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Ure góp phần làm tăng tính ưu trương trong tủy thận."
+        },
+        {
+          "key": "C",
+          "text": "80% ure được bài tiết, phản ánh việc tái thu nước rất lớn ở ống thận."
+        },
+        {
+          "key": "D",
+          "text": "Nếu sự tái hấp thu nước bị giảm, giảm tái hấp thu ure."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q33",
+      "ordinal": 33,
+      "prompt": "Một người bình thường sau khi uống 1000ml NaCl 9‰ thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích nước tiểu tăng lên."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất thẩm thấu của nước tiểu tăng."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất thẩm thấu của huyết tương tăng."
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q34",
+      "ordinal": 34,
+      "prompt": "Cơ chế điều hòa ngược co tiểu động mạch ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi giảm lưu lượng máu thận, có ít Na+ và Cl- đến macula densa."
+        },
+        {
+          "key": "B",
+          "text": "Khi giảm lưu lượng máu thận, có nhiều Na+ và Cl- đến macula densa."
+        },
+        {
+          "key": "C",
+          "text": "Làm tế bào ống thận tiết ra Renin."
+        },
+        {
+          "key": "D",
+          "text": "Làm giảm mức lọc cầu thận."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q35",
+      "ordinal": 35,
+      "prompt": "Mức lọc cầu thận (GFR), CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là thể tích dịch lọc được lọc qua quản cầu thận của từng thận trong một phút."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số GFR bình thường là 125ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "GFR không phụ thuộc vào áp suất máu, áp suất keo mà chỉ phụ thuộc vào áp suất bao Bowman."
+        },
+        {
+          "key": "D",
+          "text": "Kích thích giao cảm mạnh có thể gây tăng lọc lâu dài."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q36",
+      "ordinal": 36,
+      "prompt": "Cơ chế tái hấp thu Na+ tại ống lượn gần, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng vận chuyển với glucose, amino acid, phosphate."
+        },
+        {
+          "key": "B",
+          "text": "Na+ còn hấp thu bằng cơ chế trao đổi ngược chiều với H+."
+        },
+        {
+          "key": "C",
+          "text": "Đồng vận chuyển với Cl-."
+        },
+        {
+          "key": "D",
+          "text": "45% Na+ được tái hấp thu tại ống lượn gần."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q37",
+      "ordinal": 37,
+      "prompt": "Sự vận chuyển của K+, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "K+ được hấp thu chủ động gần như hoàn toàn ở ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Thiếu K+ trầm trọng: K+ sẽ tiếp tục được tái hấp thu dọc theo ống góp."
+        },
+        {
+          "key": "C",
+          "text": "Tăng K+ máu: K+ sẽ được bài tiết chủ động bởi ống lượn xa và ống góp."
+        },
+        {
+          "key": "D",
+          "text": "Sự bài tiết K+ ảnh hưởng bởi ADH."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q38",
+      "ordinal": 38,
+      "prompt": "HCO3- được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q39",
+      "ordinal": 39,
+      "prompt": "Tại thận, 90% HCO3- được tái hấp thu ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q40",
+      "ordinal": 40,
+      "prompt": "Tại thận, 5% HCO3- được tái hấp thu ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần."
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa."
+        },
+        {
+          "key": "D",
+          "text": "Ống góp."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q41",
+      "ordinal": 41,
+      "prompt": "Để thăm dò chức năng bài tiết của ống thận, người ta sử dụng độ thanh thải của:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inulin."
+        },
+        {
+          "key": "B",
+          "text": "Creatinin."
+        },
+        {
+          "key": "C",
+          "text": "Para-aminohippuric acid (PAH)."
+        },
+        {
+          "key": "D",
+          "text": "Cystatin-C."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q42",
+      "ordinal": 42,
+      "prompt": "Các yếu tố ảnh hưởng đến hấp thu HCO3-, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "PaCO2 trong máu."
+        },
+        {
+          "key": "B",
+          "text": "Tổng lượng K+ trong cơ thể."
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ Cl- trong huyết tương."
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ Canxi trong máu."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q43",
+      "ordinal": 43,
+      "prompt": "Các yếu tố ảnh hưởng đến sự sản xuất và bài tiết NH3 ở thận: CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "pH của nước tiểu càng acid thì NH3 bài tiết càng giảm và ngược lại."
+        },
+        {
+          "key": "B",
+          "text": "Tốc độ tương đối giữa dòng chảy của máu và của dịch lọc trong lòng ống thận."
+        },
+        {
+          "key": "C",
+          "text": "Sự thiếu hụt K+ sẽ kích thích sinh NH3."
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ H+ trong lòng ống điều động sự bài tiết NH3."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q44",
+      "ordinal": 44,
+      "prompt": "Angiotensin II có tác dụng sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây co tiểu động mạch ngoại biên làm tăng cả HA tâm thu lẫn HA tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Làm giải phóng chất gây dãn mạch."
+        },
+        {
+          "key": "C",
+          "text": "Kích thích bài tiết Aldosteron."
+        },
+        {
+          "key": "D",
+          "text": "Kích thích bài tiết ADH."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q45",
+      "ordinal": 45,
+      "prompt": "Trị số huyết áp có thể dẫn đến vô niệu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "180 mmHg"
+        },
+        {
+          "key": "B",
+          "text": "240 mmHg"
+        },
+        {
+          "key": "C",
+          "text": "<=80 mmHg"
+        },
+        {
+          "key": "D",
+          "text": "<=50 mmHg"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q46",
+      "ordinal": 46,
+      "prompt": "Độ lọc cầu thận ở người trưởng thành bình thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "30-50ml/phút"
+        },
+        {
+          "key": "B",
+          "text": "50-80ml/phút"
+        },
+        {
+          "key": "C",
+          "text": "80-100 ml/phút"
+        },
+        {
+          "key": "D",
+          "text": "100-130 ml/phút"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q47",
+      "ordinal": 47,
+      "prompt": "Đáp ứng với ANP (Atrial Natriuretic Peptid) khi tăng thể tích dịch ngoại bào, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thận sẽ tăng độ lọc cầu thận và bài tiết Na+, nước."
+        },
+        {
+          "key": "B",
+          "text": "Vỏ thượng thận giảm tiết Aldosteron."
+        },
+        {
+          "key": "C",
+          "text": "Hậu yên giảm tiết ADH."
+        },
+        {
+          "key": "D",
+          "text": "Gây co mạch."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q48",
+      "ordinal": 48,
+      "prompt": "Yếu tố gây tăng bài tiết Renin của tổ chức cận cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng áp suất thẩm thấu dịch ngoại bào."
+        },
+        {
+          "key": "B",
+          "text": "Uống quá nhiều nước."
+        },
+        {
+          "key": "C",
+          "text": "Dãn động mạch vào cầu thận."
+        },
+        {
+          "key": "D",
+          "text": "Giảm thể tích dịch ngoại bào."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q49",
+      "ordinal": 49,
+      "prompt": "Đáp ứng nào sau đây của cơ thể khi giảm thể tích dịch ngoại bào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ức chế trung khu khát."
+        },
+        {
+          "key": "B",
+          "text": "Giảm lượng ADH trong máu."
+        },
+        {
+          "key": "C",
+          "text": "Tăng lượng nước tiểu bài xuất."
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết Aldosteron."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q50",
+      "ordinal": 50,
+      "prompt": "Với chức năng ống thận bình thường, xét nghiệm nước tiểu có đường, phản ánh lượng đường trong máu ở mức tối thiểu lớn hơn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "90 mg/dL"
+        },
+        {
+          "key": "B",
+          "text": "120 mg/dL"
+        },
+        {
+          "key": "C",
+          "text": "140 mg/dL"
+        },
+        {
+          "key": "D",
+          "text": "180 mg/dL"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q51",
+      "ordinal": 51,
+      "prompt": "Để tránh tình trạng toan nước tiểu nghịch lý do thận điều chỉnh trạng thái kiềm chuyển hóa, ion có vai trò quan trọng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "K+, Cl-"
+        },
+        {
+          "key": "B",
+          "text": "HCO3-"
+        },
+        {
+          "key": "C",
+          "text": "Cl-"
+        },
+        {
+          "key": "D",
+          "text": "Na+"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q52",
+      "ordinal": 52,
+      "prompt": "Hệ thống Renin - Angiotensin:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khởi động khi tăng thể tích dịch ngoại bào."
+        },
+        {
+          "key": "B",
+          "text": "Thông qua angiotensin II gây dãn mạch mạnh."
+        },
+        {
+          "key": "C",
+          "text": "Thông qua angiotensin II làm tăng ADH và Aldosteron."
+        },
+        {
+          "key": "D",
+          "text": "Thông qua angiotensin II gây giải phóng catecholamin từ tủy thượng thận."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q53",
+      "ordinal": 53,
+      "prompt": "Tiêu chuẩn vàng để đánh giá độ lọc cầu thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ ure/máu."
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ creatinin/máu."
+        },
+        {
+          "key": "C",
+          "text": "Độ thanh lọc creatinin/24 giờ."
+        },
+        {
+          "key": "D",
+          "text": "Độ thanh lọc inulin."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q54",
+      "ordinal": 54,
+      "prompt": "Để đánh giá bệnh nhân có suy thận hay không, dựa vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đo độ lọc cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Siêu âm Doppler thận."
+        },
+        {
+          "key": "C",
+          "text": "Chụp thận có cản quang."
+        },
+        {
+          "key": "D",
+          "text": "Đo áp lực trong bàng quang."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q55",
+      "ordinal": 55,
+      "prompt": "Quá trình lọc của các quai mao mạch cầu thận phụ thuộc vào các yếu tố sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Angiotensin II"
+        },
+        {
+          "key": "B",
+          "text": "Atrial Natriuretic peptide"
+        },
+        {
+          "key": "C",
+          "text": "Thần kinh phó giao cảm"
+        },
+        {
+          "key": "D",
+          "text": "Endothelin"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q56",
+      "ordinal": 56,
+      "prompt": "Cấu trúc nào sau đây giúp thay đổi chủ yếu khoảng hở ở lớp tế bào biểu mô nang Bowman:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actin"
+        },
+        {
+          "key": "B",
+          "text": "Nephrin"
+        },
+        {
+          "key": "C",
+          "text": "Podocin"
+        },
+        {
+          "key": "D",
+          "text": "Alpha-actinin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q57",
+      "ordinal": 57,
+      "prompt": "Độ lọc cầu thận ở người trưởng thành bình thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0-80ml/phút"
+        },
+        {
+          "key": "B",
+          "text": "80-100 ml/phút"
+        },
+        {
+          "key": "C",
+          "text": "100-130 ml/phút"
+        },
+        {
+          "key": "D",
+          "text": "130-150ml/phút"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q58",
+      "ordinal": 58,
+      "prompt": "Sự bền chắc của lớp màng đáy cầu thận có được là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mạng lưới dày đặc đan chéo của fibronectin"
+        },
+        {
+          "key": "B",
+          "text": "Sự phân bố của các proteoglycan cùng với các laminin trong"
+        },
+        {
+          "key": "C",
+          "text": "Cấu trúc lưới chéo của các chuỗi collagen"
+        },
+        {
+          "key": "D",
+          "text": "Các laminin bám dọc theo các chuỗi collagen"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q59",
+      "ordinal": 59,
+      "prompt": "Tế bào biểu mô ống thận sau đây hình thành nên vết đặc trong phức hợp cận tiểu cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Quai Henle"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q60",
+      "ordinal": 60,
+      "prompt": "Cấu trúc nào dưới đây quyết định chủ yếu sự chọn lọc kích thước của các phân tử đi qua màng lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp tế bào biểu mô có chân"
+        },
+        {
+          "key": "B",
+          "text": "Lớp tế bào nội mô mao mạch cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Lớp màng đáy"
+        },
+        {
+          "key": "D",
+          "text": "Lớp tế bào biểu mô thành nang Bowman"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q61",
+      "ordinal": 61,
+      "prompt": "Yếu tố nào sau đây đóng vai trò chủ yếu trong sự điều hòa ngược cầu ống:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào biểu mô có chân"
+        },
+        {
+          "key": "B",
+          "text": "Phức hợp cận cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "D",
+          "text": "Tiểu động mạch ra"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q62",
+      "ordinal": 62,
+      "prompt": "Trên người bình thường, dịch sau khi lọc qua cầu thận có thể chứa thành phần nào dưới đây tương tự trong huyết tương:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glucose"
+        },
+        {
+          "key": "B",
+          "text": "Albumin"
+        },
+        {
+          "key": "C",
+          "text": "Hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Hemoglobin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q63",
+      "ordinal": 63,
+      "prompt": "Chất nào sau đây có hệ số thanh lọc (Clearance) bằng độ lọc cầu thận (GFR):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inulin"
+        },
+        {
+          "key": "B",
+          "text": "Creatinin"
+        },
+        {
+          "key": "C",
+          "text": "Ure"
+        },
+        {
+          "key": "D",
+          "text": "PAH"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q64",
+      "ordinal": 64,
+      "prompt": "Những yếu tố nào sau đây làm giảm độ lọc cầu thận (GFR), NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng nồng độ albumin huyết tương"
+        },
+        {
+          "key": "B",
+          "text": "Co tiểu động mạch đến"
+        },
+        {
+          "key": "C",
+          "text": "Tăng huyết áp >160mmHg"
+        },
+        {
+          "key": "D",
+          "text": "Tăng áp lực trong khoang Bowman do ứ nước thận"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q65",
+      "ordinal": 65,
+      "prompt": "Đặc điểm tế bào biểu mô nào sau đây KHÔNG ĐÚNG đối với nephron?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào biểu mô của cầu thận là những tế bào có chân bám vào màng đáy"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào biểu mô ống lượn gần có bờ bàn chải tạo bởi các vi nhung mao"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào biểu mô đoạn dày của quai Henle có chỗ nối chặt giữa các tế bào"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào biểu mô ống lượn xa có cấu tạo bờ bàn chải như ở ống lượn gần"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q66",
+      "ordinal": 66,
+      "prompt": "Câu nào sau đây KHÔNG ĐÚNG đối với vị trí của các nephron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu thận, ống lượn gần và ống lượn xa nằm trong vùng vỏ thận"
+        },
+        {
+          "key": "B",
+          "text": "Một số quai Henle thọc sâu vào vùng tủy thận"
+        },
+        {
+          "key": "C",
+          "text": "Đa số các nephron nằm trong vùng vỏ thận"
+        },
+        {
+          "key": "D",
+          "text": "Một số ít nephron nằm hoàn toàn trong vùng tủy thận"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q67",
+      "ordinal": 67,
+      "prompt": "Đặc điểm nào sau đây KHÔNG ĐÚNG đối với màng lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trên bề mặt tế bào nội mô mao mạch cầu thận có những khe hở"
+        },
+        {
+          "key": "B",
+          "text": "Lớp màng đáy có chứa các phân tử protein tích điện âm"
+        },
+        {
+          "key": "C",
+          "text": "Toàn bộ protein trong huyết tương đều không đi qua màng lọc được"
+        },
+        {
+          "key": "D",
+          "text": "Lớp tế bào biểu mô có chân tạo nên các lỗ lọc hẹp nhất trên màng lọc"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q68",
+      "ordinal": 68,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Không được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q69",
+      "ordinal": 69,
+      "prompt": "Độ lọc cầu thận giảm trong các trường hợp sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận giảm"
+        },
+        {
+          "key": "B",
+          "text": "Giãn tiểu động mạch vào"
+        },
+        {
+          "key": "C",
+          "text": "Áp suất thủy tĩnh của khoang Bowman tăng"
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch hệ thống giảm <75mmHg"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q70",
+      "ordinal": 70,
+      "prompt": "Hệ số thanh lọc (clearance) của một chất dùng để đánh giá:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tái hấp thu tại ống thận"
+        },
+        {
+          "key": "B",
+          "text": "Bài tiết tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Cô đặc nước tiểu"
+        },
+        {
+          "key": "D",
+          "text": "Sự bài xuất một chất ra nước tiểu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q71",
+      "ordinal": 71,
+      "prompt": "Thể tích huyết tương mà thận lọc sạch một chất nào đó trong một đơn vị thời gian gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hằng số khuếch tán của một chất"
+        },
+        {
+          "key": "B",
+          "text": "Hệ số thanh lọc của một chất"
+        },
+        {
+          "key": "C",
+          "text": "Ngưỡng thận đối với một chất"
+        },
+        {
+          "key": "D",
+          "text": "Khả năng tái hấp thu của một chất"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q72",
+      "ordinal": 72,
+      "prompt": "Tiêu chuẩn nào sau đây của một chất dùng trong ước đoán độ lọc cầu thận (GFR) là KHÔNG ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được bài tiết một lượng nhỏ bởi ống thận"
+        },
+        {
+          "key": "B",
+          "text": "Lọc hoàn toàn qua cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được tái hấp thu bởi ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không được dự trữ trong cơ thể"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q73",
+      "ordinal": 73,
+      "prompt": "Trường hợp nào sau đây làm giảm độ lọc cầu thận (GFR)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tắc niệu quản do sỏi"
+        },
+        {
+          "key": "B",
+          "text": "Giãn tiểu động mạch vào"
+        },
+        {
+          "key": "C",
+          "text": "Co tiểu động mạch ra"
+        },
+        {
+          "key": "D",
+          "text": "Tăng cung lượng tim"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q74",
+      "ordinal": 74,
+      "prompt": "Khi áp suất thủy tĩnh của mao mạch cầu thận là 47 mmHg, áp suất thủy tĩnh của khoang Bowman là 10 mmHg. Quá trình lọc tại cầu thận sẽ dừng lại khi áp suất keo trong huyết tương ở mức nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "47 mmHg"
+        },
+        {
+          "key": "B",
+          "text": "37 mmHg"
+        },
+        {
+          "key": "C",
+          "text": "27 mmHg"
+        },
+        {
+          "key": "D",
+          "text": "17 mmHg"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q75",
+      "ordinal": 75,
+      "prompt": "Vị trí nào trong hệ thống ống thận tái hấp thu muối NaCl phụ thuộc vào hormon aldosterone:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "C",
+          "text": "Cành lên quai Henle"
+        },
+        {
+          "key": "D",
+          "text": "Cành xuống quai Henle"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q76",
+      "ordinal": 76,
+      "prompt": "Vị trí nào tái hấp thu nước và muối nhiều nhất trong hệ thống ống thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "C",
+          "text": "Cành xuống quai Henle"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q77",
+      "ordinal": 77,
+      "prompt": "Câu nào sau đây KHÔNG ĐÚNG đối với các chất được tái hấp thu và bài tiết bởi hệ thống ống thận ở người bình thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Những chất được tái hấp thu hoàn toàn như glucose, protein, lipid"
+        },
+        {
+          "key": "B",
+          "text": "Những chất được tái hấp thu theo nhu cầu như vitamin, urê"
+        },
+        {
+          "key": "C",
+          "text": "Những chất được bài tiết theo nhu cầu như các điện giải dư thừa"
+        },
+        {
+          "key": "D",
+          "text": "Nước vừa được tái hấp thu, vừa được bài tiết tùy đoạn ống thận"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q78",
+      "ordinal": 78,
+      "prompt": "Câu nào sau đây KHÔNG ĐÚNG đối với sự tái hấp thu glucose ở ống lượn gần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glucose đồng vận chuyển với Na+ từ lòng ống vào tế bào biểu mô ống"
+        },
+        {
+          "key": "B",
+          "text": "Glucose được tái hấp thu qua cơ chế vận chuyển tích cực thứ phát"
+        },
+        {
+          "key": "C",
+          "text": "Nếu đường huyết trên ngưỡng thận, ống thận sẽ bài tiết thêm glucose"
+        },
+        {
+          "key": "D",
+          "text": "Nếu đường huyết trên ngưỡng thận, glucose sẽ hiện diện trong nước tiểu"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q79",
+      "ordinal": 79,
+      "prompt": "Tiêu chuẩn của một chất dùng đánh giá độ lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lọc hoàn toàn qua màng lọc cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Tái hấp thu hoàn toàn tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Bài tiết tối đa tại ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Chuyển hóa thành chất khác để bài tiết tại ống thận"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q80",
+      "ordinal": 80,
+      "prompt": "Sự tái hấp thu protein ở ống lượn gần là do cơ chế nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khuếch tán"
+        },
+        {
+          "key": "B",
+          "text": "Vận chuyển tích cực nguyên phát"
+        },
+        {
+          "key": "C",
+          "text": "Ẩm bào"
+        },
+        {
+          "key": "D",
+          "text": "Đồng vận chuyển với ion Na+"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q81",
+      "ordinal": 81,
+      "prompt": "Khi có sự hiện diện của hormon ADH, phần dịch lọc được tái hấp thu nhiều nhất tại nơi nào sau đây trong hệ thống ống thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp tủy"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q82",
+      "ordinal": 82,
+      "prompt": "Tổn thương tế bào biểu mô tại đoạn nào sau đây của ống thận sẽ dẫn đến tăng nồng độ K+ trong máu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Cành xuống của quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Cành lên của quai Henle"
+        },
+        {
+          "key": "D",
+          "text": "Ống lượn xa"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q83",
+      "ordinal": 83,
+      "prompt": "Lượng nước tiểu bài xuất ra ngoài chiếm tỷ lệ bao nhiêu so với lượng dịch lọc qua các cầu thận hằng ngày:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1%"
+        },
+        {
+          "key": "B",
+          "text": "2%"
+        },
+        {
+          "key": "C",
+          "text": "5%"
+        },
+        {
+          "key": "D",
+          "text": "10%"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q84",
+      "ordinal": 84,
+      "prompt": "Hầu hết lượng glucose lọc qua cầu thận được tái hấp thu tại vị trí nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Cành lên của quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q85",
+      "ordinal": 85,
+      "prompt": "Các acid amin trong dịch lọc qua cầu thận được tái hấp thu chủ yếu tại vị trí nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Đài bể thận"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q86",
+      "ordinal": 86,
+      "prompt": "Tại ống lượn xa, hoạt động tái hấp thu Na+ sẽ tăng trong trường hợp nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tiết hormon ANP (atrial natriuretic hormone)"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tiết hormon ADH (antidiuretic hormone)"
+        },
+        {
+          "key": "C",
+          "text": "Tăng tiết hormon aldosterone"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết HCO3-"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q87",
+      "ordinal": 87,
+      "prompt": "Chọn câu ĐÚNG khi nói về ống lượn gần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự tái hấp thu Na+ chịu tác động của aldosterone"
+        },
+        {
+          "key": "B",
+          "text": "Glucose được tái hấp thu hoàn toàn tại đây khi nồng độ đường trong máu <180mg/dL."
+        },
+        {
+          "key": "C",
+          "text": "Có khoảng 10% nước trong dịch lọc được tái hấp thu"
+        },
+        {
+          "key": "D",
+          "text": "Giúp duy trì sự ưu trương của tủy thận"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q88",
+      "ordinal": 88,
+      "prompt": "Câu nào sau đây ĐÚNG khi nói về chức năng của hormon ANP (atrial natriuretic peptide) tại hệ thống ống thận?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng tái hấp thu nước"
+        },
+        {
+          "key": "B",
+          "text": "Làm giảm tái hấp thu Na+"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích tạo angiotensin II"
+        },
+        {
+          "key": "D",
+          "text": "Làm tăng bài tiết K+"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q89",
+      "ordinal": 89,
+      "prompt": "Tỷ lệ tái hấp thu nước trong dịch lọc tại ống lượn gần, CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10%"
+        },
+        {
+          "key": "B",
+          "text": "15%"
+        },
+        {
+          "key": "C",
+          "text": "25%"
+        },
+        {
+          "key": "D",
+          "text": "65%"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q90",
+      "ordinal": 90,
+      "prompt": "Màng lọc cầu thận chỉ cho phép các phân tử đi qua có kích thước nhỏ hơn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "110 Å"
+        },
+        {
+          "key": "B",
+          "text": "90 Å"
+        },
+        {
+          "key": "C",
+          "text": "70 Å"
+        },
+        {
+          "key": "D",
+          "text": "50 Å"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q91",
+      "ordinal": 91,
+      "prompt": "Áp suất thuỷ tĩnh của mao mạch cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "20mmHg"
+        },
+        {
+          "key": "B",
+          "text": "40mmHg"
+        },
+        {
+          "key": "C",
+          "text": "60mmHg"
+        },
+        {
+          "key": "D",
+          "text": "80mmHg"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q92",
+      "ordinal": 92,
+      "prompt": "Áp suất thuỷ tĩnh của mao mạch cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "18mmHg"
+        },
+        {
+          "key": "C",
+          "text": "60mmHg"
+        },
+        {
+          "key": "D",
+          "text": "32mmHg"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q93",
+      "ordinal": 93,
+      "prompt": "Áp suất keo của mao mạch cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "18mmHg"
+        },
+        {
+          "key": "C",
+          "text": "32mmHg"
+        },
+        {
+          "key": "D",
+          "text": "60mmHg"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q94",
+      "ordinal": 94,
+      "prompt": "Áp suất keo của bao Bowman:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "18mmHg"
+        },
+        {
+          "key": "C",
+          "text": "0mmHg"
+        },
+        {
+          "key": "D",
+          "text": "60mmHg"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q95",
+      "ordinal": 95,
+      "prompt": "Áp suất thuỷ tĩnh của bao Bowman:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "32mmHg"
+        },
+        {
+          "key": "C",
+          "text": "18mmHg"
+        },
+        {
+          "key": "D",
+          "text": "60mmHg"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q96",
+      "ordinal": 96,
+      "prompt": "Áp suất lọc tại cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "20mmHg"
+        },
+        {
+          "key": "C",
+          "text": "30mmHg"
+        },
+        {
+          "key": "D",
+          "text": "40mmHg"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q97",
+      "ordinal": 97,
+      "prompt": "Ở người bình thường, sau 40 tuổi, độ lọc cầu thận giảm với tốc độ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1mL/phút/10 năm"
+        },
+        {
+          "key": "B",
+          "text": "10mL/phút/10 năm"
+        },
+        {
+          "key": "C",
+          "text": "10mL/phút/1 năm"
+        },
+        {
+          "key": "D",
+          "text": "5mL/phút/1 năm"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q98",
+      "ordinal": 98,
+      "prompt": "Các tính chất sinh lý của đường tiết niệu trên, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính động lực"
+        },
+        {
+          "key": "B",
+          "text": "Tính trương lực"
+        },
+        {
+          "key": "C",
+          "text": "Tính hấp thu"
+        },
+        {
+          "key": "D",
+          "text": "Tính bài tiết"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q99",
+      "ordinal": 99,
+      "prompt": "Áp lực cơ bản trong hệ thống đường tiết niệu trên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3cm nước"
+        },
+        {
+          "key": "B",
+          "text": "5cm nước"
+        },
+        {
+          "key": "C",
+          "text": "10cm nước"
+        },
+        {
+          "key": "D",
+          "text": "15cm nước"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q100",
+      "ordinal": 100,
+      "prompt": "Áp lực co cơ tại bể thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "15cm nước"
+        },
+        {
+          "key": "B",
+          "text": "20cm nước"
+        },
+        {
+          "key": "C",
+          "text": "25cm nước"
+        },
+        {
+          "key": "D",
+          "text": "30cm nước"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q101",
+      "ordinal": 101,
+      "prompt": "Áp suất lọc bình thường tại cầu thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "18mmHg"
+        },
+        {
+          "key": "C",
+          "text": "32mmHg"
+        },
+        {
+          "key": "D",
+          "text": "60mmHg"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q102",
+      "ordinal": 102,
+      "prompt": "Áp lực co cơ tại đoạn nối niệu quản – bàng quang là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "10cm nước"
+        },
+        {
+          "key": "B",
+          "text": "20cm nước"
+        },
+        {
+          "key": "C",
+          "text": "30cm nước"
+        },
+        {
+          "key": "D",
+          "text": "40cm nước"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q103",
+      "ordinal": 103,
+      "prompt": "Khi không có nước tiểu, áp lực cơ bản của bàng quang bằng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0cm nước"
+        },
+        {
+          "key": "B",
+          "text": "10cm nước"
+        },
+        {
+          "key": "C",
+          "text": "20cm nước"
+        },
+        {
+          "key": "D",
+          "text": "30cm nước"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q104",
+      "ordinal": 104,
+      "prompt": "Đường tiết niệu trên bao gồm, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đài thận"
+        },
+        {
+          "key": "B",
+          "text": "Bể thận"
+        },
+        {
+          "key": "C",
+          "text": "Niệu quản"
+        },
+        {
+          "key": "D",
+          "text": "Bàng quang"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q105",
+      "ordinal": 105,
+      "prompt": "Sức co bóp của bể thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tương đối yếu nên không đủ lực để tống thoát hết nước tiểu vào niệu quản"
+        },
+        {
+          "key": "B",
+          "text": "Đủ mạnh để tống thoát hết nước tiểu vào niệu quản"
+        },
+        {
+          "key": "C",
+          "text": "Đủ mạnh để tống thoát hết nước tiểu vào bàng quang"
+        },
+        {
+          "key": "D",
+          "text": "Mặc dù tương đối yếu nhưng đủ mạnh để tống thoát hết nước tiểu vào niệu quản"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q106",
+      "ordinal": 106,
+      "prompt": "Co toàn bộ bàng quang cùng lúc làm áp lực trong bàng quang tăng lên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "5-10mmHg"
+        },
+        {
+          "key": "B",
+          "text": "10-20mmHg"
+        },
+        {
+          "key": "C",
+          "text": "20-40mmHg"
+        },
+        {
+          "key": "D",
+          "text": "40-60mmHg"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q107",
+      "ordinal": 107,
+      "prompt": "Đoạn niệu quản nội thành, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đoạn dài dưới cùng của niệu quản đi xuyên vào thành bàng quang hướng về tam giác bàng quang"
+        },
+        {
+          "key": "B",
+          "text": "Khi tiểu tiện hoặc khi bàng quang co thắt có xu hướng ép vào niệu quản nội thành"
+        },
+        {
+          "key": "C",
+          "text": "Góp phần tránh hiện tượng trào ngược nước tiểu từ bàng quang lên niệu quản"
+        },
+        {
+          "key": "D",
+          "text": "Đoạn niệu quản nội thành dài dễ gây hiện tượng trào ngược bàng quang niệu quản"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q108",
+      "ordinal": 108,
+      "prompt": "Các tính chất sinh lý của đường tiết niệu dưới, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính cảm giác"
+        },
+        {
+          "key": "B",
+          "text": "Tính trương lực"
+        },
+        {
+          "key": "C",
+          "text": "Tính đàn hồi"
+        },
+        {
+          "key": "D",
+          "text": "Tính bài tiết"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q109",
+      "ordinal": 109,
+      "prompt": "Các tính chất sinh lý của đường tiết niệu dưới, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính co thắt"
+        },
+        {
+          "key": "B",
+          "text": "Tính trương lực"
+        },
+        {
+          "key": "C",
+          "text": "Tính đàn hồi"
+        },
+        {
+          "key": "D",
+          "text": "Tính hấp thu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q110",
+      "ordinal": 110,
+      "prompt": "Khi nước tiểu trong bàng quang từ 30-50mL, áp lực cơ bản trong bàng quang:",
+      "options": [
+        {
+          "key": "A",
+          "text": "5-10cm H2O"
+        },
+        {
+          "key": "B",
+          "text": "10-20 cm H2O"
+        },
+        {
+          "key": "C",
+          "text": "20-30 cm H2O"
+        },
+        {
+          "key": "D",
+          "text": "30-40 cm H2O"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q111",
+      "ordinal": 111,
+      "prompt": "Chức năng của thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều hoà thăng bằng toan kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Điều hoà nội môi."
+        },
+        {
+          "key": "C",
+          "text": "Tạo xương"
+        },
+        {
+          "key": "D",
+          "text": "Đào thải các sản phẩm chuyển hoá."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q112",
+      "ordinal": 112,
+      "prompt": "Hệ renin – angiotensin có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng lọc tại cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Tăng đào thải muối và nước"
+        },
+        {
+          "key": "C",
+          "text": "Kích hoạt trung tâm khát"
+        },
+        {
+          "key": "D",
+          "text": "Gây dãn mạch"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q113",
+      "ordinal": 113,
+      "prompt": "Tiêu chuẩn của một chất dùng đo độ lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải là chất nội sinh."
+        },
+        {
+          "key": "B",
+          "text": "Phải được lọc hoàn toàn qua cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được tái hấp thu tại ống thận vì sẽ làm cho nồng độ chất đó trong nước tiểu tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Không được bài tiết thêm tại ống thận vì sẽ làm cho nồng độ chất đó trong nước tiểu giảm đi"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q114",
+      "ordinal": 114,
+      "prompt": "Vai trò của ADH, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tiết ADH gây giữ nước và hạ natri máu."
+        },
+        {
+          "key": "B",
+          "text": "Giảm tiết ADH gây mất nước nhiều."
+        },
+        {
+          "key": "C",
+          "text": "Gây đái tháo nhạt trung ương do giảm tiết ADH."
+        },
+        {
+          "key": "D",
+          "text": "Gây đái tháo nhạt tại thận do tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q115",
+      "ordinal": 115,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q116",
+      "ordinal": 116,
+      "prompt": "Để đánh giá bệnh nhân có suy thận hay không, dựa vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đo độ lọc cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Siêu âm Doppler thận"
+        },
+        {
+          "key": "C",
+          "text": "Chụp thận có cản quang"
+        },
+        {
+          "key": "D",
+          "text": "Đo áp lực trong bàng quang."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q117",
+      "ordinal": 117,
+      "prompt": "Nếu nồng độ huyết tương của một chất được lọc tự do qua cầu thận, không được tái hấp thu và bài tiết bởi ống thận là 0,125mg/mL, nồng độ của nó trong nước tiểu là 25mg/mL và thể tích nước tiểu là 1ml/phút, thì mức lọc cầu thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "50 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "125 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "150ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "200 ml/phút."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q118",
+      "ordinal": 118,
+      "prompt": "Nồng độ của chất X trong huyết tương là 10 mg/dL, nồng độ của nó trong nước tiểu là 100 mg/dL, dòng nước tiểu là 2ml/phút, tính độ thanh thải của chất đó:",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "10 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "20 ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "200 ml/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q119",
+      "ordinal": 119,
+      "prompt": "Một bệnh nhân có nồng độ creatinin nước tiểu 196 mg/dL, nồng độ creatinin huyết tương 1,4 mg/dL và dòng nước tiểu 1ml/phút, độ thanh thải creatinin là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "98 ml/phút."
+        },
+        {
+          "key": "B",
+          "text": "120 ml/phút."
+        },
+        {
+          "key": "C",
+          "text": "125 ml/phút."
+        },
+        {
+          "key": "D",
+          "text": "140 ml/phút."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q120",
+      "ordinal": 120,
+      "prompt": "Một chất được lọc tự do, mà clearance lại nhỏ hơn clearance của inulin là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự tái hấp thu chất đó trong ống thận."
+        },
+        {
+          "key": "B",
+          "text": "Có sự bài tiết chất đó trong ống thận."
+        },
+        {
+          "key": "C",
+          "text": "Chất đó được gắn kết với protein trong ống thận."
+        },
+        {
+          "key": "D",
+          "text": "Chất đó được bài tiết trong ống gần nhiều hơn trong ống xa."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q121",
+      "ordinal": 121,
+      "prompt": "Áp suất máu ảnh hưởng đến áp suất lọc:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi huyết áp tối đa tăng trên 140 mmHg gây tình trạng lợi niệu."
+        },
+        {
+          "key": "B",
+          "text": "Khi huyết áp tối đa 0 mmHg thì lượng nước tiểu bằng 0"
+        },
+        {
+          "key": "C",
+          "text": "Khi huyết áp tối đa < 50 mmHg thì lượng nước tiểu giảm còn 1/2."
+        },
+        {
+          "key": "D",
+          "text": "Khi huyết áp tối đa < 20 mmHg thì lượng nước tiểu giảm còn 1/4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q122",
+      "ordinal": 122,
+      "prompt": "Chức năng của thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều hoà thăng bằng toan kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Cân bằng dịch và điện giải."
+        },
+        {
+          "key": "C",
+          "text": "Tạo máu"
+        },
+        {
+          "key": "D",
+          "text": "Điều hoà huyết áp."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q123",
+      "ordinal": 123,
+      "prompt": "Lượng nước tiểu bài xuất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng lọc + Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "B",
+          "text": "Lượng lọc - Tái hấp thu - Bài tiết"
+        },
+        {
+          "key": "C",
+          "text": "Lượng lọc - Tái hấp thu + Bài tiết"
+        },
+        {
+          "key": "D",
+          "text": "Lượng lọc + Tái hấp thu - Bài tiết"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q124",
+      "ordinal": 124,
+      "prompt": "Màng lọc cầu thận gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào biểu mô mạch máu, màng đáy, lớp tế bào nội mô bao Bowman."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào nội mô mạch máu, màng đáy, lớp tế bào nội mô bao Bowman."
+        },
+        {
+          "key": "C",
+          "text": "Tế bào nội mô mạch máu, màng đáy, lớp tế bào biểu mô bao Bowman."
+        },
+        {
+          "key": "D",
+          "text": "Tế bào biểu mô mạch máu, màng đáy, lớp tế bào biểu mô bao Bowman."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q125",
+      "ordinal": 125,
+      "prompt": "Các yếu tố sau đây tham gia điều hòa mức bài xuất nước tiểu, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các chất thẩm thấu không tái hấp thu làm tăng nước tiểu."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất keo của huyết tương giữ nước làm giảm nước tiểu."
+        },
+        {
+          "key": "C",
+          "text": "Kích thích thần kinh giao cảm làm tăng lượng nước tiểu."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch thận tăng làm tăng lượng nước tiểu."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q126",
+      "ordinal": 126,
+      "prompt": "Các câu sau đây đều đúng với chức năng điều hòa nội môi của thận, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều hòa thành phần và nồng độ của các chất trong huyết tương."
+        },
+        {
+          "key": "B",
+          "text": "Điều hòa áp suất thẩm thấu của dịch ngoại bào."
+        },
+        {
+          "key": "C",
+          "text": "Điều hòa số lượng tiểu cầu."
+        },
+        {
+          "key": "D",
+          "text": "Điều hòa pH và huyết áp của cơ thể."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q127",
+      "ordinal": 127,
+      "prompt": "Các yếu tố ảnh hưởng đến độ lọc cầu thận (GFR): CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất keo tăng làm giảm độ lọc cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Co tiểu động mạch vào làm tăng độ lọc cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Co mạnh và lâu tiểu động mạch ra làm giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Huyết áp tăng làm độ lọc cầu thận tăng (tăng không tương xứng)."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q128",
+      "ordinal": 128,
+      "prompt": "Các câu sau đây đều đúng đối với màng lọc cầu thận và sự thấm qua màng, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự thấm qua màng phụ thuộc vào kích thước phân tử vật chất."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào nội mô mao mạch cầu thận có những khe hở với đường kính khoảng 160Å."
+        },
+        {
+          "key": "C",
+          "text": "Màng đáy có lỗ lọc đường kính khoảng 110Å."
+        },
+        {
+          "key": "D",
+          "text": "Toàn bộ albumin đều không được lọc qua màng lọc cầu thận."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q129",
+      "ordinal": 129,
+      "prompt": "Màng lọc cầu thận có cấu trúc sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào nội mô của mao mạch cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy."
+        },
+        {
+          "key": "C",
+          "text": "Các khoảng khe."
+        },
+        {
+          "key": "D",
+          "text": "Macula densa."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q130",
+      "ordinal": 130,
+      "prompt": "Động học của sự lọc cầu thận phụ thuộc các yếu tố sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất keo của máu trong mao mạch cầu thận."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất thủy tĩnh trong bao Bowman."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận và bao Bowman chống lại áp suất keo của máu mao mạch cầu thận."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q131",
+      "ordinal": 131,
+      "prompt": "Mức lọc cầu thận tăng lên là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Co tiểu động mạch vào."
+        },
+        {
+          "key": "B",
+          "text": "Kích thích thần kinh giao cảm thận."
+        },
+        {
+          "key": "C",
+          "text": "Giảm nồng độ protein huyết tương."
+        },
+        {
+          "key": "D",
+          "text": "Giảm dòng máu thận."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q132",
+      "ordinal": 132,
+      "prompt": "Mức lọc cầu thận bị chi phối bởi các yếu tố sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận tăng làm tăng lọc."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất keo của protein huyết tương giảm làm giảm lọc"
+        },
+        {
+          "key": "C",
+          "text": "Co tiểu động mạch vào làm giảm lọc."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch hệ thống tăng làm tăng lọc."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q133",
+      "ordinal": 133,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là đơn vị cấu trúc và chức năng của thận."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động giữa các nephron có mối liên hệ chặt chẽ với nhau."
+        },
+        {
+          "key": "C",
+          "text": "Có nhiệm vụ lọc và tạo thành nước tiểu."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt khi trẻ sinh ra đời."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q134",
+      "ordinal": 134,
+      "prompt": "Mức lọc cầu thận sẽ tăng trong điều kiện:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích máu tuần hoàn giảm."
+        },
+        {
+          "key": "B",
+          "text": "Sức cản tiểu động mạch vào tăng."
+        },
+        {
+          "key": "C",
+          "text": "Sức cản tiểu động mạch ra giảm."
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ protein huyết tương giảm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q135",
+      "ordinal": 135,
+      "prompt": "Tiêu chuẩn vàng để đo mức lọc cầu thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ thanh lọc inulin."
+        },
+        {
+          "key": "B",
+          "text": "Độ thanh lọc creatinin."
+        },
+        {
+          "key": "C",
+          "text": "Độ thanh lọc cystatin C."
+        },
+        {
+          "key": "D",
+          "text": "Độ thanh lọc ure."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q136",
+      "ordinal": 136,
+      "prompt": "Thành phần dịch lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giống thành phần của huyết tương."
+        },
+        {
+          "key": "B",
+          "text": "Không có tế bào máu và lượng protein cho phép nhỏ hơn 0,3g/24 giờ."
+        },
+        {
+          "key": "C",
+          "text": "Cl- và HCO3- cao hơn trong huyết tương khoảng 5%"
+        },
+        {
+          "key": "D",
+          "text": "Na+ và K+ thấp hơn trong huyết tương khoảng 5%"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q137",
+      "ordinal": 137,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng bài tiết ADH."
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng bài tiết Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Gây dãn mạch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q138",
+      "ordinal": 138,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng bài tiết ADH."
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng tái hấp thu natri tại ống lượn góp"
+        },
+        {
+          "key": "C",
+          "text": "Giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Gây dãn mạch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q139",
+      "ordinal": 139,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng tái hấp thu nước tại ống góp"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng bài tiết Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Gây dãn mạch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q140",
+      "ordinal": 140,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích hoạt trung tâm khát nước"
+        },
+        {
+          "key": "B",
+          "text": "Kích hoạt hệ thần kinh giao cảm"
+        },
+        {
+          "key": "C",
+          "text": "Dãn mạch"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q141",
+      "ordinal": 141,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tái hấp thu natri"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tái hấp thu nước"
+        },
+        {
+          "key": "C",
+          "text": "Dãn mạch"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q142",
+      "ordinal": 142,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tái hấp thu natri"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tái hấp thu nước"
+        },
+        {
+          "key": "C",
+          "text": "Ức chế trung tâm khát nước"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q143",
+      "ordinal": 143,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tái hấp thu natri"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tái hấp thu nước"
+        },
+        {
+          "key": "C",
+          "text": "Hệ thần kinh giao cảm"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q144",
+      "ordinal": 144,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là đơn vị cấu trúc và chức năng của thận."
+        },
+        {
+          "key": "B",
+          "text": "Là một đơn vị thận hoạt động độc lập."
+        },
+        {
+          "key": "C",
+          "text": "Có nhiệm vụ lọc và tạo thành nước tiểu."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt trước tuần 30 của giai đoạn bào thai."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q145",
+      "ordinal": 145,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích hoạt hệ thần kinh giao cảm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tái hấp thu nước"
+        },
+        {
+          "key": "C",
+          "text": "Ức chế bài tiết Aldosteron"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết ADH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q146",
+      "ordinal": 146,
+      "prompt": "Hoạt hoá hệ thống Renin – Angiotensin -Aldosteron gây, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tái hấp thu natri"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tái hấp thu nước"
+        },
+        {
+          "key": "C",
+          "text": "Ức chế bài tiết ADH"
+        },
+        {
+          "key": "D",
+          "text": "Kích hoạt trung tâm khát nước"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q147",
+      "ordinal": 147,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây co mạch."
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng bài tiết Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Giảm tái hấp nước tại ống góp tăng bài tiết nước tiểu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q148",
+      "ordinal": 148,
+      "prompt": "Ngưỡng glucose của thận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "165 mg/dL"
+        },
+        {
+          "key": "B",
+          "text": "170 mg/dL"
+        },
+        {
+          "key": "C",
+          "text": "175 mg/dL"
+        },
+        {
+          "key": "D",
+          "text": "180 mg/dL"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q149",
+      "ordinal": 149,
+      "prompt": "Chọn phát biểu ĐÚNG về ngưỡng đường của thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khi thấp hơn giá trị ngưỡng thì đường xuất hiện trong nước tiểu lượng ít; trên giá trị ngưỡng, đường xuất hiện trong nước tiểu lượng đáng kể"
+        },
+        {
+          "key": "B",
+          "text": "Trên giá trị ngưỡng, toàn bộ đường được đào thải ra nước tiểu"
+        },
+        {
+          "key": "C",
+          "text": "Mặc dù trên giá trị ngưỡng, đường vẫn được hấp thu hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Dựa trên giá trị ngưỡng đường của thận, không thể ứng dụng tìm đường trong nước tiểu để phát hiện sớm bệnh nhân có tăng đường huyết."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q150",
+      "ordinal": 150,
+      "prompt": "Chọn phát biểu ĐÚNG về ngưỡng đường của thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khi thấp hơn giá trị ngưỡng thì đường không xuất hiện trong nước tiểu; trên giá trị ngưỡng, đường sẽ xuất hiện trong nước tiểu"
+        },
+        {
+          "key": "B",
+          "text": "Trên giá trị ngưỡng, toàn bộ đường được đào thải ra nước tiểu"
+        },
+        {
+          "key": "C",
+          "text": "Mặc dù trên giá trị ngưỡng, đường vẫn được hấp thu hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Dựa trên giá trị ngưỡng đường của thận, có thể ứng dụng tìm đường trong nước tiểu để phát hiện sớm bệnh nhân có tăng đường huyết."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q151",
+      "ordinal": 151,
+      "prompt": "Chọn phát biểu ĐÚNG về ngưỡng đường của thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khi thấp hơn giá trị ngưỡng thì đường xuất hiện trong nước tiểu lượng ít; trên giá trị ngưỡng, đường xuất hiện trong nước tiểu lượng đáng kể"
+        },
+        {
+          "key": "B",
+          "text": "Khi trên giá trị ngưỡng, một phần đường trên ngưỡng được đào thải ra nước tiểu"
+        },
+        {
+          "key": "C",
+          "text": "Mặc dù trên giá trị ngưỡng, đường vẫn được hấp thu hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Dựa trên giá trị ngưỡng đường của thận, có thể ứng dụng tìm đường trong nước tiểu để phát hiện sớm bệnh nhân có tăng đường huyết."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q152",
+      "ordinal": 152,
+      "prompt": "Tại ống lượn gần, Na được tái hấp thu theo cơ chế đồng vận chuyển thuận với các chất sau, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amino acid"
+        },
+        {
+          "key": "B",
+          "text": "Ca2+"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin"
+        },
+        {
+          "key": "D",
+          "text": "Glucose"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q153",
+      "ordinal": 153,
+      "prompt": "Tại ống lượn gần, Na được tái hấp thu theo cơ chế đồng vận chuyển thuận với các chất sau, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amino acid"
+        },
+        {
+          "key": "B",
+          "text": "K+"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin"
+        },
+        {
+          "key": "D",
+          "text": "Glucose"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q154",
+      "ordinal": 154,
+      "prompt": "Tại ống lượn gần, Na được tái hấp thu theo cơ chế đồng vận chuyển thuận với các chất sau, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amino acid"
+        },
+        {
+          "key": "B",
+          "text": "HCO3-"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin"
+        },
+        {
+          "key": "D",
+          "text": "Glucose"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q155",
+      "ordinal": 155,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là đơn vị cấu trúc và chức năng của thận."
+        },
+        {
+          "key": "B",
+          "text": "Là một đơn vị thận hoạt động độc lập."
+        },
+        {
+          "key": "C",
+          "text": "Có nhiệm vụ lọc và tạo thành nước tiểu."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt sau sinh 1 năm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q156",
+      "ordinal": 156,
+      "prompt": "Tại ống lượn gần, Natri được tái hấp thu theo cơ chế đồng vận chuyển nghịch với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cl-"
+        },
+        {
+          "key": "B",
+          "text": "K+"
+        },
+        {
+          "key": "C",
+          "text": "H+"
+        },
+        {
+          "key": "D",
+          "text": "HCO3-"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q157",
+      "ordinal": 157,
+      "prompt": "Tại ống lượn gần, Natri được tái hấp thu theo cơ chế đồng vận chuyển nghịch với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ca++"
+        },
+        {
+          "key": "B",
+          "text": "K+"
+        },
+        {
+          "key": "C",
+          "text": "H+"
+        },
+        {
+          "key": "D",
+          "text": "Mg++"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q158",
+      "ordinal": 158,
+      "prompt": "Quá trình tái hấp thu và bài tiết tại ống lượn xa và ống góp, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lớn Na+ được hấp thu kèm theo với Cl-."
+        },
+        {
+          "key": "B",
+          "text": "Một số Na+ có thể hấp thu bằng cách trao đổi với K+ hoặc H+."
+        },
+        {
+          "key": "C",
+          "text": "Dưới ảnh hưởng của ADH, tế bào ống thận sẽ tăng khả năng thấm đối với nước."
+        },
+        {
+          "key": "D",
+          "text": "50% nước được tái hấp thu tại ống lượn xa và ống góp."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q159",
+      "ordinal": 159,
+      "prompt": "Sự bài tiết K+ tại thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi tăng K+: K+ sẽ được bài tiết chủ động ở quai Henle và ống lượn xa."
+        },
+        {
+          "key": "B",
+          "text": "Tốc độ bài tiết K+ phụ thuộc vào tốc độ hấp thu Na+ ở ống lượn xa và ống góp"
+        },
+        {
+          "key": "C",
+          "text": "Khi \\[K+\\] tăng ở ngoại bào thì aldosteron sẽ kích thích bài tiết K+ nhiều hơn."
+        },
+        {
+          "key": "D",
+          "text": "Sự bài tiết K+ ảnh hưởng bởi trạng thái toan kiềm."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q160",
+      "ordinal": 160,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Không được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q161",
+      "ordinal": 161,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid), CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ức chế bài tiết ADH."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế bài tiết Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Tăng độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Gây co mạch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q162",
+      "ordinal": 162,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid), CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây dãn mạch."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế bài tiết Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Tăng độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Tăng tái hấp thu nước tại ống góp"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q163",
+      "ordinal": 163,
+      "prompt": "Tác dụng của ANP (Atrial Natriuretic peptid), CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây dãn mạch."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế bài tiết ADH"
+        },
+        {
+          "key": "C",
+          "text": "Tăng độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Tăng tái hấp thu natri tại ống góp"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q164",
+      "ordinal": 164,
+      "prompt": "Na+ được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q165",
+      "ordinal": 165,
+      "prompt": "Na+ không được tái hấp thu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Nhánh xuống của quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q166",
+      "ordinal": 166,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nephron được thay mới sau mỗi 10 năm."
+        },
+        {
+          "key": "B",
+          "text": "Là một đơn vị thận hoạt động độc lập."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng nephron tăng dần theo thời gian."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt trước tuần 30 của giai đoạn bào thai."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q167",
+      "ordinal": 167,
+      "prompt": "Na+ không được tái hấp thu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhánh lên của quai Henle"
+        },
+        {
+          "key": "B",
+          "text": "Nhánh xuống của quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q168",
+      "ordinal": 168,
+      "prompt": "Lượng Na+ được tái hấp thu cành lên quai Henle:",
+      "options": [
+        {
+          "key": "A",
+          "text": "65%"
+        },
+        {
+          "key": "B",
+          "text": "35%"
+        },
+        {
+          "key": "C",
+          "text": "25%"
+        },
+        {
+          "key": "D",
+          "text": "10%"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q169",
+      "ordinal": 169,
+      "prompt": "Lượng nước được tái hấp thu ở cành xuống của quai Henle:",
+      "options": [
+        {
+          "key": "A",
+          "text": "65%"
+        },
+        {
+          "key": "B",
+          "text": "35%"
+        },
+        {
+          "key": "C",
+          "text": "25%"
+        },
+        {
+          "key": "D",
+          "text": "15%"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q170",
+      "ordinal": 170,
+      "prompt": "Nước được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q171",
+      "ordinal": 171,
+      "prompt": "Tại thận, 65% nước được tái hấp thu ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q172",
+      "ordinal": 172,
+      "prompt": "Nước không được tái hấp thu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Nhánh xuống của quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Nhánh lên của quai Henle"
+        },
+        {
+          "key": "D",
+          "text": "Ống lượn xa và ống góp"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q173",
+      "ordinal": 173,
+      "prompt": "Lượng ure được lọc qua màng lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "text": "50%"
+        },
+        {
+          "key": "C",
+          "text": "60%"
+        },
+        {
+          "key": "D",
+          "text": "100%"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q174",
+      "ordinal": 174,
+      "prompt": "Lượng ure được tái hấp thu tại ống lượn gần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "text": "50%"
+        },
+        {
+          "key": "C",
+          "text": "60%"
+        },
+        {
+          "key": "D",
+          "text": "100%"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q175",
+      "ordinal": 175,
+      "prompt": "Lượng ure được bài tiết vào đỉnh của quai Henle:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "text": "50%"
+        },
+        {
+          "key": "C",
+          "text": "60%"
+        },
+        {
+          "key": "D",
+          "text": "100%"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q176",
+      "ordinal": 176,
+      "prompt": "Lượng ure được tái hấp thu tại ống góp phần tuỷ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "text": "50%"
+        },
+        {
+          "key": "C",
+          "text": "60%"
+        },
+        {
+          "key": "D",
+          "text": "100%"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q177",
+      "ordinal": 177,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nephron được thay mới sau mỗi 10 năm."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động giữa các nephron có mối liên hệ chặt chẽ với nhau."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng nephron giảm dần theo thời gian."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt trước tuần 30 của giai đoạn bào thai."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q178",
+      "ordinal": 178,
+      "prompt": "Lượng ure được bài xuất theo nước tiểu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "40%"
+        },
+        {
+          "key": "B",
+          "text": "50%"
+        },
+        {
+          "key": "C",
+          "text": "60%"
+        },
+        {
+          "key": "D",
+          "text": "100%"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q179",
+      "ordinal": 179,
+      "prompt": "Canxi được tái hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống lượn gần"
+        },
+        {
+          "key": "B",
+          "text": "Quai Henle"
+        },
+        {
+          "key": "C",
+          "text": "Ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Ống góp"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q180",
+      "ordinal": 180,
+      "prompt": "Canxi được tái hấp thu chủ yếu tại ống lượn gần khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "80%"
+        },
+        {
+          "key": "B",
+          "text": "60%"
+        },
+        {
+          "key": "C",
+          "text": "40%"
+        },
+        {
+          "key": "D",
+          "text": "20%"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q181",
+      "ordinal": 181,
+      "prompt": "Nồng độ thẩm thấu của dịch lọc tại đỉnh của quai Henle:",
+      "options": [
+        {
+          "key": "A",
+          "text": "285mOsmol/L"
+        },
+        {
+          "key": "B",
+          "text": "600mOsmol/L"
+        },
+        {
+          "key": "C",
+          "text": "1200mOsmol/L"
+        },
+        {
+          "key": "D",
+          "text": "1800mOsmol/L"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q182",
+      "ordinal": 182,
+      "prompt": "So với lưu lượng máu thận, lưu lượng máu vùng tuỷ thận chiếm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1-2%"
+        },
+        {
+          "key": "B",
+          "text": "10%"
+        },
+        {
+          "key": "C",
+          "text": "20%"
+        },
+        {
+          "key": "D",
+          "text": "50%"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q183",
+      "ordinal": 183,
+      "prompt": "Sự bài tiết K+ chịu ảnh hưởng bởi, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trạng thái toan kiềm"
+        },
+        {
+          "key": "B",
+          "text": "Aldosteron"
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động của bơm Na+- K+ - ATPase"
+        },
+        {
+          "key": "D",
+          "text": "ADH."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q184",
+      "ordinal": 184,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q185",
+      "ordinal": 185,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Được bài tiết tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được tái hấp thu ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q186",
+      "ordinal": 186,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Không được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Không gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q187",
+      "ordinal": 187,
+      "prompt": "Tiêu chuẩn của chất dùng đo lọc cầu thận, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được lọc tự do qua cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Không được tái hấp thu tại ống thận"
+        },
+        {
+          "key": "C",
+          "text": "Không được bài tiết ở ống thận"
+        },
+        {
+          "key": "D",
+          "text": "Có thể gắn với protein trong huyết tương."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q188",
+      "ordinal": 188,
+      "prompt": "Cấu trúc nephron, CHỌN CÂU ĐÚNG:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nephron được thay mới sau mỗi 10 năm."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động giữa các nephron có mối liên hệ chặt chẽ với nhau."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng nephron giảm dần theo thời gian."
+        },
+        {
+          "key": "D",
+          "text": "Quá trình thành lập nephron chấm dứt sau sinh 1 năm."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q189",
+      "ordinal": 189,
+      "prompt": "Câu nào sau đây đúng với renin:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Renin được bài tiết bởi tế bào cầu thận"
+        },
+        {
+          "key": "B",
+          "text": "Tăng huyết áp động mạch thận gây kích thích sự bài tiết renin"
+        },
+        {
+          "key": "C",
+          "text": "Renin biến đổi angiotensinogen thành angiotensin I"
+        },
+        {
+          "key": "D",
+          "text": "Renin biến đổi angiotensin I thành angiotensin II"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q190",
+      "ordinal": 190,
+      "prompt": "Thuốc lợi tiểu có thể làm tăng K+ máu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ức chế men CA (carbonic anhydrase)."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế tái hấp thu Na+ ở quai Henle."
+        },
+        {
+          "key": "C",
+          "text": "Ức chế tái hấp thu Na+ ở ống lượn gần."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế Aldosteron."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q191",
+      "ordinal": 191,
+      "prompt": "So sánh với inulin, creatinin không phải là tiêu chuẩn vàng để đo mức lọc cầu thận vì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Creatinin gắn kết với protein trong huyết tương."
+        },
+        {
+          "key": "B",
+          "text": "Creatinin được tái hấp thu 1 phần tại ống thận."
+        },
+        {
+          "key": "C",
+          "text": "Creatinin được bài tiết thêm 1 phần tại ống thận."
+        },
+        {
+          "key": "D",
+          "text": "Creatinin là một chất ngoại sinh, rất độc đối với cơ thể."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tiet-nieu-q192",
+      "ordinal": 192,
+      "prompt": "Hormon nào sau đây do thận tiết ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Renin, erythropoietin."
+        },
+        {
+          "key": "B",
+          "text": "Cortisol, ADH"
+        },
+        {
+          "key": "C",
+          "text": "Aldosteron"
+        },
+        {
+          "key": "D",
+          "text": "Angiotensinogen."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tiet-nieu-q193",
+      "ordinal": 193,
+      "prompt": "Đặc điểm dịch lọc cầu thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thành phần như huyết tương trong máu động mạch."
+        },
+        {
+          "key": "B",
+          "text": "Có thành phần protein như huyết tương."
+        },
+        {
+          "key": "C",
+          "text": "Có thành phần giống dịch bạch huyết thu nhận từ ống ngực."
+        },
+        {
+          "key": "D",
+          "text": "Có cùng áp suất thẩm thấu với huyết tương."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q194",
+      "ordinal": 194,
+      "prompt": "Cơ chế tái hấp thu glucose ở ống thận:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glucose được tái hấp thu ở tất cả các đoạn của ống thận."
+        },
+        {
+          "key": "B",
+          "text": "Glucose được tái hấp thu ở ống lượn gần theo cơ chế vận chuyển tích cực thứ phát."
+        },
+        {
+          "key": "C",
+          "text": "Không phụ thuộc vào nồng độ glucose trong máu."
+        },
+        {
+          "key": "D",
+          "text": "Ngưỡng đường của thận là 160mg%."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q195",
+      "ordinal": 195,
+      "prompt": "Các yếu tố ảnh hưởng đến độ lọc cầu thận (GFR): CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất keo tăng làm giảm độ lọc cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Co tiểu động mạch vào làm tăng độ lọc cầu thận"
+        },
+        {
+          "key": "C",
+          "text": "Co mạnh và lâu tiểu động mạch ra làm giảm độ lọc cầu thận"
+        },
+        {
+          "key": "D",
+          "text": "Khi huyết áp bằng 0mmHg, độ lọc cầu thận sẽ bằng 0ml/phút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tiet-nieu-q196",
+      "ordinal": 196,
+      "prompt": "Các câu sau đây đều đúng đối với màng lọc cầu thận và sự thấm qua màng, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự thấm qua màng phụ thuộc vào kích thước phân tử vật chất."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào nội mô mao mạch cầu thận có những khe hở với đường kính khoảng 160Å."
+        },
+        {
+          "key": "C",
+          "text": "Màng đáy có lỗ lọc đường kính khoảng 110Å."
+        },
+        {
+          "key": "D",
+          "text": "Toàn bộ albumin đều không được lọc qua màng lọc cầu thận."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q197",
+      "ordinal": 197,
+      "prompt": "Màng lọc cầu thận có cấu trúc sau, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào nội mô của mao mạch cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy."
+        },
+        {
+          "key": "C",
+          "text": "Các khoảng khe."
+        },
+        {
+          "key": "D",
+          "text": "Macula densa."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tiet-nieu-q198",
+      "ordinal": 198,
+      "prompt": "Động học của sự lọc cầu thận phụ thuộc các yếu tố sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất thủy tĩnh của mao mạch cầu thận."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất keo của máu trong mao mạch cầu thận."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất thủy tĩnh trong bao Bowman."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất keo của bao Bowman."
+        }
+      ],
+      "correctKey": "D"
+    }
+  ]
+}

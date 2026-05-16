@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - MediQuiz</title>
+
+    <!-- Fonts: Lora (Tiêu đề chính) và Inter (Dữ liệu, Bảng biểu) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Khởi tạo Theme sớm để chống chớp (FOUC) -->
+    <script>
+        const savedTheme = localStorage.getItem('lms-admin-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <style>
+        /* ==========================================================================
+           1. CSS VARIABLES (Hệ thống màu sắc & biến cục bộ)
+           ========================================================================== */
+        :root {
+            --bg-body: #FDFDFB;
+            --bg-surface: #FFFFFF;
+            --bg-sidebar: #F9F9F8;
+            --ink-dark: #111111;
+            --ink-medium: #555555;
+            --ink-light: #E5E5E5;
+            --ink-border: #D4D4D4;
+
+            --accent: #2563EB;
+            --accent-bg: #EFF6FF;
+            --success: #059669;
+            --success-bg: #ECFDF5;
+            --danger: #DC2626;
+            --danger-bg: #FEF2F2;
+            --warning: #D97706;
+            --warning-bg: #FFFBEB;
+
+            --font-heading: 'Lora', serif;
+            --font-data: 'Inter', sans-serif;
+
+            --z-content: 1;
+            --z-topbar: 100;
+            --z-overlay: 900;
+            --z-sidebar: 1000;
+        }
+
+        [data-theme="dark"] {
+            --bg-body: #121212;
+            --bg-surface: #18181B;
+            --bg-sidebar: #111111;
+            --ink-dark: #F3F4F6;
+            --ink-medium: #A1A1AA;
+            --ink-light: #27272A;
+            --ink-border: #3F3F46;
+
+            --accent: #60A5FA;
+            --accent-bg: rgba(37, 99, 235, 0.2);
+            --success: #34D399;
+            --success-bg: rgba(5, 150, 105, 0.2);
+            --danger: #F87171;
+            --danger-bg: rgba(220, 38, 38, 0.2);
+            --warning: #FBBF24;
+            --warning-bg: rgba(217, 119, 6, 0.2);
+        }
+
+        /* ==========================================================================
+           2. BASE & UTILITIES (Reset & Tiện ích tái sử dụng)
+           ========================================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--ink-dark);
+            font-family: var(--font-data);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            overflow: hidden;
+            /* Ngăn scroll ngoài vùng layout chính */
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: var(--font-heading);
+            color: var(--ink-dark);
+            font-weight: 600;
+        }
+
+        /* Classes Tiện ích */
+        .text-muted {
+            color: var(--ink-medium);
+        }
+
+        .text-danger {
+            color: var(--danger);
+        }
+
+        .text-success {
+            color: var(--success);
+        }
+
+        .font-mono {
+            font-family: monospace;
+        }
+
+        .mb-1 {
+            margin-bottom: 1rem;
+        }
+
+        /* ==========================================================================
+           3. LAYOUT (Cấu trúc khung chính)
+           ========================================================================== */
+        .app-layout {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .sidebar {
+            width: 260px;
+            background-color: var(--bg-sidebar);
+            border-right: 1px solid var(--ink-border);
+            display: flex;
+            flex-direction: column;
+            padding: 1.5rem 0;
+            z-index: var(--z-sidebar);
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            flex-shrink: 0;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+            z-index: var(--z-content);
+        }
+
+        .topbar {
+            height: 70px;
+            flex-shrink: 0;
+            /* Sửa lỗi bị ép nhỏ khi nội dung dưới dài */
+            border-bottom: 1px solid var(--ink-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+            background-color: var(--bg-surface);
+            z-index: var(--z-topbar);
+        }
+
+        .content-scroll {
+            flex: 1;
+            overflow-y: auto;
+            /* Cho phép cuộn nội dung trong vùng này */
+            padding: 2rem;
+            background-color: var(--bg-body);
+        }
+
+        /* Lớp phủ màn hình khi mở menu trên mobile */
+        .sidebar-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: var(--z-overlay);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            backdrop-filter: blur(2px);
+        }
+
+        /* ==========================================================================
+           4. COMPONENTS (Các thành phần UI)
+           ========================================================================== */
+
+        /* --- Sidebar Navigation --- */
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0 1.5rem 2rem;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            border-bottom: 1px solid var(--ink-border);
+            margin-bottom: 1.5rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            padding: 0 1rem;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            color: var(--ink-medium);
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .nav-item:hover {
+            color: var(--ink-dark);
+            background-color: var(--ink-light);
+        }
+
+        .nav-item.active {
+            color: var(--ink-dark);
+            background-color: var(--bg-surface);
+            border-color: var(--ink-border);
+            font-weight: 600;
+        }
+
+        /* --- Topbar Elements --- */
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--bg-body);
+            border: 1px solid var(--ink-border);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            width: 300px;
+        }
+
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            color: var(--ink-dark);
+            width: 100%;
+            font-family: var(--font-data);
+        }
+
+        .top-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .icon-btn {
+            background: transparent;
+            border: 1px solid var(--ink-border);
+            color: var(--ink-medium);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .icon-btn:hover {
+            background: var(--ink-light);
+            color: var(--ink-dark);
+        }
+
+        .avatar-sm {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--ink-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.75rem;
+            color: var(--ink-medium);
+            border: 1px solid var(--ink-border);
+        }
+
+        /* --- Page Header & Buttons --- */
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid var(--ink-dark);
+            padding-bottom: 1rem;
+        }
+
+        .page-header h1 {
+            font-size: 2rem;
+            margin: 0;
+        }
+
+        .btn-primary {
+            background: var(--ink-dark);
+            color: var(--bg-surface);
+            border: 1px solid var(--ink-dark);
+            padding: 0.5rem 1rem;
+            font-family: var(--font-data);
+            font-weight: 500;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--ink-dark);
+        }
+
+        /* Nút phụ (Secondary Button) */
+        .btn-secondary {
+            background: transparent;
+            color: var(--ink-dark);
+            border: 1px solid var(--ink-border);
+            padding: 0.5rem 1rem;
+            font-family: var(--font-data);
+            font-weight: 500;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background: var(--ink-light);
+        }
+
+        /* --- Nested Table (Dòng mở rộng cho Môn học) --- */
+        .parent-row {
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .parent-row:hover {
+            background-color: var(--bg-body) !important;
+        }
+
+        .parent-row.expanded {
+            background-color: var(--bg-sidebar);
+            border-left: 3px solid var(--accent);
+        }
+
+        .parent-row.expanded .toggle-icon {
+            transform: rotate(180deg);
+        }
+
+        .child-row {
+            display: none;
+        }
+
+        .child-row.open {
+            display: table-row;
+        }
+
+        .child-content {
+            padding: 1.5rem 2rem 2rem 4rem;
+            background-color: var(--bg-sidebar);
+            border-bottom: 1px solid var(--ink-border);
+            box-shadow: inset 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+
+        .category-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .category-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .sub-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--ink-border);
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+            background: var(--bg-surface);
+            transition: border-color 0.2s;
+        }
+
+        .sub-item:hover {
+            border-color: var(--ink-dark);
+        }
+
+        .sub-item-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        /* --- KPI Cards --- */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .kpi-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--ink-border);
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            border-radius: 8px;
+        }
+
+        .kpi-title {
+            font-size: 0.875rem;
+            color: var(--ink-medium);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .kpi-value {
+            font-size: 2.5rem;
+            font-family: var(--font-heading);
+            color: var(--ink-dark);
+            line-height: 1;
+        }
+
+        .kpi-trend {
+            font-size: 0.875rem;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            font-weight: 500;
+        }
+
+        /* --- Data Tables --- */
+        .table-container {
+            background: var(--bg-surface);
+            border: 1px solid var(--ink-border);
+            overflow-x: auto;
+            border-radius: 8px;
+        }
+
+        /* Tùy chỉnh thanh cuộn cho bảng để không đè lên nội dung (Fix theo ảnh chụp) */
+        .table-container::-webkit-scrollbar {
+            height: 8px;
+            width: 8px;
+        }
+
+        .table-container::-webkit-scrollbar-track {
+            background: var(--bg-body);
+            border-radius: 0 0 8px 8px;
+        }
+
+        .table-container::-webkit-scrollbar-thumb {
+            background-color: var(--ink-border);
+            border-radius: 4px;
+        }
+
+        .table-container::-webkit-scrollbar-thumb:hover {
+            background-color: var(--ink-medium);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 800px;
+        }
+
+        th,
+        td {
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--ink-light);
+        }
+
+        th {
+            font-weight: 600;
+            color: var(--ink-medium);
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background-color: var(--bg-sidebar);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background-color: var(--bg-body);
+        }
+
+        .user-cell {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.6rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            font-family: monospace;
+            border: 1px solid transparent;
+            white-space: nowrap;
+        }
+
+        .badge.active {
+            background: var(--success-bg);
+            color: var(--success);
+            border-color: var(--success);
+        }
+
+        .badge.inactive {
+            background: var(--ink-light);
+            color: var(--ink-medium);
+            border-color: var(--ink-border);
+        }
+
+        .badge.warning {
+            background: var(--warning-bg);
+            color: var(--warning);
+            border-color: var(--warning);
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .action-btn {
+            background: none;
+            border: none;
+            color: var(--ink-medium);
+            cursor: pointer;
+            font-size: 1.25rem;
+            transition: color 0.2s;
+        }
+
+        .action-btn:hover {
+            color: var(--ink-dark);
+        }
+
+        /* --- Simple CSS Chart --- */
+        .chart-box {
+            border: 1px solid var(--ink-border);
+            padding: 1.5rem;
+            background: var(--bg-surface);
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+
+        .css-chart {
+            display: flex;
+            align-items: flex-end;
+            gap: 1rem;
+            height: 160px;
+            padding-top: 1rem;
+            border-bottom: 1px solid var(--ink-border);
+        }
+
+        .bar-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .bar-col span {
+            font-size: 0.75rem;
+            color: var(--ink-medium);
+            font-weight: 500;
+        }
+
+        .bar {
+            width: 100%;
+            max-width: 40px;
+            background: var(--ink-dark);
+            transition: height 1s ease;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 4px;
+        }
+
+        [data-theme="dark"] .bar {
+            background: var(--ink-medium);
+        }
+
+        /* --- Section Toggling --- */
+        .admin-section {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .admin-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ==========================================================================
+           6. COURSE MANAGEMENT MODAL (Plain Paper Style)
+           ========================================================================== */
+        .course-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            backdrop-filter: blur(4px);
+        }
+
+        .course-modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .course-modal {
+            width: 95vw;
+            height: 90vh;
+            background: var(--bg-body);
+            border-radius: 12px;
+            border: 1px solid var(--ink-border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transform: translateY(20px) scale(0.98);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .course-modal-overlay.active .course-modal {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 2rem;
+            border-bottom: 1px solid var(--ink-border);
+            background: var(--bg-surface);
+        }
+
+        .modal-header h2 {
+            font-size: 1.5rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .modal-body {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        /* Left Nav: Sẽ phóng bự (flex: 1) khi chưa chọn, và thu nhỏ (flex: 0 0 300px) khi đã chọn */
+        .modal-nav {
+            flex: 1;
+            background: var(--bg-sidebar);
+            border-right: 1px solid var(--ink-border);
+            padding: 2rem;
+            overflow-y: auto;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Căn giữa khi bự */
+        }
+
+        .modal-nav.shrinked {
+            flex: 0 0 280px;
+            align-items: flex-start;
+            padding: 1.5rem;
+        }
+
+        .nav-list {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .chapter-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.25rem;
+            background: var(--bg-surface);
+            border: 1px solid var(--ink-border);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .chapter-item:hover {
+            border-color: var(--ink-dark);
+            transform: translateY(-2px);
+        }
+
+        .chapter-item.active {
+            border-color: var(--accent);
+            box-shadow: inset 4px 0 0 var(--accent);
+            background: var(--bg-body);
+        }
+
+        /* Right Content Area */
+        .modal-content-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-surface);
+            opacity: 1;
+            transition: opacity 0.3s ease;
+            overflow: hidden;
+        }
+
+        .modal-content-area.hidden {
+            display: none;
+            opacity: 0;
+        }
+
+        .view-tabs {
+            display: flex;
+            border-bottom: 1px solid var(--ink-border);
+            background: var(--bg-sidebar);
+        }
+
+        .view-tab {
+            padding: 1rem 2rem;
+            border: none;
+            background: transparent;
+            color: var(--ink-medium);
+            font-family: var(--font-data);
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .view-tab:hover {
+            color: var(--ink-dark);
+        }
+
+        .view-tab.active {
+            color: var(--ink-dark);
+            border-bottom-color: var(--ink-dark);
+            font-weight: 600;
+        }
+
+        .view-pane {
+            flex: 1;
+            overflow-y: auto;
+            padding: 2rem;
+            display: none;
+        }
+
+        .view-pane.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        /* UI Render Style (Demo) */
+        .q-card {
+            border: 1px solid var(--ink-border);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        .q-text {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .q-option {
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--ink-light);
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .q-option.correct {
+            border-color: var(--success);
+            background: var(--success-bg);
+        }
+
+        /* Code Render Style */
+        .code-editor {
+            width: 100%;
+            height: 100%;
+            font-family: monospace;
+            font-size: 0.9rem;
+            padding: 1.5rem;
+            background: var(--bg-sidebar);
+            color: var(--ink-dark);
+            border: 1px solid var(--ink-border);
+            border-radius: 8px;
+            outline: none;
+            white-space: pre;
+            overflow-x: auto;
+            line-height: 1.5;
+            resize: none;
+            transition: border-color 0.3s;
+        }
+
+        .code-editor.error {
+            border-color: var(--danger);
+            box-shadow: 0 0 0 2px var(--danger-bg);
+        }
+
+        /* --- Editable UI View Styles --- */
+        .editable-q-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .edit-q-card {
+            border: 1px solid var(--ink-border);
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: var(--bg-body);
+        }
+
+        .edit-q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .edit-q-number {
+            font-weight: 600;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+        }
+
+        .inline-input {
+            width: 100%;
+            background: transparent;
+            border: 1px solid transparent;
+            border-bottom-color: var(--ink-border);
+            color: var(--ink-dark);
+            font-family: var(--font-data);
+            font-size: 1rem;
+            padding: 0.5rem 0;
+            outline: none;
+            transition: all 0.2s;
+            resize: vertical;
+        }
+
+        .inline-input:focus {
+            border-bottom-color: var(--ink-dark);
+        }
+
+        textarea.inline-input {
+            min-height: 40px;
+        }
+
+        .edit-options {
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .edit-opt-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .edit-opt-row input[type="radio"] {
+            accent-color: var(--ink-dark);
+            width: 1.1rem;
+            height: 1.1rem;
+            cursor: pointer;
+        }
+
+        .btn-text {
+            background: none;
+            border: none;
+            color: var(--accent);
+            font-weight: 500;
+            font-family: var(--font-data);
+            cursor: pointer;
+            padding: 0.5rem 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .btn-text:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+
+        /* ==========================================================================
+           7. RESPONSIVE & MOBILE
+           ========================================================================== */
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--ink-dark);
+            cursor: pointer;
+        }
+
+        @media (max-width: 900px) {
+            .sidebar {
+                position: fixed;
+                left: -260px;
+                /* Ẩn ra ngoài màn hình */
+                height: 100vh;
+                box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+            }
+
+            .sidebar.open {
+                transform: translateX(260px);
+            }
+
+            .sidebar-overlay.active {
+                display: block;
+                opacity: 1;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .search-box {
+                display: none;
+            }
+
+            /* Ẩn trên mobile để tiết kiệm diện tích */
+            .topbar {
+                padding: 0 1rem;
+            }
+
+            .content-scroll {
+                padding: 1rem;
+            }
+
+            .page-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <i class="ph-fill ph-stethoscope"></i>
+                MediQuiz
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item active" data-target="dashboard">
+                    <i class="ph ph-squares-four"></i> Tổng quan
+                </div>
+                <div class="nav-item" data-target="users">
+                    <i class="ph ph-users"></i> Quản lý thành viên
+                </div>
+                <div class="nav-item" data-target="courses">
+                    <i class="ph ph-books"></i> Quản lý môn học
+                </div>
+                <div class="nav-item" data-target="reports">
+                    <i class="ph ph-chart-line-up"></i> Báo cáo điểm số
+                </div>
+                <div style="margin: 1rem 0; border-top: 1px dashed var(--ink-border);"></div>
+                <div class="nav-item">
+                    <i class="ph ph-gear"></i> Cài đặt hệ thống
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Lớp phủ cho mobile -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <button class="mobile-toggle" id="mobile-toggle"><i class="ph ph-list"></i></button>
+                <div class="search-box">
+                    <i class="ph ph-magnifying-glass text-muted"></i>
+                    <input type="text" placeholder="Tìm kiếm tài khoản, khóa học...">
+                </div>
+                <div class="top-actions">
+                    <button class="icon-btn" id="theme-toggle" title="Đổi giao diện">
+                        <i class="ph ph-moon" id="theme-icon"></i>
+                    </button>
+                    <button class="icon-btn" title="Thông báo">
+                        <i class="ph ph-bell"></i>
+                    </button>
+                    <div class="avatar-sm"
+                        style="background: var(--ink-dark); color: var(--bg-surface); border-color: var(--ink-dark); cursor: pointer;"
+                        title="Tài khoản Admin">
+                        AD
+                    </div>
+                </div>
+            </header>
+
+            <!-- Scrollable Content Area -->
+            <div class="content-scroll">
+
+                <!-- SECTION 1: TỔNG QUAN -->
+                <section id="dashboard" class="admin-section active">
+                    <div class="page-header">
+                        <h1>Tổng quan hệ thống</h1>
+                        <span class="text-muted font-mono">Cập nhật: Hôm nay, 08:30 AM</span>
+                    </div>
+
+                    <!-- KPIs -->
+                    <div class="kpi-grid">
+                        <div class="kpi-card">
+                            <div class="kpi-title">Tổng Học Viên</div>
+                            <div class="kpi-value">2,450</div>
+                            <div class="kpi-trend text-success"><i class="ph-bold ph-trend-up"></i> +12% so với tháng
+                                trước</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-title">Lượt Làm Bài (Tuần)</div>
+                            <div class="kpi-value">18,204</div>
+                            <div class="kpi-trend text-success"><i class="ph-bold ph-trend-up"></i> +5.4% so với tuần
+                                trước</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-title">Môn Học Mở</div>
+                            <div class="kpi-value">12</div>
+                            <div class="kpi-trend text-muted"><i class="ph-bold ph-minus"></i> Không đổi</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-title">Tỷ lệ hoàn thành</div>
+                            <div class="kpi-value">68%</div>
+                            <div class="kpi-trend text-danger"><i class="ph-bold ph-trend-down"></i> -2% so với tháng
+                                trước</div>
+                        </div>
+                    </div>
+
+                    <!-- Thống kê truy cập (CSS Chart) -->
+                    <h3 class="mb-1">Hoạt động luyện thi 7 ngày qua</h3>
+                    <div class="chart-box">
+                        <div class="css-chart">
+                            <div class="bar-col">
+                                <div class="bar" style="height: 40%;"></div><span>T2</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 65%;"></div><span>T3</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 85%;"></div><span>T4</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 50%;"></div><span>T5</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 70%;"></div><span>T6</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 100%;"></div><span>T7</span>
+                            </div>
+                            <div class="bar-col">
+                                <div class="bar" style="height: 90%;"></div><span>CN</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 2: QUẢN LÝ THÀNH VIÊN -->
+                <section id="users" class="admin-section">
+                    <div class="page-header">
+                        <h1>Quản lý thành viên</h1>
+                        <button class="btn-primary"><i class="ph-bold ph-plus"></i> Thêm học viên</button>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Học viên</th>
+                                    <th>Mã SV / Email</th>
+                                    <th>Tiến độ TB</th>
+                                    <th>Trạng thái</th>
+                                    <th>Hành động</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="avatar-sm">NA</div>
+                                            <div>
+                                                <div style="font-weight: 500; color: var(--ink-dark);">Nguyễn Văn A
+                                                </div>
+                                                <div style="font-size: 0.8rem;" class="text-muted">Y Khoa K45</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="font-mono">20510101<br><span class="text-muted">nva@med.edu.vn</span>
+                                    </td>
+                                    <td>75%</td>
+                                    <td><span class="badge active">Hoạt động</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn" title="Chỉnh sửa"><i
+                                                    class="ph ph-pencil-simple"></i></button>
+                                            <button class="action-btn text-danger" title="Xóa"><i
+                                                    class="ph ph-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="avatar-sm">TB</div>
+                                            <div>
+                                                <div style="font-weight: 500; color: var(--ink-dark);">Trần Thị B</div>
+                                                <div style="font-size: 0.8rem;" class="text-muted">Răng Hàm Mặt K46
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="font-mono">21520102<br><span class="text-muted">ttb@med.edu.vn</span>
+                                    </td>
+                                    <td>42%</td>
+                                    <td><span class="badge active">Hoạt động</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn" title="Chỉnh sửa"><i
+                                                    class="ph ph-pencil-simple"></i></button>
+                                            <button class="action-btn text-danger" title="Xóa"><i
+                                                    class="ph ph-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="avatar-sm">LC</div>
+                                            <div>
+                                                <div style="font-weight: 500; color: var(--ink-dark);">Lê Thành C</div>
+                                                <div style="font-size: 0.8rem;" class="text-muted">Dược học K44</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="font-mono">19530103<br><span class="text-muted">ltc@med.edu.vn</span>
+                                    </td>
+                                    <td>0%</td>
+                                    <td><span class="badge inactive">Khóa</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn" title="Chỉnh sửa"><i
+                                                    class="ph ph-pencil-simple"></i></button>
+                                            <button class="action-btn" title="Khôi phục"><i
+                                                    class="ph ph-arrow-counter-clockwise"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- SECTION 3: QUẢN LÝ MÔN HỌC -->
+                <section id="courses" class="admin-section">
+                    <div class="page-header">
+                        <h1>Quản lý môn học</h1>
+                        <div style="display: flex; gap: 0.75rem;">
+                            <button class="btn-secondary"><i class="ph-bold ph-file-arrow-up"></i> Import JSON</button>
+                            <button class="btn-primary" id="btn-add-course"><i class="ph-bold ph-plus"></i> Thêm môn
+                                học</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table id="courses-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã Môn</th>
+                                    <th>Tên Môn Học</th>
+                                    <th>Số Câu Hỏi</th>
+                                    <th>Học kỳ áp dụng</th>
+                                    <th>Trạng thái</th>
+                                    <th>Hành động</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="font-mono" style="font-weight: 600;">SL002</td>
+                                    <td>
+                                        <div style="font-weight: 500;">Sinh Lý 2</div>
+                                        <div class="text-muted" style="font-size: 0.8rem;">5 file dữ liệu</div>
+                                    </td>
+                                    <td>555 câu</td>
+                                    <td>Y2 - HK1</td>
+                                    <td><span class="badge active">Công khai</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn text-accent open-course-modal" data-id="SL002"
+                                                data-name="Sinh Lý 2" title="Quản lý dữ liệu môn"><i
+                                                    class="ph-fill ph-eye"></i></button>
+                                            <button class="action-btn text-danger" title="Xóa môn học"><i
+                                                    class="ph ph-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="font-mono" style="font-weight: 600;">GP001</td>
+                                    <td>
+                                        <div style="font-weight: 500;">Giải Phẫu Học</div>
+                                        <div class="text-muted" style="font-size: 0.8rem;">12 file dữ liệu</div>
+                                    </td>
+                                    <td>820 câu</td>
+                                    <td>Y1 - HK1</td>
+                                    <td><span class="badge active">Công khai</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn text-accent open-course-modal" data-id="GP001"
+                                                data-name="Giải Phẫu Học" title="Quản lý dữ liệu môn"><i
+                                                    class="ph-fill ph-eye"></i></button>
+                                            <button class="action-btn text-danger" title="Xóa môn học"><i
+                                                    class="ph ph-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="font-mono" style="font-weight: 600;">DL001</td>
+                                    <td>
+                                        <div style="font-weight: 500;">Dược Lý Cơ Bản</div>
+                                        <div class="text-muted" style="font-size: 0.8rem;">Đang soạn thảo</div>
+                                    </td>
+                                    <td><i class="text-muted">Đang cập nhật</i></td>
+                                    <td>Y2 - HK2</td>
+                                    <td><span class="badge warning">Bản nháp</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="action-btn text-accent open-course-modal" data-id="DL001"
+                                                data-name="Dược Lý Cơ Bản" title="Quản lý dữ liệu môn"><i
+                                                    class="ph-fill ph-eye"></i></button>
+                                            <button class="action-btn text-danger" title="Xóa môn học"><i
+                                                    class="ph ph-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- MODAL QUẢN LÝ TẬP TRUNG MÔN HỌC -->
+    <div class="course-modal-overlay" id="course-modal-overlay">
+        <div class="course-modal">
+            <div class="modal-header">
+                <h2><i class="ph-fill ph-books"></i> <span id="modal-course-title">Tên Môn Học</span></h2>
+                <div style="display: flex; gap: 1rem;">
+                    <button class="btn-primary"><i class="ph-bold ph-floppy-disk"></i> Lưu thay đổi</button>
+                    <button class="icon-btn" id="close-course-modal" title="Đóng"><i class="ph-bold ph-x"></i></button>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <!-- Nav Trái (Phóng to khi trống, thu nhỏ khi có content) -->
+                <div class="modal-nav" id="modal-nav">
+                    <h3 style="margin-bottom: 1.5rem; align-self: flex-start; width: 100%; max-width: 600px;">
+                        Danh mục dữ liệu
+                    </h3>
+
+                    <!-- Nhóm 1: Chương -->
+                    <div class="nav-category-group" style="width: 100%; max-width: 600px; margin-bottom: 2rem;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--ink-border); padding-bottom: 0.5rem; margin-bottom: 1rem;">
+                            <span class="text-muted"
+                                style="font-weight: 600; text-transform: uppercase; font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    class="ph-fill ph-folder"></i> Ngân hàng câu hỏi</span>
+                            <button class="icon-btn" id="btn-add-chapter-modal"
+                                style="width: 28px; height: 28px; font-size: 1rem;" title="Thêm chương mới"><i
+                                    class="ph-bold ph-plus"></i></button>
+                        </div>
+                        <div class="nav-list" id="modal-chapter-list">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Nhóm 2: Đề thi -->
+                    <div class="nav-category-group" style="width: 100%; max-width: 600px;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--ink-border); padding-bottom: 0.5rem; margin-bottom: 1rem;">
+                            <span class="text-muted"
+                                style="font-weight: 600; text-transform: uppercase; font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    class="ph-fill ph-file-text"></i> Đề thi cấu trúc</span>
+                            <button class="icon-btn" id="btn-add-exam-modal"
+                                style="width: 28px; height: 28px; font-size: 1rem;" title="Thêm đề thi mới"><i
+                                    class="ph-bold ph-plus"></i></button>
+                        </div>
+                        <div class="nav-list" id="modal-exam-list">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Phải (Chứa UI và Code View) -->
+                <div class="modal-content-area hidden" id="modal-content-area">
+                    <div class="view-tabs">
+                        <button class="view-tab active" data-view="ui"><i class="ph-bold ph-monitor"></i> Trực quan (UI
+                            View)</button>
+                        <button class="view-tab" data-view="code"><i class="ph-bold ph-code"></i> Mã nguồn (JSON
+                            View)</button>
+                        <div
+                            style="margin-left: auto; padding: 0.5rem 1rem; display: flex; align-items: center; gap: 1rem;">
+                            <span class="badge active" id="current-chapter-name">Chưa chọn</span>
+                            <button class="icon-btn" id="btn-close-pane" title="Đóng phần soạn thảo"
+                                style="width: 32px; height: 32px; color: var(--danger); border-color: transparent;"><i
+                                    class="ph-bold ph-x"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Pane 1: UI Render -->
+                    <div class="view-pane active" id="pane-ui">
+                        <div id="editable-q-container" class="editable-q-list">
+                            <!-- Rendered by JS -->
+                        </div>
+                        <button class="btn-secondary" id="btn-add-question"
+                            style="width: 100%; justify-content: center; margin-top: 1.5rem;">
+                            <i class="ph-bold ph-plus"></i> Thêm câu hỏi mới
+                        </button>
+                    </div>
+
+                    <!-- Pane 2: Code Render -->
+                    <div class="view-pane" id="pane-code">
+                        <textarea class="code-editor" id="json-editor" spellcheck="false"></textarea>
+                        <div id="json-error-msg" class="text-danger"
+                            style="font-size: 0.85rem; margin-top: 0.5rem; display: none;">
+                            <i class="ph-fill ph-warning-circle"></i> JSON không hợp lệ. Vui lòng kiểm tra lại cú pháp.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Module quản lý toàn bộ hệ thống Admin (Dễ đọc, chống phân mảnh logic)
+        const AdminApp = {
+            // Biến lưu trữ dữ liệu câu hỏi hiện tại đang mở trong Modal
+            currentQuizData: [],
+            // Trạng thái danh mục trong Modal
+            modalState: {
+                chapters: [],
+                exams: []
+            },
+
+            init() {
+                this.initTheme();
+                this.initNavigation();
+                this.initSidebarMobile();
+                this.initCourseModal();
+                this.initDataSync();
+            },
+
+            // Quản lý Dark/Light Theme
+            initTheme() {
+                const themeToggleBtn = document.getElementById('theme-toggle');
+                const themeIcon = document.getElementById('theme-icon');
+                const htmlEl = document.documentElement;
+
+                const updateIcon = (theme) => {
+                    themeIcon.className = theme === 'dark' ? 'ph ph-sun' : 'ph ph-moon';
+                };
+
+                updateIcon(htmlEl.getAttribute('data-theme'));
+
+                themeToggleBtn.addEventListener('click', () => {
+                    const currentTheme = htmlEl.getAttribute('data-theme');
+                    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+                    htmlEl.setAttribute('data-theme', newTheme);
+                    localStorage.setItem('lms-admin-theme', newTheme);
+                    updateIcon(newTheme);
+                });
+            },
+
+            // Quản lý chuyển tab SPA (Single Page Application view)
+            initNavigation() {
+                const navItems = document.querySelectorAll('.nav-item');
+                const sections = document.querySelectorAll('.admin-section');
+
+                navItems.forEach(item => {
+                    item.addEventListener('click', () => {
+                        const targetId = item.getAttribute('data-target');
+                        if (!targetId) return; // Nếu không có target thì không làm gì (vd nút Cài đặt)
+
+                        // Chuyển trạng thái active của menu
+                        navItems.forEach(nav => nav.classList.remove('active'));
+                        item.classList.add('active');
+
+                        // Hiển thị section tương ứng
+                        sections.forEach(sec => {
+                            sec.classList.remove('active');
+                            if (sec.id === targetId) sec.classList.add('active');
+                        });
+
+                        // Ẩn sidebar trên mobile sau khi click menu
+                        this.closeSidebar();
+                    });
+                });
+            },
+
+            // Quản lý Đóng/Mở Sidebar cho giao diện di động
+            initSidebarMobile() {
+                const mobileToggleBtn = document.getElementById('mobile-toggle');
+                const overlay = document.getElementById('sidebar-overlay');
+
+                // Mở
+                mobileToggleBtn.addEventListener('click', () => this.openSidebar());
+
+                // Đóng khi bấm ra ngoài (Overlay)
+                overlay.addEventListener('click', () => this.closeSidebar());
+            },
+
+            openSidebar() {
+                document.getElementById('sidebar').classList.add('open');
+                document.getElementById('sidebar-overlay').classList.add('active');
+            },
+
+            closeSidebar() {
+                if (window.innerWidth <= 900) {
+                    document.getElementById('sidebar').classList.remove('open');
+                    document.getElementById('sidebar-overlay').classList.remove('active');
+                }
+            },
+
+            // --- QUẢN LÝ MODAL MÔN HỌC (TẬP TRUNG) ---
+            initCourseModal() {
+                const modalOverlay = document.getElementById('course-modal-overlay');
+                const btnClose = document.getElementById('close-course-modal');
+                const titleEl = document.getElementById('modal-course-title');
+
+                const navArea = document.getElementById('modal-nav');
+                const contentArea = document.getElementById('modal-content-area');
+
+                const chapterList = document.getElementById('modal-chapter-list');
+                const examList = document.getElementById('modal-exam-list');
+
+                const viewTabs = document.querySelectorAll('.view-tab');
+                const viewPanes = document.querySelectorAll('.view-pane');
+                const currChapterBadge = document.getElementById('current-chapter-name');
+                const btnClosePane = document.getElementById('btn-close-pane');
+
+                // Khởi tạo dữ liệu mẫu cho danh mục
+                this.modalState = {
+                    chapters: [
+                        { title: "Sinh lý Máu", file: "mau.json", count: 120 },
+                        { title: "Sinh lý Tim mạch", file: "tim.json", count: 150 },
+                        { title: "Sinh lý Hô hấp", file: "ho-hap.json", count: 85 },
+                        { title: "Sinh lý Tiêu hóa", file: "tieu-hoa.json", count: 90 }
+                    ],
+                    exams: [
+                        { title: "Đề thi Giữa kỳ", file: "mid-term.json", count: 50 }
+                    ]
+                };
+
+                // 1. Mở Modal khi ấn nút "Mắt" ở bảng
+                document.querySelectorAll('.open-course-modal').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const courseName = e.currentTarget.getAttribute('data-name');
+                        titleEl.innerText = courseName;
+
+                        // Reset lại trạng thái Modal
+                        navArea.classList.remove('shrinked');
+                        contentArea.classList.add('hidden');
+
+                        // Render Danh sách chương/đề thi
+                        this.renderModalNavLists();
+                        modalOverlay.classList.add('active');
+                    });
+                });
+
+                // 2. Đóng Modal
+                btnClose.addEventListener('click', () => {
+                    modalOverlay.classList.remove('active');
+                });
+
+                // 3. Đóng khung bên phải (View Pane)
+                btnClosePane.addEventListener('click', () => {
+                    navArea.classList.remove('shrinked');
+                    contentArea.classList.add('hidden');
+                    // Xóa trạng thái active của mục đang chọn
+                    document.querySelectorAll('.chapter-item').forEach(el => el.classList.remove('active'));
+                });
+
+                // 4. Logic Click vào 1 chương/đề thi bên Nav Trái (Event Delegation)
+                const handleItemClick = (e) => {
+                    const item = e.target.closest('.chapter-item');
+                    if (!item) return;
+
+                    document.querySelectorAll('.chapter-item').forEach(el => el.classList.remove('active'));
+                    item.classList.add('active');
+
+                    navArea.classList.add('shrinked');
+                    contentArea.classList.remove('hidden');
+
+                    const fileName = item.getAttribute('data-file');
+                    currChapterBadge.innerText = fileName;
+
+                    // LOAD MOCK DATA & RENDER
+                    this.loadMockDataForFile(fileName);
+                };
+
+                chapterList.addEventListener('click', handleItemClick);
+                examList.addEventListener('click', handleItemClick);
+
+                // 5. Thêm Chương Mới
+                document.getElementById('btn-add-chapter-modal').addEventListener('click', () => {
+                    const title = prompt('Nhập tên chương mới:');
+                    if (title) {
+                        const file = this.slugify(title) + '.json';
+                        this.modalState.chapters.push({ title, file, count: 0 });
+                        this.renderModalNavLists();
+                    }
+                });
+
+                // 6. Thêm Đề Thi Mới
+                document.getElementById('btn-add-exam-modal').addEventListener('click', () => {
+                    const title = prompt('Nhập tên đề thi mới:');
+                    if (title) {
+                        const file = this.slugify(title) + '.json';
+                        this.modalState.exams.push({ title, file, count: 0 });
+                        this.renderModalNavLists();
+                    }
+                });
+
+                // 7. Logic chuyển Tabs (UI View vs Code View)
+                viewTabs.forEach(tab => {
+                    tab.addEventListener('click', (e) => {
+                        const viewType = e.currentTarget.getAttribute('data-view');
+
+                        viewTabs.forEach(t => t.classList.remove('active'));
+                        e.currentTarget.classList.add('active');
+
+                        viewPanes.forEach(pane => {
+                            pane.classList.remove('active');
+                            if (pane.id === `pane-${viewType}`) {
+                                pane.classList.add('active');
+                            }
+                        });
+                    });
+                });
+            },
+
+            // --- QUẢN LÝ ĐỒNG BỘ DỮ LIỆU (DATA SYNC) ---
+            initDataSync() {
+                const uiContainer = document.getElementById('editable-q-container');
+                const codeEditor = document.getElementById('json-editor');
+                const errorMsg = document.getElementById('json-error-msg');
+                const btnAddQ = document.getElementById('btn-add-question');
+
+                // 1. Ghi nhận sự thay đổi từ UI View (Sử dụng Event Delegation)
+                uiContainer.addEventListener('input', (e) => {
+                    const target = e.target;
+                    const card = target.closest('.edit-q-card');
+                    if (!card) return;
+
+                    const qIndex = parseInt(card.getAttribute('data-index'));
+
+                    if (target.classList.contains('q-question-text')) {
+                        this.currentQuizData[qIndex].question = target.value;
+                    } else if (target.classList.contains('q-opt-text')) {
+                        const optIndex = parseInt(target.getAttribute('data-opt-index'));
+                        this.currentQuizData[qIndex].options[optIndex] = target.value;
+                    } else if (target.classList.contains('q-explanation-text')) {
+                        this.currentQuizData[qIndex].explanation = target.value;
+                    }
+
+                    this.updateCodeView();
+                });
+
+                uiContainer.addEventListener('change', (e) => {
+                    const target = e.target;
+                    if (target.type === 'radio' && target.classList.contains('q-correct-radio')) {
+                        const card = target.closest('.edit-q-card');
+                        const qIndex = parseInt(card.getAttribute('data-index'));
+                        this.currentQuizData[qIndex].answer = parseInt(target.value);
+                        this.updateCodeView();
+                    }
+                });
+
+                // Xử lý các nút bấm trong UI View (Xóa câu, Thêm/Xóa đáp án)
+                uiContainer.addEventListener('click', (e) => {
+                    const target = e.target.closest('button');
+                    if (!target) return;
+
+                    const card = target.closest('.edit-q-card');
+                    const qIndex = parseInt(card.getAttribute('data-index'));
+
+                    if (target.classList.contains('btn-delete-q')) {
+                        if (confirm('Bạn có chắc muốn xóa câu hỏi này?')) {
+                            this.currentQuizData.splice(qIndex, 1);
+                            this.renderUIView();
+                            this.updateCodeView();
+                        }
+                    } else if (target.classList.contains('btn-add-opt')) {
+                        this.currentQuizData[qIndex].options.push("Đáp án mới");
+                        this.renderUIView();
+                        this.updateCodeView();
+                    } else if (target.classList.contains('btn-remove-opt')) {
+                        const optIndex = parseInt(target.getAttribute('data-opt-index'));
+                        this.currentQuizData[qIndex].options.splice(optIndex, 1);
+                        // Cập nhật lại answer nếu cần
+                        if (this.currentQuizData[qIndex].answer === optIndex) {
+                            this.currentQuizData[qIndex].answer = 0; // Reset về 0
+                        } else if (this.currentQuizData[qIndex].answer > optIndex) {
+                            this.currentQuizData[qIndex].answer--;
+                        }
+                        this.renderUIView();
+                        this.updateCodeView();
+                    }
+                });
+
+                // Nút Thêm câu hỏi mới
+                btnAddQ.addEventListener('click', () => {
+                    const newId = 'q' + (Date.now().toString().slice(-4));
+                    this.currentQuizData.push({
+                        id: newId,
+                        question: "Nhập nội dung câu hỏi mới...",
+                        options: ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
+                        answer: 0,
+                        explanation: ""
+                    });
+                    this.renderUIView();
+                    this.updateCodeView();
+                    // Scroll to bottom
+                    document.getElementById('pane-ui').scrollTop = document.getElementById('pane-ui').scrollHeight;
+                });
+
+                // 2. Ghi nhận sự thay đổi từ Code View (JSON)
+                let debounceTimer;
+                codeEditor.addEventListener('input', () => {
+                    clearTimeout(debounceTimer);
+                    debounceTimer = setTimeout(() => {
+                        try {
+                            const parsedData = JSON.parse(codeEditor.value);
+                            // Nếu parse thành công
+                            this.currentQuizData = parsedData;
+                            codeEditor.classList.remove('error');
+                            errorMsg.style.display = 'none';
+                            // Cập nhật lại UI View
+                            this.renderUIView();
+                        } catch (err) {
+                            // Nếu parse thất bại (cú pháp sai)
+                            codeEditor.classList.add('error');
+                            errorMsg.style.display = 'block';
+                        }
+                    }, 500); // Đợi 500ms sau khi ngừng gõ mới parse
+                });
+            },
+
+            // --- RENDER HÀM ---
+            loadMockDataForFile(fileName) {
+                // Tạo data giả lập tùy theo file
+                this.currentQuizData = [
+                    {
+                        "id": "q1",
+                        "question": "Thành phần nào sau đây chiếm tỷ lệ cao nhất trong huyết tương?",
+                        "options": ["Nước (90-92%)", "Protein", "Lipid", "Glucid"],
+                        "answer": 0,
+                        "explanation": "Nước chiếm khoảng 90-92% thể tích huyết tương, là dung môi hòa tan các chất."
+                    },
+                    {
+                        "id": "q2",
+                        "question": "Nhóm máu O có đặc điểm kháng nguyên nào trên màng hồng cầu?",
+                        "options": ["Kháng nguyên A", "Kháng nguyên B", "Kháng nguyên A và B", "Không có kháng nguyên A và B"],
+                        "answer": 3,
+                        "explanation": ""
+                    }
+                ];
+
+                // Khởi tạo cả 2 View
+                this.renderUIView();
+                this.updateCodeView();
+            },
+
+            renderUIView() {
+                const container = document.getElementById('editable-q-container');
+
+                if (!this.currentQuizData || this.currentQuizData.length === 0) {
+                    container.innerHTML = '<p class="text-muted" style="text-align: center; padding: 2rem;">Chưa có câu hỏi nào. Hãy thêm mới!</p>';
+                    return;
+                }
+
+                let html = '';
+                this.currentQuizData.forEach((q, qIndex) => {
+                    let optionsHtml = '';
+                    q.options.forEach((opt, optIndex) => {
+                        const isChecked = q.answer === optIndex ? 'checked' : '';
+                        optionsHtml += `
+                            <div class="edit-opt-row">
+                                <input type="radio" name="answer_${q.id}" class="q-correct-radio" value="${optIndex}" ${isChecked} title="Chọn làm đáp án đúng">
+                                <input type="text" class="inline-input q-opt-text" data-opt-index="${optIndex}" value="${this.escapeHtml(opt)}">
+                                <button class="action-btn btn-remove-opt" data-opt-index="${optIndex}" title="Xóa đáp án"><i class="ph ph-x"></i></button>
+                            </div>
+                        `;
+                    });
+
+                    html += `
+                        <div class="edit-q-card" data-index="${qIndex}">
+                            <div class="edit-q-header">
+                                <span class="edit-q-number">Câu ${qIndex + 1} <span class="text-muted font-mono" style="font-size: 0.8rem; font-weight: normal; margin-left: 0.5rem;">#${q.id}</span></span>
+                                <button class="action-btn text-danger btn-delete-q" title="Xóa câu hỏi này"><i class="ph ph-trash"></i></button>
+                            </div>
+                            
+                            <textarea class="inline-input q-question-text" rows="2" placeholder="Nhập câu hỏi...">${this.escapeHtml(q.question)}</textarea>
+                            
+                            <div class="edit-options">
+                                ${optionsHtml}
+                                <div>
+                                    <button class="btn-text btn-add-opt"><i class="ph-bold ph-plus"></i> Thêm đáp án</button>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 1rem; border-top: 1px dashed var(--ink-light); padding-top: 1rem;">
+                                <div class="text-muted" style="font-size: 0.85rem; margin-bottom: 0.25rem;">Giải thích (Tùy chọn):</div>
+                                <textarea class="inline-input q-explanation-text" rows="1" placeholder="Nhập lời giải thích...">${this.escapeHtml(q.explanation || '')}</textarea>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                container.innerHTML = html;
+            },
+
+            updateCodeView() {
+                const codeEditor = document.getElementById('json-editor');
+                // Format JSON đẹp với thụt lề 2 spaces
+                codeEditor.value = JSON.stringify(this.currentQuizData, null, 2);
+            },
+
+            escapeHtml(unsafe) {
+                if (typeof unsafe !== 'string') return unsafe;
+                return unsafe
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;")
+                    .replace(/'/g, "&#039;");
+            },
+
+            // Chuyển đổi tên tiếng Việt có dấu thành slug không dấu (VD: "Sinh lý" -> "sinh-ly")
+            slugify(str) {
+                return str.toLowerCase()
+                    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+                    .replace(/[đĐ]/g, 'd')
+                    .replace(/([^a-z0-9\s])/g, '')
+                    .replace(/\s+/g, '-');
+            },
+
+            // Render danh mục bên trái của Modal
+            renderModalNavLists() {
+                const renderItems = (items, isExam) => {
+                    if (items.length === 0) return '<div class="text-muted" style="padding: 1rem; text-align: center; font-style: italic; font-size: 0.9rem;">Chưa có dữ liệu</div>';
+
+                    return items.map(item => `
+                        <div class="chapter-item" data-file="${item.file}">
+                            <div style="display: flex; align-items: center; gap: 1rem; overflow: hidden;">
+                                <i class="${isExam ? 'ph-fill ph-file-text text-accent' : 'ph-fill ph-file-code text-muted'}" style="font-size: 1.25rem; flex-shrink: 0;"></i>
+                                <div style="overflow: hidden;">
+                                    <div style="font-weight: 600; color: var(--ink-dark); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${this.escapeHtml(item.title)}</div>
+                                    <div class="font-mono text-muted" style="font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${item.file}</div>
+                                </div>
+                            </div>
+                            <span class="badge inactive" style="flex-shrink: 0;">${item.count} câu</span>
+                        </div>
+                    `).join('');
+                };
+
+                document.getElementById('modal-chapter-list').innerHTML = renderItems(this.modalState.chapters, false);
+                document.getElementById('modal-exam-list').innerHTML = renderItems(this.modalState.exams, true);
+            }
+        };
+
+        // Chạy App sau khi DOM load xong
+        document.addEventListener('DOMContentLoaded', () => AdminApp.init());
+    </script>
+</body>
+
+</html>

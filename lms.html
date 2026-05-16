@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nền tảng Học tập Y Khoa | LMS</title>
+  
+  <!-- Tích hợp Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tích hợp Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Khởi tạo Theme sớm để tránh chớp màn hình (FOUC) -->
+  <script>
+    const savedTheme = localStorage.getItem('lms-theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  </script>
+
+  <style>
+    :root {
+      /* --- DARK MODE (OLED - Default) --- */
+      --bg: #000000;
+      --panel: #0A0A0C;
+      --panel-border: rgba(255, 255, 255, 0.04);
+      --text: #F7F7F8;
+      --muted: #A0A0A5;
+      --icon-bg: #111113;
+      --progress-track: #000000;
+      --nav-bg: rgba(10, 10, 12, 0.8);
+      
+      --accent: #FFAA33; 
+      --accent-blue: #60A5FA; 
+      --accent-green: #4ADE80; 
+      --accent-purple: #C084FC; 
+      --danger: #FF5555;
+
+      /* Dark Claymorphism */
+      --clay-out: 
+        6px 6px 16px rgba(0, 0, 0, 1),
+        -4px -4px 12px rgba(255, 255, 255, 0.03),
+        inset 2px 2px 6px rgba(255, 255, 255, 0.06),
+        inset -2px -2px 6px rgba(0, 0, 0, 0.8);
+        
+      --clay-in: 
+        inset 4px 4px 8px rgba(0, 0, 0, 0.8),
+        inset -2px -2px 6px rgba(255, 255, 255, 0.03);
+
+      --clay-btn-hover: 
+        8px 8px 20px rgba(0, 0, 0, 1),
+        -4px -4px 12px rgba(255, 255, 255, 0.05),
+        inset 2px 2px 6px rgba(255, 255, 255, 0.08),
+        inset -2px -2px 6px rgba(0, 0, 0, 0.8);
+    }
+
+    [data-theme="light"] {
+      /* --- LIGHT MODE (Ceramic/Sứ Mờ) --- */
+      --bg: #EAF0F6;
+      --panel: #F2F7FD;
+      --panel-border: rgba(255, 255, 255, 0.6);
+      --text: #1E293B;
+      --muted: #64748B;
+      --icon-bg: #E2E8F0;
+      --progress-track: #CBD5E1;
+      --nav-bg: rgba(242, 247, 253, 0.85);
+      
+      --accent: #F59E0B;
+      --accent-blue: #3B82F6; 
+      --accent-green: #10B981; 
+      --accent-purple: #8B5CF6; 
+
+      /* Light Claymorphism - Nổi khối siêu mềm */
+      --clay-out: 
+        8px 8px 16px rgba(165, 175, 190, 0.4),
+        -8px -8px 16px rgba(255, 255, 255, 0.9),
+        inset 2px 2px 4px rgba(255, 255, 255, 0.6),
+        inset -2px -2px 4px rgba(165, 175, 190, 0.1);
+        
+      --clay-in: 
+        inset 6px 6px 12px rgba(165, 175, 190, 0.5),
+        inset -6px -6px 12px rgba(255, 255, 255, 0.9);
+
+      --clay-btn-hover: 
+        10px 10px 20px rgba(165, 175, 190, 0.45),
+        -10px -10px 20px rgba(255, 255, 255, 1),
+        inset 2px 2px 4px rgba(255, 255, 255, 0.8),
+        inset -2px -2px 4px rgba(165, 175, 190, 0.15);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Quicksand', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      transition: background-color 0.5s ease, color 0.5s ease;
+      overflow-x: hidden;
+    }
+
+    /* Hiệu ứng nhiễu hạt */
+    .noise-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.06;
+      background-image: radial-gradient(#ffffff 0.5px, transparent 0.5px);
+      background-size: 4px 4px;
+      z-index: 0;
+    }
+    [data-theme="light"] .noise-layer { opacity: 0.03; background-image: radial-gradient(#000000 0.5px, transparent 0.5px); }
+
+    /* --- SCROLL ANIMATIONS --- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-scale.active { opacity: 1; transform: scale(1); }
+    
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+
+    /* --- NAVBAR --- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--panel-border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background-color 0.5s ease, border-color 0.5s ease;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .brand i { color: var(--accent); font-size: 28px; }
+
+    .nav-actions { display: flex; align-items: center; gap: 16px; }
+
+    .icon-btn {
+      background: var(--icon-bg);
+      border: 1px solid transparent;
+      color: var(--text);
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: var(--clay-out);
+      transition: all 0.3s ease;
+    }
+
+    .icon-btn:hover { transform: translateY(-2px); box-shadow: var(--clay-btn-hover); }
+    .icon-btn:active { box-shadow: var(--clay-in); transform: translateY(0); }
+
+    .user-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), #FF8800);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #000;
+      box-shadow: var(--clay-out);
+      cursor: pointer;
+    }
+
+    /* --- CONTAINER --- */
+    .container {
+      flex: 1;
+      width: min(1200px, 95vw);
+      margin: 0 auto;
+      padding: 32px 0 64px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-title {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-title i { color: var(--accent); font-size: 32px; }
+
+    /* --- HERO SLIDER --- */
+    .hero-wrapper {
+      margin-bottom: 64px;
+      position: relative;
+    }
+
+    .hero-slider-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -ms-overflow-style: none; /* IE/Edge */
+      scrollbar-width: none; /* Firefox */
+      gap: 24px;
+      padding-bottom: 20px; /* Space for shadows */
+    }
+
+    .hero-slider-container::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+
+    .hero-banner {
+      background: var(--panel);
+      border-radius: 32px;
+      padding: 48px;
+      box-shadow: var(--clay-out);
+      border: 1px solid var(--panel-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+    }
+
+    /* Các màu nền gradient trang trí cho các slide khác nhau */
+    .slide-1::before {
+      content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 50%;
+      background: radial-gradient(circle at 100% 50%, rgba(255, 170, 51, 0.12), transparent 70%); pointer-events: none;
+    }
+    .slide-2::before {
+      content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 50%;
+      background: radial-gradient(circle at 100% 50%, rgba(59, 130, 246, 0.12), transparent 70%); pointer-events: none;
+    }
+    .slide-3::before {
+      content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 50%;
+      background: radial-gradient(circle at 100% 50%, rgba(16, 185, 129, 0.12), transparent 70%); pointer-events: none;
+    }
+
+    .hero-content { max-width: 600px; position: relative; z-index: 2; }
+    
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      background: rgba(255, 170, 51, 0.15);
+      color: var(--accent);
+      margin-bottom: 16px;
+      box-shadow: var(--clay-in);
+    }
+
+    .slide-2 .badge { background: rgba(59, 130, 246, 0.15); color: var(--accent-blue); }
+    .slide-3 .badge { background: rgba(16, 185, 129, 0.15); color: var(--accent-green); }
+
+    .hero-banner h1 { font-size: clamp(32px, 4vw, 44px); margin-bottom: 16px; line-height: 1.2; font-weight: 800; }
+    .hero-banner p { color: var(--muted); font-size: 17px; margin-bottom: 32px; line-height: 1.6; }
+
+    .clay-btn {
+      border: none;
+      border-radius: 16px;
+      padding: 16px 32px;
+      font-weight: 700;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: var(--clay-out);
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .clay-btn:hover { transform: translateY(-2px); box-shadow: var(--clay-btn-hover); }
+    .clay-btn:active { transform: translateY(2px); box-shadow: var(--clay-in); }
+    
+    .btn-primary { color: #000; background: var(--accent); }
+    .slide-2 .btn-primary { background: var(--accent-blue); }
+    .slide-3 .btn-primary { background: var(--accent-green); }
+    
+    [data-theme="light"] .btn-primary { color: #FFF; text-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+
+    .hero-graphic {
+      width: 180px;
+      height: 180px;
+      background: var(--icon-bg);
+      border-radius: 50%;
+      box-shadow: var(--clay-out);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      color: var(--accent);
+      border: 4px solid var(--panel-border);
+      position: relative;
+      z-index: 2;
+    }
+
+    .slide-2 .hero-graphic { color: var(--accent-blue); }
+    .slide-3 .hero-graphic { color: var(--accent-green); }
+
+    /* Slider Controls (Dots) */
+    .slider-controls {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .slider-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      cursor: pointer;
+      box-shadow: var(--clay-out);
+      transition: all 0.3s ease;
+      padding: 0;
+    }
+
+    .slider-dot.active {
+      background: var(--accent);
+      box-shadow: var(--clay-in);
+      transform: scale(1.2);
+    }
+
+    /* --- THƯ VIỆN & MINI-NAV (COLLAPSIBLE LAYOUT) --- */
+    .library-section { padding-top: 20px; }
+    .library-layout { display: flex; align-items: flex-start; gap: 32px; }
+
+    /* Sidebar / Mini-Nav */
+    .mini-nav {
+      flex: 0 0 260px;
+      width: 260px;
+      display: flex;
+      flex-direction: column;
+      position: sticky;
+      top: 100px;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 10;
+    }
+
+    .mini-nav.collapsed {
+      flex: 0 0 78px; 
+      width: 78px;
+    }
+
+    .nav-heading {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: var(--icon-bg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: var(--clay-out);
+      transition: all 0.2s ease;
+      user-select: none;
+      overflow: hidden;
+    }
+
+    .nav-heading:hover { box-shadow: var(--clay-btn-hover); transform: translateY(-2px); }
+    .nav-heading:active { box-shadow: var(--clay-in); transform: translateY(0); }
+
+    .nav-heading-left { display: flex; align-items: center; gap: 10px; transition: gap 0.3s; }
+    .collapse-icon { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); font-size: 18px; }
+
+    .nav-items-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 6px; 
+      margin: -6px;
+    }
+
+    .nav-text {
+      white-space: nowrap;
+      opacity: 1;
+      max-width: 200px;
+      display: inline-block;
+      vertical-align: middle;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mini-nav.collapsed .nav-text { opacity: 0; max-width: 0; margin-left: 0; pointer-events: none; }
+    .mini-nav.collapsed .collapse-icon { transform: rotate(180deg); }
+    .mini-nav.collapsed .nav-heading-left { gap: 0; }
+
+    /* Button Chung */
+    .nav-btn {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      color: var(--text);
+      border-radius: 14px;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--clay-out);
+      transition: all 0.2s ease;
+      overflow: hidden;
+    }
+    
+    .nav-btn i { font-size: 20px; color: var(--muted); transition: color 0.2s ease; flex-shrink: 0; }
+    .nav-btn:hover { transform: translateX(4px); box-shadow: var(--clay-btn-hover); }
+
+    .nav-item {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-item.active { box-shadow: var(--clay-in); color: var(--accent); border-color: rgba(255, 170, 51, 0.3); }
+    .nav-item.active i { color: var(--accent); }
+
+    .mini-nav.collapsed .nav-btn { gap: 0; padding: 14px 0; justify-content: center; display: flex; }
+
+    /* Menu Con (Accordion) */
+    .nav-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .nav-group-header {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-group-header .left-side { display: flex; align-items: center; gap: 12px; }
+    .nav-group-header .group-caret { font-size: 16px; transition: transform 0.3s ease; }
+    .nav-group.open .group-caret { transform: rotate(180deg); }
+
+    .nav-sub-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      padding-left: 20px; /* Thụt lề cho menu con */
+    }
+
+    .nav-group.open .nav-sub-items {
+      max-height: 200px; /* Độ cao tối đa đủ chứa các mục */
+      opacity: 1;
+      margin-top: 4px;
+    }
+
+    .nav-sub-item {
+      background: transparent;
+      box-shadow: none;
+      border: 1px solid transparent;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-sub-item:hover { background: rgba(255, 255, 255, 0.05); transform: translateX(4px); }
+    .nav-sub-item.active { color: var(--accent); background: var(--icon-bg); box-shadow: var(--clay-in); }
+    .nav-sub-item.active i { color: var(--accent); }
+
+    /* Khi sidebar bị collapsed, ẩn hẳn các menu con đang mở để tránh lỗi giao diện */
+    .mini-nav.collapsed .nav-sub-items { display: none; }
+    .mini-nav.collapsed .group-caret { display: none; }
+
+    /* Course Grid */
+    .course-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .course-card {
+      background: var(--panel);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: var(--clay-out);
+      border: 1px solid var(--panel-border);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      transform-origin: top center;
+    }
+
+    .course-card.hidden { display: none; }
+
+    .course-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: var(--clay-btn-hover);
+    }
+
+    .card-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+
+    .course-icon {
+      width: 60px; height: 60px; border-radius: 18px; background: var(--icon-bg);
+      display: flex; align-items: center; justify-content: center; font-size: 32px; box-shadow: var(--clay-in);
+    }
+
+    .card-sinhly .course-icon { color: var(--accent); }
+    .card-giaiphau .course-icon { color: var(--accent-blue); }
+    .card-hoasinh .course-icon { color: var(--accent-green); }
+    .card-duocly .course-icon { color: var(--accent-purple); }
+
+    .course-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+    .course-meta { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--muted); }
+
+    .card-body { flex: 1; }
+    .card-body p { color: var(--muted); font-size: 15px; line-height: 1.6; margin-bottom: 24px; }
+
+    .progress-container { margin-bottom: 24px; }
+    .progress-info {
+      display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 10px;
+    }
+    .progress-info span:last-child { font-family: 'JetBrains Mono', monospace; }
+
+    .progress-track {
+      height: 14px; background: var(--progress-track); border-radius: 10px; box-shadow: var(--clay-in); overflow: hidden; position: relative;
+    }
+
+    .progress-fill {
+      height: 100%; border-radius: 10px; box-shadow: 2px 0 8px rgba(0,0,0,0.4); transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .card-sinhly .progress-fill { background: linear-gradient(90deg, #D97706, var(--accent)); }
+    .card-giaiphau .progress-fill { background: linear-gradient(90deg, #2563EB, var(--accent-blue)); }
+
+    .btn-block { width: 100%; justify-content: center; }
+    .btn-secondary { background: var(--icon-bg); color: var(--text); }
+    .course-locked { opacity: 0.65; pointer-events: none; filter: grayscale(0.8); }
+
+    /* Responsive cho Mini-nav & Layout (Mobile) */
+    @media (max-width: 900px) {
+      .library-layout { flex-direction: column; gap: 20px; }
+      .mini-nav, .mini-nav.collapsed { flex: auto; width: 100%; position: static; }
+
+      /* Trên Mobile, flatten cái accordion thành thanh trượt ngang */
+      .nav-items-wrapper {
+        flex-direction: row; overflow-x: auto; padding: 12px 6px 20px 6px; margin: 0 -6px; scroll-snap-type: x mandatory;
+      }
+      .mini-nav.collapsed .nav-items-wrapper { display: none; }
+      .mini-nav.collapsed .nav-text { opacity: 1; max-width: 200px; pointer-events: auto; }
+
+      .nav-items-wrapper::-webkit-scrollbar { height: 4px; }
+      .nav-items-wrapper::-webkit-scrollbar-track { background: transparent; }
+      .nav-items-wrapper::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 4px; }
+      
+      /* Biến đổi các Group thành flat items trên mobile để dễ lướt */
+      .nav-group { display: contents; }
+      .nav-group-header { display: none; } /* Ẩn header của nhóm trên mobile */
+      .nav-sub-items {
+        display: contents; max-height: none !important; opacity: 1 !important; padding-left: 0;
+      }
+      .nav-item, .nav-sub-item {
+        white-space: nowrap; padding: 12px 20px; scroll-snap-align: start; flex-shrink: 0; background: var(--panel); border: 1px solid var(--panel-border); box-shadow: var(--clay-out); border-radius: 14px;
+      }
+      .nav-sub-item:hover { transform: translateY(-2px) translateX(0); }
+    }
+
+    @media (max-width: 768px) {
+      .hero-banner { flex-direction: column; text-align: center; padding: 32px 24px; }
+      .hero-graphic { margin-bottom: 32px; width: 140px; height: 140px; font-size: 64px; order: -1; }
+      .section-title { justify-content: center; font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise-layer"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="brand">
+      <i class="ph-fill ph-stethoscope"></i>
+      <span>MediQuiz LMS</span>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" title="Đổi giao diện Sáng/Tối">
+        <i class="ph ph-moon" id="theme-icon"></i>
+      </button>
+      <button class="icon-btn" title="Cài đặt"><i class="ph ph-gear"></i></button>
+      <div class="user-avatar" title="Tài khoản">M</div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Hero Slider -->
+    <section class="hero-wrapper reveal-scale">
+      <div class="hero-slider-container" id="hero-slider">
+        
+        <!-- Slide 1: Đang học gần đây -->
+        <article class="hero-banner slide-1">
+          <div class="hero-content">
+            <span class="badge">Vừa học gần đây</span>
+            <h1>Trắc Nghiệm Sinh Lý 2</h1>
+            <p>Hệ Tuần hoàn, Hô hấp, Tiêu hóa, Tiết niệu và Sinh dục. Bạn đã hoàn thành 45% kho câu hỏi. Hãy tiếp tục để chuẩn bị tốt nhất.</p>
+            <button class="clay-btn btn-primary" onclick="alert('Đang chuyển sang trang Sinh Lý 2...')">
+              Tiếp tục học <i class="ph ph-arrow-right"></i>
+            </button>
+          </div>
+          <div class="hero-graphic">
+            <i class="ph-fill ph-heartbeat"></i>
+          </div>
+        </article>
+
+        <!-- Slide 2: Gợi ý -->
+        <article class="hero-banner slide-2">
+          <div class="hero-content">
+            <span class="badge">Gợi ý ôn tập</span>
+            <h1>Giải Phẫu Học</h1>
+            <p>Củng cố lại kiến thức về hệ xương, hệ cơ và cấu trúc định hình các cơ quan. Một nền tảng không thể thiếu trước khi bước vào kỳ thi.</p>
+            <button class="clay-btn btn-primary">
+              Khám phá ngay <i class="ph ph-arrow-right"></i>
+            </button>
+          </div>
+          <div class="hero-graphic">
+            <i class="ph-fill ph-bone"></i>
+          </div>
+        </article>
+
+        <!-- Slide 3: Gợi ý -->
+        <article class="hero-banner slide-3">
+          <div class="hero-content">
+            <span class="badge">Dành cho bạn</span>
+            <h1>Hóa Sinh Lâm Sàng</h1>
+            <p>Ôn luyện 450 câu hỏi sát với đề cương lâm sàng. Tìm hiểu về chuyển hóa Glucid, Lipid, Protid và các chỉ số xét nghiệm thiết yếu.</p>
+            <button class="clay-btn btn-primary">
+              Bắt đầu học <i class="ph ph-arrow-right"></i>
+            </button>
+          </div>
+          <div class="hero-graphic">
+            <i class="ph-fill ph-flask"></i>
+          </div>
+        </article>
+
+      </div>
+      
+      <!-- Dots Controls -->
+      <div class="slider-controls">
+        <button class="slider-dot active" data-index="0" title="Slide 1"></button>
+        <button class="slider-dot" data-index="1" title="Slide 2"></button>
+        <button class="slider-dot" data-index="2" title="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Thư Viện Môn Học -->
+    <section class="library-section">
+      <div class="section-title reveal">
+        <i class="ph-fill ph-library"></i> Thư viện Y Khoa
+      </div>
+      
+      <div class="library-layout">
+        
+        <!-- SIDEBAR: Lọc môn học (Collapsible + Menu Con) -->
+        <aside class="mini-nav reveal delay-1" id="filter-sidebar">
+          <div class="nav-heading" id="toggle-sidebar-btn" title="Thu gọn / Mở rộng">
+            <div class="nav-heading-left">
+              <i class="ph-bold ph-funnel" style="font-size: 20px;"></i>
+              <span class="nav-text">Chương trình</span>
+            </div>
+            <i class="ph-bold ph-caret-left collapse-icon"></i>
+          </div>
+          
+          <div class="nav-items-wrapper">
+            <!-- Nút Tất cả -->
+            <button class="nav-btn nav-item filter-btn active" data-filter="all">
+              <i class="ph-fill ph-squares-four"></i> <span class="nav-text">Tất cả môn học</span>
+            </button>
+            
+            <!-- Nhóm Năm 1 (Menu Con) -->
+            <div class="nav-group open"> <!-- Class "open" để mặc định mở -->
+              <button class="nav-btn nav-group-header">
+                <div class="left-side">
+                  <i class="ph-fill ph-folder"></i> <span class="nav-text">Năm thứ 1</span>
+                </div>
+                <i class="ph-bold ph-caret-down group-caret"></i>
+              </button>
+              <div class="nav-sub-items">
+                <button class="nav-btn nav-sub-item filter-btn" data-filter="y1s1">
+                  <i class="ph-fill ph-book-bookmark"></i> <span class="nav-text">Học kỳ 1</span>
+                </button>
+                <button class="nav-btn nav-sub-item filter-btn" data-filter="y1s2">
+                  <i class="ph-fill ph-book-bookmark"></i> <span class="nav-text">Học kỳ 2</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Nhóm Năm 2 (Menu Con) -->
+            <div class="nav-group open">
+              <button class="nav-btn nav-group-header">
+                <div class="left-side">
+                  <i class="ph-fill ph-folder"></i> <span class="nav-text">Năm thứ 2</span>
+                </div>
+                <i class="ph-bold ph-caret-down group-caret"></i>
+              </button>
+              <div class="nav-sub-items">
+                <button class="nav-btn nav-sub-item filter-btn" data-filter="y2s1">
+                  <i class="ph-fill ph-book-bookmark"></i> <span class="nav-text">Học kỳ 1</span>
+                </button>
+                <button class="nav-btn nav-sub-item filter-btn" data-filter="y2s2">
+                  <i class="ph-fill ph-book-bookmark"></i> <span class="nav-text">Học kỳ 2</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- LƯỚI MÔN HỌC -->
+        <div class="course-grid">
+          
+          <article class="course-card card-sinhly reveal delay-1" data-semester="y2s1">
+            <div class="card-header">
+              <div class="course-icon"><i class="ph-fill ph-drop"></i></div>
+              <div>
+                <h3 class="course-title">Sinh Lý 2</h3>
+                <span class="course-meta">Năm 2 - HK 1 • 555 Câu hỏi</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>Ôn tập chuyên sâu về chức năng các cơ quan nội tạng trong cơ thể người.</p>
+              <div class="progress-container">
+                <div class="progress-info">
+                  <span>Tiến độ</span>
+                  <span style="color: var(--accent);">45%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" data-width="45%" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <button class="clay-btn btn-primary btn-block" onclick="alert('Mở môn Sinh Lý 2')">
+              Vào ôn tập
+            </button>
+          </article>
+
+          <article class="course-card card-giaiphau reveal delay-2" data-semester="y1s1">
+            <div class="card-header">
+              <div class="course-icon"><i class="ph-fill ph-bone"></i></div>
+              <div>
+                <h3 class="course-title">Giải Phẫu Học</h3>
+                <span class="course-meta">Năm 1 - HK 1 • 820 Câu hỏi</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>Hệ thống trắc nghiệm về cấu trúc, vị trí các cơ quan cấu tạo nên cơ thể người.</p>
+              <div class="progress-container">
+                <div class="progress-info">
+                  <span>Tiến độ</span>
+                  <span style="color: var(--muted);">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" data-width="0%" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <button class="clay-btn btn-secondary btn-block">
+              Bắt đầu học
+            </button>
+          </article>
+
+          <article class="course-card card-hoasinh reveal delay-3" data-semester="y1s2">
+            <div class="card-header">
+              <div class="course-icon"><i class="ph-fill ph-flask"></i></div>
+              <div>
+                <h3 class="course-title">Hóa Sinh Lâm Sàng</h3>
+                <span class="course-meta">Năm 1 - HK 2 • 450 Câu hỏi</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>Các phản ứng sinh hóa học, chuyển hóa chất và ứng dụng trong chẩn đoán.</p>
+              <div class="progress-container">
+                <div class="progress-info">
+                  <span>Tiến độ</span>
+                  <span style="color: var(--muted);">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" data-width="0%" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <button class="clay-btn btn-secondary btn-block">
+              Bắt đầu học
+            </button>
+          </article>
+
+          <article class="course-card card-duocly course-locked reveal delay-1" data-semester="y2s2">
+            <div class="card-header">
+              <div class="course-icon"><i class="ph-fill ph-pill"></i></div>
+              <div>
+                <h3 class="course-title">Dược Lý Cơ Bản</h3>
+                <span class="course-meta">Năm 2 - HK 2 • Đang soạn</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>Dược động học, dược lực học và các nhóm thuốc điều trị lâm sàng cơ bản.</p>
+              <div class="progress-container">
+                <div class="progress-info">
+                  <span>Trạng thái</span>
+                  <span style="color: var(--muted);">Sắp ra mắt</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <button class="clay-btn btn-secondary btn-block">
+              <i class="ph ph-lock-key"></i> Khóa
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. LIGHT/DARK MODE TOGGLE LOGIC
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const htmlEl = document.documentElement;
+
+      const updateIcon = (theme) => {
+        if(theme === 'light') {
+          themeIcon.className = 'ph-fill ph-sun';
+          themeIcon.style.color = '#F59E0B'; 
+        } else {
+          themeIcon.className = 'ph-fill ph-moon';
+          themeIcon.style.color = '#F7F7F8'; 
+        }
+      };
+
+      updateIcon(htmlEl.getAttribute('data-theme'));
+
+      themeToggleBtn.addEventListener('click', () => {
+        const currentTheme = htmlEl.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        htmlEl.setAttribute('data-theme', newTheme);
+        localStorage.setItem('lms-theme', newTheme);
+        updateIcon(newTheme);
+      });
+
+      // 2. HERO SLIDER LOGIC
+      const slider = document.getElementById('hero-slider');
+      const dots = document.querySelectorAll('.slider-dot');
+
+      // Update dots on scroll
+      slider.addEventListener('scroll', () => {
+        const index = Math.round(slider.scrollLeft / slider.clientWidth);
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === index);
+        });
+      });
+
+      // Click dot to scroll
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          slider.scrollTo({
+            left: index * slider.clientWidth,
+            behavior: 'smooth'
+          });
+        });
+      });
+
+      // 3. COLLAPSE SIDEBAR LOGIC
+      const toggleSidebarBtn = document.getElementById('toggle-sidebar-btn');
+      const filterSidebar = document.getElementById('filter-sidebar');
+
+      toggleSidebarBtn.addEventListener('click', () => {
+        filterSidebar.classList.toggle('collapsed');
+      });
+
+      // 4. ACCORDION (MENU CON) LOGIC
+      const groupHeaders = document.querySelectorAll('.nav-group-header');
+      groupHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+          const group = header.parentElement;
+          // Toggle the clicked group
+          group.classList.toggle('open');
+        });
+      });
+
+      // 5. LỌC MÔN HỌC & ANIMATION
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const courseCards = document.querySelectorAll('.course-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Xóa class active ở tất cả các nút (kể cả item chính lẫn sub-item)
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          courseCards.forEach(card => {
+            const cardSemester = card.getAttribute('data-semester');
+            if (filterValue === 'all' || filterValue === cardSemester) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 6. SCROLL ANIMATIONS (Intersection Observer)
+      const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            if (entry.target.classList.contains('course-card')) {
+              const fill = entry.target.querySelector('.progress-fill');
+              if (fill && fill.dataset.width) {
+                setTimeout(() => { fill.style.width = fill.dataset.width; }, 400); 
+              }
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.reveal, .reveal-scale').forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>

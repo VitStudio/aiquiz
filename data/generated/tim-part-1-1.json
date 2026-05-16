@@ -1,0 +1,2408 @@
+{
+  "chapterId": "tim-part-1-1",
+  "chapterTitle": "Tim phần 1 (1-100)",
+  "expectedCount": 100,
+  "actualCount": 100,
+  "questions": [
+    {
+      "id": "tim-q1",
+      "ordinal": 1,
+      "prompt": "Chọn phát biểu sai về tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt động như 1 cái bơm vừa hút vừa đẩy máu."
+        },
+        {
+          "key": "B",
+          "text": "Là động lực chính của vòng tiểu tuần hoàn và đại tuần hoàn."
+        },
+        {
+          "key": "C",
+          "text": "Trong 24 giờ, bóp khoảng 100.000 lần và đẩy khoảng 7.000 lít máu."
+        },
+        {
+          "key": "D",
+          "text": "Tim phải, tim trái hoạt động cùng lúc và luôn hỗ trợ nhau."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q2",
+      "ordinal": 2,
+      "prompt": "Hệ thống van tim có chức năng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đẩy máu đi theo một chiều tạo dòng chảy xác định."
+        },
+        {
+          "key": "B",
+          "text": "Ngăn máu tràn ngược lại chiều dòng chảy đã xác định."
+        },
+        {
+          "key": "C",
+          "text": "Chủ động thay đổi chiều dòng chảy giữa các buồng tim."
+        },
+        {
+          "key": "D",
+          "text": "Điều tiết lưu lượng dòng chảy giữa các buồng tim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q3",
+      "ordinal": 3,
+      "prompt": "Pha 2 điện thế màng tế bào cơ tim loại đáp ứng nhanh là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pha khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Pha tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Pha bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Pha tái cực nhanh."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q4",
+      "ordinal": 4,
+      "prompt": "Cơ chế của điện thế màng cơ tim loại đáp ứng nhanh ở pha 2 là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở đột ngột hàng loạt kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh K+, đóng phần lớn kênh Na+."
+        },
+        {
+          "key": "C",
+          "text": "Mở kênh Ca++ và mở kênh K+"
+        },
+        {
+          "key": "D",
+          "text": "Mở các kênh Ca++ và đóng kênh K+."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q5",
+      "ordinal": 5,
+      "prompt": "Hai ion chính di chuyển ngược chiều tạo dạng bình nguyên của điện thế màng tế bào cơ tim loại đáp nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+ và K+."
+        },
+        {
+          "key": "B",
+          "text": "Na+ và Ca++."
+        },
+        {
+          "key": "C",
+          "text": "K+ và Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Ca++ và Cl-."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q6",
+      "ordinal": 6,
+      "prompt": "Các ion di chuyển cùng chiều trong pha bình nguyên của điện thế màng tế bào cơ tim loại đáp nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+ và K+."
+        },
+        {
+          "key": "B",
+          "text": "Na+ và Ca++."
+        },
+        {
+          "key": "C",
+          "text": "K+ và Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Ca++, Na+ và K+."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q7",
+      "ordinal": 7,
+      "prompt": "Tính chất dòng Na+ trong pha 2 của tế bào cơ tim loại đáp ứng nhanh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngưng thấm hoàn toàn từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Thấm ít từ ngoài vào trong tế bào do một số kênh còn mở."
+        },
+        {
+          "key": "C",
+          "text": "Thấm ồ ạt từ ngoài trong tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "D",
+          "text": "Bơm từ trong ra ngoài tế bào để tái lập phân bố ion."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q8",
+      "ordinal": 8,
+      "prompt": "Kênh Ca++ trong hoạt động điện của tế bào cơ tim loại đáp ứng nhanh có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là kênh nhanh, chỉ có trên màng bào tương tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Là kênh chậm, chỉ có trên màng bào tương tế bào."
+        },
+        {
+          "key": "C",
+          "text": "Là kênh nhanh, có trên màng bào tương tế bào và màng các bào quan."
+        },
+        {
+          "key": "D",
+          "text": "Là kênh chậm, có trên màng bào tương tế bào và màng các bào quan."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q9",
+      "ordinal": 9,
+      "prompt": "Chiều di chuyển của dòng Ca++ trong pha 2 của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấm từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Bơm từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "C",
+          "text": "Thấm từ trong ra ngoài tế bào."
+        },
+        {
+          "key": "D",
+          "text": "Bơm từ trong ra ngoài tế bào."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q10",
+      "ordinal": 10,
+      "prompt": "Chiều di chuyển của dòng K+ trong pha của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ ngoài vào trong tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "B",
+          "text": "Từ ngoài vào trong tế bào theo gradient điện thế."
+        },
+        {
+          "key": "C",
+          "text": "Từ trong ra ngoài tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "D",
+          "text": "Từ trong ra ngoài tế bào theo gradient điện thế."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q11",
+      "ordinal": 11,
+      "prompt": "Kết quả điện học của pha 2 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảo ngược điện thế và xảy ra hiện tượng quá đà."
+        },
+        {
+          "key": "B",
+          "text": "Điện thế màng hơi giảm so với điện thế nghỉ."
+        },
+        {
+          "key": "C",
+          "text": "Điện thế tái cực về đến mức điện thế nghỉ."
+        },
+        {
+          "key": "D",
+          "text": "Điện thế màng hầu như không thay đổi."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q12",
+      "ordinal": 12,
+      "prompt": "So với lúc bắt đầu pha 2, trị số điện thế màng tế bào cơ tâm thất khi kết thúc pha 2",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhỏ hơn nhiều."
+        },
+        {
+          "key": "B",
+          "text": "Tương đương."
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn nhiều."
+        },
+        {
+          "key": "D",
+          "text": "Thay đổi tùy hoạt động bơm."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q13",
+      "ordinal": 13,
+      "prompt": "Hướng mở của hệ thống van tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van nhĩ-thất và van động mạch đều mở vào tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Van nhĩ-thất mở vào tâm thất, van động mạch mở vào động mạch."
+        },
+        {
+          "key": "C",
+          "text": "Van nhĩ-thất mở vào tâm nhĩ, van động mạch mở vào tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Van nhĩ-thất mở vào tâm nhĩ, van động mạch mở vào động mạch."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q14",
+      "ordinal": 14,
+      "prompt": "Trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh khi hoạt động ít thay đổi nhất trong pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q15",
+      "ordinal": 15,
+      "prompt": "Trong đồ thị hoạt động điện học của tế bào cơ tim loại đáp ứng nhanh, đường biểu diễn điện thế gần như nằm ngang ở pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q16",
+      "ordinal": 16,
+      "prompt": "Từ pha 0 đến kết thúc pha 2 của tế bào cơ tim loại đáp ứng nhanh đã có sự mất phân bố bình thường của các ion",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+."
+        },
+        {
+          "key": "B",
+          "text": "Na+ và K+."
+        },
+        {
+          "key": "C",
+          "text": "Na+ và Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Na+, K+ và Ca++."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q17",
+      "ordinal": 17,
+      "prompt": "Hiện tượng co cơ tim sẽ xảy ra ở pha sau của điện thế màng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pha 1."
+        },
+        {
+          "key": "B",
+          "text": "Pha 2."
+        },
+        {
+          "key": "C",
+          "text": "Pha 3."
+        },
+        {
+          "key": "D",
+          "text": "Pha 4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q18",
+      "ordinal": 18,
+      "prompt": "Trong pha 2 điện thế màng tế bào cơ tim loại đáp ứng nhanh có hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quá đà về điện thế."
+        },
+        {
+          "key": "B",
+          "text": "Co cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Cơ tim trơ tương đối."
+        },
+        {
+          "key": "D",
+          "text": "Tự khử cực."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q19",
+      "ordinal": 19,
+      "prompt": "Pha 3 điện thế màng tế bào cơ tim loại đáp ứng nhanh là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q20",
+      "ordinal": 20,
+      "prompt": "Điện thế màng cơ tim loại đáp ứng nhanh giảm nhanh ở pha 3 là do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở kênh Na+, đóng kênh K+ và hoạt động bơm Ca++-ATPase."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh Ca++, kênh K+ và hoạt động bơm Na+-K+-ATPase."
+        },
+        {
+          "key": "C",
+          "text": "Mở kênh K+ và hoạt động bơm Ca++ và Na+-K+-ATPase."
+        },
+        {
+          "key": "D",
+          "text": "Đóng các kênh nhanh, chậm, kênh K+ và hoạt động bơm Ca++-ATPase."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q21",
+      "ordinal": 21,
+      "prompt": "Hoạt động của các kênh ở pha 3 điện thế màng cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở kênh Na+, đóng kênh K+ và đóng kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh Na+, đóng kênh K+ và mở kênh Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Đóng kênh Na+, đóng kênh K+ và mở kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Đóng kênh Na+, mở kênh K+ và đóng kênh Ca++."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q22",
+      "ordinal": 22,
+      "prompt": "Hai bơm ion hoạt động ở pha 3 của điện thế màng tế bào cơ tim loại đáp nhanh có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bơm Ca++ và Na+-K+-ATPase cùng hoạt động từ đầu đến cuối pha."
+        },
+        {
+          "key": "B",
+          "text": "Bơm Ca++ hoạt đầu từ đầu pha trong khi bơm Na+-K+-ATPase hoạt động ở cuối pha."
+        },
+        {
+          "key": "C",
+          "text": "Bơm Na+-K+-ATPase hoạt đầu từ đầu pha trong khi bơm Ca++ hoạt động ở cuối pha."
+        },
+        {
+          "key": "D",
+          "text": "Bơm Ca++ và Na+-K+-ATPase cùng hoạt động ở cuối pha."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q23",
+      "ordinal": 23,
+      "prompt": "Trong pha 3 của điện thế màng tế bào cơ tim loại đáp nhanh,dòng chuyển động Na+ và K+ qua bơm được xác lập theo tỷ số",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 Na+ra ngoài và 2 K+ vào trong tế bào."
+        },
+        {
+          "key": "B",
+          "text": "3 Na+vào trong và 2 K+ ra ngoài tế bào."
+        },
+        {
+          "key": "C",
+          "text": "2 Na+ra ngoài và 3 K+ vào trong tế bào."
+        },
+        {
+          "key": "D",
+          "text": "2 Na+ vào trong và 3 K+ ra ngoài tế bào."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q24",
+      "ordinal": 24,
+      "prompt": "Dòng chảy trong tim trái được xác định nhờ hệ thống",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van 2 lá và van 3 lá."
+        },
+        {
+          "key": "B",
+          "text": "Van 3 lá và van tổ chim."
+        },
+        {
+          "key": "C",
+          "text": "Van tổ chim và van động mạch chủ."
+        },
+        {
+          "key": "D",
+          "text": "Van 2 lá và vanđộng mạch chủ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q25",
+      "ordinal": 25,
+      "prompt": "Tính thấm củaK+ trong pha 3 của tế bào cơ tim loại đáp ứng nhanh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngưng thấm hoàn toàn qua màng tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Thấm từ ngoài vào trong tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "C",
+          "text": "Tiếp tục thấm từ trong ra ngoài tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "D",
+          "text": "Thấm từ trong ra ngoài ở nửa đầu và từ ngoài vào trong ở nửa sau."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q26",
+      "ordinal": 26,
+      "prompt": "Bơm Ca++ trong hoạt động điện của tế bào cơ tim loại đáp ứng nhanh sẽ đẩy Ca++",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ ngoài tế bào và từ các bào quan vào trong bào tương."
+        },
+        {
+          "key": "B",
+          "text": "Từ các bào quan vào bào tương rồi ra ngoài tế bào."
+        },
+        {
+          "key": "C",
+          "text": "Từ bào tương vào các bào quan và ra ngoài tế bào."
+        },
+        {
+          "key": "D",
+          "text": "Từ ngoài tế bào vào bào tương rồi vào các bào quan."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q27",
+      "ordinal": 27,
+      "prompt": "Chiều di chuyển của dòng Ca++ trong pha 3 của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấm từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Bơm từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "C",
+          "text": "Thấm từ trong ra ngoài tế bào."
+        },
+        {
+          "key": "D",
+          "text": "Bơm từ trong ra ngoài tế bào."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q28",
+      "ordinal": 28,
+      "prompt": "Điện thế giảm nhanh trong pha 3 của tế bào cơ tim loại đáp ứng nhanh chủ yếu là do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng kênh Na+ và kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh K+."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động bơm Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động bơm Na+-K+-ATPase."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q29",
+      "ordinal": 29,
+      "prompt": "Kết quả điện học của pha 3 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện thế màng không thay đổi tạo dạng bình nguyên."
+        },
+        {
+          "key": "B",
+          "text": "Điện thế màng hơi giảm còn khoảng 0mV."
+        },
+        {
+          "key": "C",
+          "text": "Điện thế màng giảm nhanh đến khoảng -65mV."
+        },
+        {
+          "key": "D",
+          "text": "Điện thế màng xuống khoảng -90mV và ổn định."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q30",
+      "ordinal": 30,
+      "prompt": "So với lúc bắt đầu pha 3, trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh khi kết thúc pha 3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhỏ hơn nhiều."
+        },
+        {
+          "key": "B",
+          "text": "Tương đương."
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn nhiều."
+        },
+        {
+          "key": "D",
+          "text": "Tăng hoặc giảm tùy tính trơ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q31",
+      "ordinal": 31,
+      "prompt": "Trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh giảm rõ nhất trong pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q32",
+      "ordinal": 32,
+      "prompt": "Trong đồ thị hoạt động điện học của tế bào cơ tim loại đáp ứng nhanh, 2 pha có biến đổi điện học rõ nét nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0 và 2."
+        },
+        {
+          "key": "B",
+          "text": "2 và 4."
+        },
+        {
+          "key": "C",
+          "text": "0 và 3."
+        },
+        {
+          "key": "D",
+          "text": "1 và 3."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q33",
+      "ordinal": 33,
+      "prompt": "Các nhiệm vụ quan trọng của pha 3 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực, tạo tính hưng phấn gây co cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Duy trì sự ổn định về mặt điện học và ion."
+        },
+        {
+          "key": "C",
+          "text": "Chấm dứt co cơ, tái lập sự phân bố ion và điện tích."
+        },
+        {
+          "key": "D",
+          "text": "Tạo điều kiện cho hiện tượng tự hưng phấn có thể hình thành ngoại tâm thu."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q34",
+      "ordinal": 34,
+      "prompt": "Hiện tượng co cơ tim bắt đầu ngưng ở pha sau của điện thế màng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pha 1."
+        },
+        {
+          "key": "B",
+          "text": "Pha 2."
+        },
+        {
+          "key": "C",
+          "text": "Pha 3."
+        },
+        {
+          "key": "D",
+          "text": "Pha 4."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q35",
+      "ordinal": 35,
+      "prompt": "Dòng chảy trong tim phải được xác định nhờ hệ thống",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van 2 lá và van 3 lá."
+        },
+        {
+          "key": "B",
+          "text": "Van 3 lá và van tổ chim bên phải."
+        },
+        {
+          "key": "C",
+          "text": "Van tổ chim và van động mạch phổi."
+        },
+        {
+          "key": "D",
+          "text": "Van 2 lá và vanđộng mạch phổi."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q36",
+      "ordinal": 36,
+      "prompt": "Trong pha 3 điện thế màng tế bào cơ tim loại đáp ứng nhanh có hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quá đà về điện thế."
+        },
+        {
+          "key": "B",
+          "text": "Chấm dứt co cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Ngừng tiêu thụ năng lượng ATP."
+        },
+        {
+          "key": "D",
+          "text": "Tự khử cực."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q37",
+      "ordinal": 37,
+      "prompt": "Trong đồ thị điện thế màng tế bào cơ tim loại đáp ứng nhanh, sự tiêu thụ năng lượng ATP sẽ xảy ra ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pha 0."
+        },
+        {
+          "key": "B",
+          "text": "Pha 1."
+        },
+        {
+          "key": "C",
+          "text": "Pha 2."
+        },
+        {
+          "key": "D",
+          "text": "Pha 3."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q38",
+      "ordinal": 38,
+      "prompt": "Pha 4 điện thế màng tế bào cơ tim loại đáp ứng nhanh là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "B",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Nghỉ (phân cực)."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q39",
+      "ordinal": 39,
+      "prompt": "Nhiệm vụ quan trọng của pha 4 tế bào cơ tim loại đáp ứng nhanh là tạo hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực."
+        },
+        {
+          "key": "C",
+          "text": "Phân cực."
+        },
+        {
+          "key": "D",
+          "text": "Trơ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q40",
+      "ordinal": 40,
+      "prompt": "Điện thế màng tế bào cơ tim loại đáp ứng nhanh ở pha 4 chịu ảnh hưởng chủ yếu từ hoạt động của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Kênh K+."
+        },
+        {
+          "key": "C",
+          "text": "Kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Bơm Na+-K+-ATPase."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q41",
+      "ordinal": 41,
+      "prompt": "Trong hoạt động điện học của tế bào cơ tim loại đáp ứng nhanh, kênh K+ sẽ đóng mở theo trình tự",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở từ pha 0 đến pha 3, đóng ở pha 4."
+        },
+        {
+          "key": "B",
+          "text": "Mở từ pha 1 đến pha 4, đóng ở pha 0."
+        },
+        {
+          "key": "C",
+          "text": "Đóng ở pha 0 đến pha 3, mở ở pha 4."
+        },
+        {
+          "key": "D",
+          "text": "Đóng ở pha 1 đến pha 4, mở ở pha 0."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q42",
+      "ordinal": 42,
+      "prompt": "Trạng thái cân bằng động ở pha 4 của điện thế màng tế bào cơ tim loại đáp nhanh có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là cân bằng động giữa dòng nhập bào Na+ và dòng xuất bào K+."
+        },
+        {
+          "key": "B",
+          "text": "Là cân bằng động giữa dòng nhập bào và xuất bào của K+."
+        },
+        {
+          "key": "C",
+          "text": "Là cân bằng động giữa gradient nồng độ và điện thế của Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Là cân bằng động giữa sự phân bố nồng độ Na+ nội bào và ngoại bào."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q43",
+      "ordinal": 43,
+      "prompt": "Tính thấm của K+ trong pha 4 của điện thế màng cơ tim loại đáp ứng nhanh chịu sự chi phối của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gradient nồng độ K+ và sự tích trữ protein nội bào."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động kênh Na+ xảy ra đồng thời."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động của bơm Na+-K+-TPase."
+        },
+        {
+          "key": "D",
+          "text": "Khả năng tự hưng phấn của tế bào."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q44",
+      "ordinal": 44,
+      "prompt": "Trong pha 4 của điện thế màng tế bào cơ tim loại đáp nhanh, trị số điện thế được xác lập theo đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ổn định ở mức -65mV."
+        },
+        {
+          "key": "B",
+          "text": "Ổn định ở mức -90mV."
+        },
+        {
+          "key": "C",
+          "text": "Tăng dần đến mức -70mV."
+        },
+        {
+          "key": "D",
+          "text": "Dao động trong khoảng -65mV đến -40mV."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q45",
+      "ordinal": 45,
+      "prompt": "Kết quả điện học của pha 4 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện thế màng không thay đổi tạo dạng bình nguyên."
+        },
+        {
+          "key": "B",
+          "text": "Điện thế màng hơi giảm còn khoảng 0mV."
+        },
+        {
+          "key": "C",
+          "text": "Điện thế màng giảm nhanh đến khoảng -65mV."
+        },
+        {
+          "key": "D",
+          "text": "Điện thế màng xuống khoảng -90mV và ổn định."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q46",
+      "ordinal": 46,
+      "prompt": "Bản chất của hệ thống tạo nhịp và dẫn truyền trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô thần kinh biệt hóa cao."
+        },
+        {
+          "key": "B",
+          "text": "Mô liên kết biệt hóa cao."
+        },
+        {
+          "key": "C",
+          "text": "Mô cơ biệt hóa cao."
+        },
+        {
+          "key": "D",
+          "text": "Mô biểu bì biệt hóa cao."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q47",
+      "ordinal": 47,
+      "prompt": "Trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh thấp nhất trong pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q48",
+      "ordinal": 48,
+      "prompt": "Trong đồ thị hoạt động điện học của tế bào cơ tim loại đáp ứng nhanh, 2 pha ít biến đổi điện học nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0 và 2."
+        },
+        {
+          "key": "B",
+          "text": "2 và 4."
+        },
+        {
+          "key": "C",
+          "text": "0 và 3."
+        },
+        {
+          "key": "D",
+          "text": "1 và 3."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q49",
+      "ordinal": 49,
+      "prompt": "So với tế bào cơ tim loại đáp ứng nhanh, điện thế màng tế bào cơ tim loại đáp ứng chậm có số pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ít hơn."
+        },
+        {
+          "key": "B",
+          "text": "Nhiều hơn."
+        },
+        {
+          "key": "C",
+          "text": "Giống hệt nhau."
+        },
+        {
+          "key": "D",
+          "text": "Tương đương nhưng khác tên gọi."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q50",
+      "ordinal": 50,
+      "prompt": "So với loại cơ tim đáp ứng nhanh, pha 0 điện thế màng của cơ tim loại đáp ứng chậm có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dốc hơn, chậm hơn và không có đảo ngược điện thế."
+        },
+        {
+          "key": "B",
+          "text": "Lài hơn, nhanh hơn và không có đảo ngược điện thế."
+        },
+        {
+          "key": "C",
+          "text": "Lài hơn, chậm hơn và có đảo ngược điện thế."
+        },
+        {
+          "key": "D",
+          "text": "Lài hơn, chậm hơn và không có đảo ngược điện thế."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q51",
+      "ordinal": 51,
+      "prompt": "So với cơ tâm thất, pha 0 điện thế màng của nút xoang có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dốc hơn, nhanh hơn và có overshoot."
+        },
+        {
+          "key": "B",
+          "text": "Dốc hơn, nhanh hơn và không có overshoot."
+        },
+        {
+          "key": "C",
+          "text": "Dốc hơn, chậm hơn và không có overshoot."
+        },
+        {
+          "key": "D",
+          "text": "Lài hơn, chậm hơn và không có overshoot."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q52",
+      "ordinal": 52,
+      "prompt": "Điện thế động của tế bào cơ tim loại đáp ứng chậm được tạo ra chủ yếu do vai trò của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Kênh K+."
+        },
+        {
+          "key": "C",
+          "text": "Kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Bơm Na+-K+-ATPase."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q53",
+      "ordinal": 53,
+      "prompt": "Pha 0 của điện thế màng tế bào cơ tim loại đáp ứng chậm diễn ra chậm, không dốc nhiều là do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm tính thấm từ từ đối với K+, đồng thời mở kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh K+, đóng kênh Ca++ và hoạt động của bơm Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Mức phân cực yếu và thấp hơn loại cơ tim đáp ứng nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động của kênh chủ yếu là kênh Ca++ chậm hơn kênh Na+."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q54",
+      "ordinal": 54,
+      "prompt": "Tính biệt hóa cao của nút xoang và nút nhĩ-thất so với cơ tim bình thường được thể hiện qua đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính phân cực mạnh và khả năng tự kích thích."
+        },
+        {
+          "key": "B",
+          "text": "Khả năng tự kích thích dẫn đến tính khử cực mạnh."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động khử cực nhanh, mạnh do hoạt động của kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Kênh Ca++ đóng vai trò quan trọng hơn kênh Na+."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q55",
+      "ordinal": 55,
+      "prompt": "So sánh về tốc độ mở cổng của kênh Na+ và kênh Ca++ trong hoạt động điện của cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Na+ nhanh hơn kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Kênh Na+ chậm hơn kênh Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Kênh Na+ tương đương kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Nhanh hoặc chậm tùy loại cơ tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q56",
+      "ordinal": 56,
+      "prompt": "Đặc điểm sau không phải của hệ thống tạo nhịp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự phân cực yếu tạo điều kiện khử cực tự phát."
+        },
+        {
+          "key": "B",
+          "text": "Sự khử cực chậm tạo ra tính dẫn truyền kém."
+        },
+        {
+          "key": "C",
+          "text": "Tính dẫn truyền kém tạo tiền đề cho block sinh lý."
+        },
+        {
+          "key": "D",
+          "text": "Block sinh lý tạo chênh lệch không cho overshoot."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q57",
+      "ordinal": 57,
+      "prompt": "Cho các phát biểu sau về hệ thống tạo nhịp và dẫn truyền trong tim(1) Có khả năng tự tạo và dẫn truyền xung động đồng thời có khả năng co bóp như một tế bào cơ ; (2) Các mô nút nằm lệch về bên tim phải và đều chứa 2 loại tế bào tạo nhịp và dẫn nhịp ; (3) Các đường dẫn truyền chính thức và phụ bình thường phối hợp nhau đưa xung động đến toàn bộ mô cơ tim. Số phát biểu đúng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q58",
+      "ordinal": 58,
+      "prompt": "Chênh lệch thời gian hoạt động giữa tâm nhĩ và tâm thất là do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính dẫn truyền kém tại nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Khả năng đảo ngược điện thế khác nhau."
+        },
+        {
+          "key": "C",
+          "text": "Khác biệt về độ chênh của pha bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Thay đổi vai trò của kênh Na+ và kênh Ca++."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q59",
+      "ordinal": 59,
+      "prompt": "Vai trò của block sinh lý tại nút nhĩ-thất, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảm bảo đủ lượng máu từ nhĩ xuống thất."
+        },
+        {
+          "key": "B",
+          "text": "Bảo vệ tâm thất khỏi các rối loạn nhịp nhanh trên thất."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ và tâm thất không hoạt động cùng lúc."
+        },
+        {
+          "key": "D",
+          "text": "Kéo dài pha bình nguyên của tâm thất so với tâm nhĩ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q60",
+      "ordinal": 60,
+      "prompt": "Đồ thị điện thế màng tế bào cơ tim loại đáp ứng chậm không có pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q61",
+      "ordinal": 61,
+      "prompt": "Quá trình hồi cực của điện thế màng cơ tim loại đáp ứng chậm có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tách thành 2 pha ngăn cách bởi pha bình nguyên."
+        },
+        {
+          "key": "B",
+          "text": "Diễn ra chậm cho đến khi đạt đến trị số -90mV."
+        },
+        {
+          "key": "C",
+          "text": "Mở kênh chậm dẫn đến tính dẫn truyền kém."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động của kênh K+, bơm Ca++ và Na+-K+-ATPase."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q62",
+      "ordinal": 62,
+      "prompt": "Đặc điểm của tế bào cơ tim loại đáp ứng chậm, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Ca++ quan trọng hơn kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Không có pha bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Pha 4 ổn định ở mức -65mV. (không ổn định)"
+        },
+        {
+          "key": "D",
+          "text": "Không có điện thế nghỉ thật sự."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q63",
+      "ordinal": 63,
+      "prompt": "Ở tế bào cơ tim loại đáp ứng chậm, điện thế nghỉ đạt mức tối đa",
+      "options": [
+        {
+          "key": "A",
+          "text": "40mV."
+        },
+        {
+          "key": "B",
+          "text": "65mV."
+        },
+        {
+          "key": "C",
+          "text": "70mV."
+        },
+        {
+          "key": "D",
+          "text": "90mV."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q64",
+      "ordinal": 64,
+      "prompt": "Ở tim, mức phân cực yếu và thấp là đặc điểm của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang và nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ và cơ thất."
+        },
+        {
+          "key": "C",
+          "text": "Hệ dẫn truyền."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các phần tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q65",
+      "ordinal": 65,
+      "prompt": "Pha nghỉ của điện thế màng tế bào cơ tim loại đáp ứng chậm có đặc điểm, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân cực yếu và thấp."
+        },
+        {
+          "key": "B",
+          "text": "Không ổn định, khử cực tự phát."
+        },
+        {
+          "key": "C",
+          "text": "Có tính thấm tương đối với K+."
+        },
+        {
+          "key": "D",
+          "text": "Bắt đầu mở một vài kênh Ca++ và Na+."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q66",
+      "ordinal": 66,
+      "prompt": "Sự khử cực tự phát của tế bào cơ tim loại đáp ứng chậm là do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng kênh K+, mở kênh Ca++ và Na+."
+        },
+        {
+          "key": "B",
+          "text": "Đóng kênh Na+, mở kênh Ca++ và K+."
+        },
+        {
+          "key": "C",
+          "text": "Đóng kênh Ca++, mở kênh K+ và Na+."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động bơm Ca++ và Na+-K+-ATPase."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q67",
+      "ordinal": 67,
+      "prompt": "Điện thế ngưỡng của tế bào cơ tim loại đáp ứng chậm là",
+      "options": [
+        {
+          "key": "A",
+          "text": "40mV."
+        },
+        {
+          "key": "B",
+          "text": "65mV."
+        },
+        {
+          "key": "C",
+          "text": "70mV."
+        },
+        {
+          "key": "D",
+          "text": "90mV."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q68",
+      "ordinal": 68,
+      "prompt": "Hai loại tế bào của nút Keith-Flack có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào tròn nhỏ là tế bào tạo nhịp, tế bào dài là tế bào dẫn nhịp."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào tròn nhỏ là tế bào dẫn nhịp, tế bào dài là tế bào tạo nhịp"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào tròn nhỏ và tế bào dài đều là tế bào tạo nhịp có ít tơ cơ."
+        },
+        {
+          "key": "D",
+          "text": "Tế bào tròn nhỏ và tế bào dài đều là tế bào dẫn nhịp có ít tơ cơ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q69",
+      "ordinal": 69,
+      "prompt": "Cơ tim có …… tính chất sinh lý",
+      "options": [
+        {
+          "key": "A",
+          "text": "2."
+        },
+        {
+          "key": "B",
+          "text": "3."
+        },
+        {
+          "key": "C",
+          "text": "4."
+        },
+        {
+          "key": "D",
+          "text": "5."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q70",
+      "ordinal": 70,
+      "prompt": "Tính hưng phấn của tế bào cơ tim là khả năng (1)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng điện thế đến ngưỡng khi bị kích thích từ bên ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Đáp ứng bằng điện thế hoạt động khi kích thích đạt ngưỡng."
+        },
+        {
+          "key": "C",
+          "text": "Tự hình thành điện thế hoạt động một cách nhịp nhàng."
+        },
+        {
+          "key": "D",
+          "text": "Lan truyền điện thế hoạt động ra các vùng của tim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q71",
+      "ordinal": 71,
+      "prompt": "Qui luật “tất cả hoặc không” là qui luật hoạt động của tế bào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ trơn, cơ vân và cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Nơron và cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Nơron và cơ trơn."
+        },
+        {
+          "key": "D",
+          "text": "Cơ trơn và cơ vân."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q72",
+      "ordinal": 72,
+      "prompt": "Tính hưng phấn của cơ tim tuân theo qui luật",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Tất cả hoặc không” về mặt cường độ."
+        },
+        {
+          "key": "B",
+          "text": "“Tất cả hoặc không” về mặt tần số."
+        },
+        {
+          "key": "C",
+          "text": "Tương quan giữa cường độ kích thích và cường độ đáp ứng."
+        },
+        {
+          "key": "D",
+          "text": "Tương quan giữa ngưỡng kích thích và cường độ đáp ứng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q73",
+      "ordinal": 73,
+      "prompt": "Ngưỡng kích thích của tế bào cơ tim loại đáp ứng nhanh và đáp ứng chậm lần lượt là (1)",
+      "options": [
+        {
+          "key": "A",
+          "text": "90mV và -65mV."
+        },
+        {
+          "key": "B",
+          "text": "65mV và -90mV."
+        },
+        {
+          "key": "C",
+          "text": "40mV và -70mV."
+        },
+        {
+          "key": "D",
+          "text": "70mV và -40mV."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q74",
+      "ordinal": 74,
+      "prompt": "2 tính chất sinh lý sau của tế bào cơ tim là ngược nhau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính hưng phấn và tính trơ."
+        },
+        {
+          "key": "B",
+          "text": "Tính hưng phấn và tính nhịp điệu."
+        },
+        {
+          "key": "C",
+          "text": "Tính trơ và tính dẫn truyền."
+        },
+        {
+          "key": "D",
+          "text": "Tính nhịp điệu và tính dẫn truyền."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q75",
+      "ordinal": 75,
+      "prompt": "Tính trơ của tế bào cơ tim là hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào không đáp ứng bằng điện thế hoạt động khi kích thích dưới ngưỡng."
+        },
+        {
+          "key": "B",
+          "text": "Bình thường tất cả các phần của tim ngoại trừ nút xoang không tự phát xung."
+        },
+        {
+          "key": "C",
+          "text": "Tắc nghẽn (block) dẫn truyền sinh lý tại nút nhĩ-thất."
+        },
+        {
+          "key": "D",
+          "text": "Không xảy ra đáp ứng bằng điện thế hoạt động dù kích thích đạt ngưỡng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q76",
+      "ordinal": 76,
+      "prompt": "Bình thường thời kỳ trơ và thời kỳ hưng phấn của cơ tim được xác định lần lượt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời gian khử cực và thời gian hồi cực."
+        },
+        {
+          "key": "B",
+          "text": "Thời gian hồi cực và thời gian nghỉ"
+        },
+        {
+          "key": "C",
+          "text": "Thời gian nghỉ và thời gian khử cực."
+        },
+        {
+          "key": "D",
+          "text": "Thời gian khử cực và thời gian nghỉ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q77",
+      "ordinal": 77,
+      "prompt": "Về mặt điện học, tế bào cơ tim sẽ ra khỏi thời kỳ trơ sinh lý khi nó đang",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực và hồi cực."
+        },
+        {
+          "key": "C",
+          "text": "Nghỉ."
+        },
+        {
+          "key": "D",
+          "text": "Hồi cực và nghỉ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q78",
+      "ordinal": 78,
+      "prompt": "Thời kỳ hưng phấn và thời kỳ trơ của cơ tim sẽ xảy ra theo",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chu kỳ biến đổi điện học."
+        },
+        {
+          "key": "B",
+          "text": "Qui luật “tất cả hoặc không”."
+        },
+        {
+          "key": "C",
+          "text": "Dạng đồ thị điện thế hoạt động."
+        },
+        {
+          "key": "D",
+          "text": "Loại tế bào cơ tim về mặt điện học."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q79",
+      "ordinal": 79,
+      "prompt": "Nút Keith-Flack có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nằm cạnh lỗ xoang tĩnh mạch vành."
+        },
+        {
+          "key": "B",
+          "text": "Nhỏ hơn nút Aschoff-Tawara."
+        },
+        {
+          "key": "C",
+          "text": "Nơi xảy ra block sinh lý."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ chứa một loại tế bào tạo nhịp."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q80",
+      "ordinal": 80,
+      "prompt": "Thời gian trơ của tế bào cơ tim sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ thuận với chiều dài chu kỳ tim và chu kỳ điện học."
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ nghịch với chiều dài chu kỳ tim và chu kỳ điện học."
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ thuận với độ dài chu kỳ tim và tỷ lệ nghịch với độ dài chu kỳ điện học."
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ thuận với độ dài chu kỳ điện học và tỷ lệ nghịch với độ dài chu kỳ tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q81",
+      "ordinal": 81,
+      "prompt": "Thời kỳ trơ tuyệt đối của tế bào cơ tim loại đáp ứng nhanh bắt đầu từ pha khử cực nhanh đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giữa pha tái cực sớm."
+        },
+        {
+          "key": "B",
+          "text": "Hết pha bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Giữa pha tái cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Đầu pha nghỉ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q82",
+      "ordinal": 82,
+      "prompt": "Thời kỳ trơ tuyệt đối của tế bào cơ tim loại đáp ứng nhanh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ đầu pha 1 đến giữa pha 2 của điện thế màng."
+        },
+        {
+          "key": "B",
+          "text": "Từ đầu pha 0 đến giữa pha 3 của điện thế màng."
+        },
+        {
+          "key": "C",
+          "text": "Từ giữa pha 0 đến hết pha 2 của điện thế màng."
+        },
+        {
+          "key": "D",
+          "text": "Từ giữa pha 2 đến hết pha 4 của điện thế màng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q83",
+      "ordinal": 83,
+      "prompt": "Thời kỳ trơ tuyệt đối của tế bào cơ tim loại đáp ứng nhanh bắt đầu khi bị khử cực đến khi tái cực được khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "40mV."
+        },
+        {
+          "key": "B",
+          "text": "50mV."
+        },
+        {
+          "key": "C",
+          "text": "65mV."
+        },
+        {
+          "key": "D",
+          "text": "70mV."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q84",
+      "ordinal": 84,
+      "prompt": "Trong thời kỳ trơ tuyệt đối của tế bào cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không thể tạo được điện thế hoạt động với mọi kích thích."
+        },
+        {
+          "key": "B",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích dưới ngưỡng."
+        },
+        {
+          "key": "C",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích bằng ngưỡng."
+        },
+        {
+          "key": "D",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích trên ngưỡng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q85",
+      "ordinal": 85,
+      "prompt": "Với tế bào cơ tim, ngay sau thời kỳ trơ tuyệt đối sẽ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ trơ tương đối."
+        },
+        {
+          "key": "B",
+          "text": "Thời kỳ hưng phấn."
+        },
+        {
+          "key": "C",
+          "text": "Thời kỳ nghỉ."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ khử cực."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q86",
+      "ordinal": 86,
+      "prompt": "Thời kỳ trơ tương đối của tế bào cơ tim loại đáp ứng nhanh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nửa đầu pha 3 điện thế màng."
+        },
+        {
+          "key": "B",
+          "text": "Nửa cuối pha 3 điện thế màng."
+        },
+        {
+          "key": "C",
+          "text": "Nửa đầu pha 4 điện thế màng."
+        },
+        {
+          "key": "D",
+          "text": "Nửa cuối pha 4 điện thế màng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q87",
+      "ordinal": 87,
+      "prompt": "Trong thời kỳ trơ tương đối của tế bào cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không thể tạo được điện thế hoạt động với mọi kích thích."
+        },
+        {
+          "key": "B",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích dưới ngưỡng."
+        },
+        {
+          "key": "C",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích bằng ngưỡng."
+        },
+        {
+          "key": "D",
+          "text": "Có thể tạo được điện thế hoạt động với kích thích trên ngưỡng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q88",
+      "ordinal": 88,
+      "prompt": "Ở cơ tim, ngoại tâm thu có thể xảy ra trong",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ trơ tuyệt đối."
+        },
+        {
+          "key": "B",
+          "text": "Thời kỳ trơ tương đối."
+        },
+        {
+          "key": "C",
+          "text": "Thời kỳ hưng phấn."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các giai đoạn của điện thế màng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q89",
+      "ordinal": 89,
+      "prompt": "Đặc điểm của ngoại tâm thu, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích khởi phát phải lớn hơn ngưỡng."
+        },
+        {
+          "key": "B",
+          "text": "Xảy ra trong thời kỳ trơ tuyệt đối của tế bào cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Có thể xuất hiện ở cuối pha 3 điện thế màng."
+        },
+        {
+          "key": "D",
+          "text": "Nhịp tim có tính chất đến sớm và nghỉ bù."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q90",
+      "ordinal": 90,
+      "prompt": "Tế bào tạo nhịp của nút xoang có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dài, nhiều bào quan và tơ cơ."
+        },
+        {
+          "key": "B",
+          "text": "Dài, ít bào quan và tơ cơ."
+        },
+        {
+          "key": "C",
+          "text": "Tròn nhỏ, nhiều bào quan và tơ cơ."
+        },
+        {
+          "key": "D",
+          "text": "Tròn nhỏ, ít bào quan và tơ cơ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q91",
+      "ordinal": 91,
+      "prompt": "Với tế bào cơ tim, ngay sau thời kỳ trơ tương đối sẽ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ trơ tuyệt đối."
+        },
+        {
+          "key": "B",
+          "text": "Thời kỳ hưng phấn."
+        },
+        {
+          "key": "C",
+          "text": "Thời kỳ tái cực."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ khử cực."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q92",
+      "ordinal": 92,
+      "prompt": "So với tế bào cơ tim loại đáp ứng nhanh, thời kỳ trơ tương đối của tế bào cơ tim loại đáp ứng chậm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngắn hơn ngay trong giai đoạn tái cực."
+        },
+        {
+          "key": "B",
+          "text": "Tương đương ở nửa cuối pha tái cực."
+        },
+        {
+          "key": "C",
+          "text": "Dài hơn ngay cả sau khi đã tái cực."
+        },
+        {
+          "key": "D",
+          "text": "Kéo dài đến giai đoạn khử cực."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q93",
+      "ordinal": 93,
+      "prompt": "Đối với tế bào cơ tim loại đáp ứng chậm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khó tạo ngoại tâm thu, nếu có thường là điện thế nhỏ."
+        },
+        {
+          "key": "B",
+          "text": "Khó tạo ngoại tâm thu, nếu có thường là điện thế lớn."
+        },
+        {
+          "key": "C",
+          "text": "Dễ tạo ngoại tâm thu, nếu có thường là điện thế nhỏ."
+        },
+        {
+          "key": "D",
+          "text": "Dễ tạo ngoại tâm thu, nếu có thường là điện thế lớn."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q94",
+      "ordinal": 94,
+      "prompt": "So với tế bào cơ tim loại đáp ứng nhanh, tính hưng phấn của tế bào cơ tim loại đáp ứng chậm sẽ được phục hồi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhanh hơn trong giai đoạn tái cực."
+        },
+        {
+          "key": "B",
+          "text": "Nhanh hơn trong giai đoạn nghỉ."
+        },
+        {
+          "key": "C",
+          "text": "Chậm hơn trong giai đoạn tái cực."
+        },
+        {
+          "key": "D",
+          "text": "Chậm hơn trong giai đoạn nghỉ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q95",
+      "ordinal": 95,
+      "prompt": "Cho các phát biểu sau về giai đoạn trơ tương đối của cơ tim (1) Có thể gây khử cực trong thời kỳ trơ tương đối nếu kích thích mạnh hơn ngưỡng ; (2) Ngoại tâm thu có thể xảy ra với đặc điểm đến sớm và nghỉ bù so với nhịp bình thường ; (3) Giai đoạn trơ tương đối của loại đáp ứng nhanh ngắn hơn loại đáp ứng chậm. Số phát biểu đúng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q96",
+      "ordinal": 96,
+      "prompt": "So với loại cơ tim đáp ứng nhanh, loại cơ tim đáp ứng chậm có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giai đoạn trơ tương đối dài hơn và tính hưng phấn được phục hồi chậm hơn."
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn trơ tương đối dài hơn và tính hưng phấn được phục hồi nhanh hơn."
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn trơ tương đối ngắn hơn và tính hưng phấn được phục hồi chậm hơn."
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn trơ tương đối ngắn hơn và tính hưng phấn được phục hồi nhanh hơn"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q97",
+      "ordinal": 97,
+      "prompt": "2 tính chất sinh lý sau của tế bào cơ tim là tương đối giống nhau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính hưng phấn và tính trơ."
+        },
+        {
+          "key": "B",
+          "text": "Tính hưng phấn và tính nhịp điệu."
+        },
+        {
+          "key": "C",
+          "text": "Tính trơ và tính dẫn truyền."
+        },
+        {
+          "key": "D",
+          "text": "Tính nhịp điệu và tính dẫn truyền."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q98",
+      "ordinal": 98,
+      "prompt": "Tính nhịp điệu của cơ tim là khả năng tự nhiên của tính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hưng phấn."
+        },
+        {
+          "key": "B",
+          "text": "Trơ tuyệt đối."
+        },
+        {
+          "key": "C",
+          "text": "Trơ tương đối."
+        },
+        {
+          "key": "D",
+          "text": "Dẫn truyền."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q99",
+      "ordinal": 99,
+      "prompt": "Tính nhịp điệu của cơ tim là khả năng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đáp ứng bằng điện thế hoạt động khi bị kích thích từ bên ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Không đáp ứng bằng điện thế hoạt động một cách có chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Tự hình thành điện thế hoạt động một cách nhịp nhàng."
+        },
+        {
+          "key": "D",
+          "text": "Lan truyền điện thế hoạt động dọc theo sợi cơ tim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q100",
+      "ordinal": 100,
+      "prompt": "Trước khi ghép tim cho người nhận, người ta nhận thấy tim của người hiến tặng đã chết não",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngừng đập trong lồng ngực trước khi được đưa ra ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Vẫn đập trong lồng ngực nhưng khi tách rời ra ngoài sẽ ngừng đập."
+        },
+        {
+          "key": "C",
+          "text": "Vẫn đập trong lồng ngực và khi khi đưa ra ngoài nhưng rất yếu."
+        },
+        {
+          "key": "D",
+          "text": "Vẫn đập bình thường trong lồng ngực và cả khi đưa ra ngoài."
+        }
+      ],
+      "correctKey": "D"
+    }
+  ]
+}

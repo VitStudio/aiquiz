@@ -1,0 +1,1208 @@
+{
+  "chapterId": "mau",
+  "chapterTitle": "MAU",
+  "expectedCount": 50,
+  "actualCount": 50,
+  "questions": [
+    {
+      "id": "mau-q1",
+      "ordinal": 1,
+      "prompt": "Thiếu máu nhược sắc là do thiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sắt"
+        },
+        {
+          "key": "B",
+          "text": "Acid folic"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin B12"
+        },
+        {
+          "key": "D",
+          "text": "Kẽm"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q2",
+      "ordinal": 2,
+      "prompt": "Sắt được hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Manh tràng"
+        },
+        {
+          "key": "D",
+          "text": "Trực tràng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q3",
+      "ordinal": 3,
+      "prompt": "Acid folic, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid folic là một vitamin tan trong dầu"
+        },
+        {
+          "key": "B",
+          "text": "Giúp tăng sự methyl hóa quá trình thành lập ADN"
+        },
+        {
+          "key": "C",
+          "text": "Được hấp thu chủ yếu ở hỗng tràng dưới thể monoglutamat"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu acid folic sẽ gây ra thiếu máu với các nguyên hồng cầu khổng lồ"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q4",
+      "ordinal": 4,
+      "prompt": "Acid folic:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp tăng sự methyl hóa quá trình thành lập ADN"
+        },
+        {
+          "key": "B",
+          "text": "Acid folic là một vitamin tan trong dầu"
+        },
+        {
+          "key": "C",
+          "text": "Được hấp thu chủ yếu ở tá tràng dưới thể monoglutamat"
+        },
+        {
+          "key": "D",
+          "text": "Thừa acid folic sẽ gây ra thiếu máu với các nguyên hồng cầu khổng lồ"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q5",
+      "ordinal": 5,
+      "prompt": "Trong trường hợp viêm ruột thừa, loại tế bào sau đây sẽ tăng lên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q6",
+      "ordinal": 6,
+      "prompt": "Trong trường hợp dị ứng với phấn hoa, loại tế bào sau đây sẽ tăng lên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "B",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q7",
+      "ordinal": 7,
+      "prompt": "Đặc tính thực bào, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tất cả bạch cầu đều có khả năng thực bào"
+        },
+        {
+          "key": "B",
+          "text": "Khả năng thực bào lớn nhất thuộc về đại thực bào"
+        },
+        {
+          "key": "C",
+          "text": "Khả năng thực bào của bạch cầu sẽ tăng lên khi vật lạ bị opsonin hóa"
+        },
+        {
+          "key": "D",
+          "text": "Những nơi viêm là nơi tập trung nhiều bạch cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q8",
+      "ordinal": 8,
+      "prompt": "Neutrophil tăng lên trong các trường hợp sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiêm protein lạ vào cơ thể"
+        },
+        {
+          "key": "B",
+          "text": "Tiêm adrenalin"
+        },
+        {
+          "key": "C",
+          "text": "Tiêm noradrenalin"
+        },
+        {
+          "key": "D",
+          "text": "Ngay sau vận động mạnh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q9",
+      "ordinal": 9,
+      "prompt": "Yếu tố thể dịch điều hòa số lượng tiểu cầu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thrombopoietin"
+        },
+        {
+          "key": "B",
+          "text": "Erythropoietin"
+        },
+        {
+          "key": "C",
+          "text": "Thrombostenin"
+        },
+        {
+          "key": "D",
+          "text": "Renin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q10",
+      "ordinal": 10,
+      "prompt": "Kích thước tiểu cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "2-4 micromet"
+        },
+        {
+          "key": "B",
+          "text": "1-2 micromet"
+        },
+        {
+          "key": "C",
+          "text": "4-6 micromet"
+        },
+        {
+          "key": "D",
+          "text": "6-8 micromet"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q11",
+      "ordinal": 11,
+      "prompt": "Đặc tính tiểu cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng kết dính: là khả năng tiểu cầu kết dính vào lớp dưới nội mạc mạch máu đặc biệt là các sợi collagen"
+        },
+        {
+          "key": "B",
+          "text": "Khả năng hấp phụ là khả năng các tiểu cầu gắn kết lẫn nhau tạo nên nút chặn tiểu cầu"
+        },
+        {
+          "key": "C",
+          "text": "Bình thường sự kết dính không xảy ra do lớp dưới nội mạc lộ ra, tiểu cầu không kết dính vào được"
+        },
+        {
+          "key": "D",
+          "text": "Khả năng ngưng tập là khả năng tiểu cầu dính vào mạch máu bị tổn thương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q12",
+      "ordinal": 12,
+      "prompt": "Thiếu máu ưu sắc là do thiếu, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid folic hoặc vitamin B12, hoặc thiếu cả hai"
+        },
+        {
+          "key": "B",
+          "text": "Sắt"
+        },
+        {
+          "key": "C",
+          "text": "Acid folic"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin B12"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q13",
+      "ordinal": 13,
+      "prompt": "Các kháng thể của lympho B tấn công trực tiếp kháng nguyên bằng các cách sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây viêm"
+        },
+        {
+          "key": "B",
+          "text": "Làm tan kháng nguyên"
+        },
+        {
+          "key": "C",
+          "text": "Kết tủa"
+        },
+        {
+          "key": "D",
+          "text": "Trung hòa"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q14",
+      "ordinal": 14,
+      "prompt": "Tiểu cầu sẽ không kết dính được vào lớp collagen nếu thiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yếu tố von Willebrand"
+        },
+        {
+          "key": "B",
+          "text": "Phospholipid"
+        },
+        {
+          "key": "C",
+          "text": "ADP"
+        },
+        {
+          "key": "D",
+          "text": "Thromboplastin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q15",
+      "ordinal": 15,
+      "prompt": "Tiểu cầu sẽ không ngưng tập được với nhau nếu thiếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fibrinogen"
+        },
+        {
+          "key": "B",
+          "text": "Phospholipid"
+        },
+        {
+          "key": "C",
+          "text": "Yếu tố von Willebrand"
+        },
+        {
+          "key": "D",
+          "text": "Thromboplastin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q16",
+      "ordinal": 16,
+      "prompt": "Các giai đoạn đông máu, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có 2 giai đoạn đông máu"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn 1: thành lập phức hợp men prothrombinase"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn 2: thành lập thrombin"
+        },
+        {
+          "key": "D",
+          "text": "Thrombin có vai trò chuyển fibrinogen thành fibrin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q17",
+      "ordinal": 17,
+      "prompt": "Tiểu cầu đóng vai trò quan trọng trong cầm máu ban đầu do tiểu cầu tiết ra:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thromboxan A2"
+        },
+        {
+          "key": "B",
+          "text": "Bradykinin"
+        },
+        {
+          "key": "C",
+          "text": "Histamin"
+        },
+        {
+          "key": "D",
+          "text": "Thromboplastin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q18",
+      "ordinal": 18,
+      "prompt": "Vitamin K cần thiết cho quá trình tổng hợp yếu tố đông máu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prothrombin"
+        },
+        {
+          "key": "B",
+          "text": "Fibrinogen"
+        },
+        {
+          "key": "C",
+          "text": "Thromboplastin"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các yếu tố đông máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q19",
+      "ordinal": 19,
+      "prompt": "Điều hòa sản sinh hồng cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình thường tủy xương sản xuất mỗi ngày từ 0,5-1% hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Erythropoietin có nguồn gốc chủ yếu từ gan"
+        },
+        {
+          "key": "C",
+          "text": "Khi cơ thể có nhu cầu, tủy xương có thể tăng sản xuất hồng cầu gấp 17-18 lần so với bình thường"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ có erythropoietin mới có tác dụng điều hòa số lượng hồng cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q20",
+      "ordinal": 20,
+      "prompt": "Hình dạng hồng cầu trưởng thành bình thường:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình đĩa lõm 2 mặt"
+        },
+        {
+          "key": "B",
+          "text": "Hình cầu"
+        },
+        {
+          "key": "C",
+          "text": "Nhiều hình dạng: sao, oval, liềm, đĩa lõm 2 mặt"
+        },
+        {
+          "key": "D",
+          "text": "Hình nón"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q21",
+      "ordinal": 21,
+      "prompt": "Kích thước hồng cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "7-8 micromet"
+        },
+        {
+          "key": "B",
+          "text": "3-4 micromet"
+        },
+        {
+          "key": "C",
+          "text": "5-6 micromet"
+        },
+        {
+          "key": "D",
+          "text": "9-10 micromet"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q22",
+      "ordinal": 22,
+      "prompt": "Đặc điểm hình dạng hồng cầu hình đĩa lõm 2 mặt giúp, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hồng cầu không dính vào nhau"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng diện tích tiếp xúc của hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Làm tăng tốc độ khuếch tán khí"
+        },
+        {
+          "key": "D",
+          "text": "Làm cho hồng cầu có thể biến dạng dễ dàng khi xuyên qua các mao mạch có đường kính rất nhỏ"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q23",
+      "ordinal": 23,
+      "prompt": "Quá trình sinh sản hồng cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu từ tế bào gốc vạn năng"
+        },
+        {
+          "key": "B",
+          "text": "Tủy xương là nơi duy nhất tạo hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình sản sinh, kích thước hồng cầu to dần"
+        },
+        {
+          "key": "D",
+          "text": "Trong quá trình sản sinh, nhân đông đặc và bị đẩy dần vào trong"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q24",
+      "ordinal": 24,
+      "prompt": "Sức bền hồng cầu, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ tiêu huyết giới hạn đối với hồng cầu là NaCl 0,9 phần trăm"
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ tiêu huyết tối thiểu là tại đó hồng cầu bắt đầu vỡ"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ tiêu huyết tối đa là tại đó hồng cầu vỡ hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Hồng cầu trong máu động mạch có độ bền cao hơn trong máu tĩnh mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q25",
+      "ordinal": 25,
+      "prompt": "Sức bền hồng cầu, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sức bền tối thiểu của máu toàn phần tại nồng độ NaCl 4,6 phần ngàn"
+        },
+        {
+          "key": "B",
+          "text": "Sức bền tối thiểu của hồng cầu rửa tại nồng độ NaCl 4,3 phần ngàn"
+        },
+        {
+          "key": "C",
+          "text": "Sức bền tối đa của máu toàn phần tại nồng độ NaCl 3,4 phần ngàn"
+        },
+        {
+          "key": "D",
+          "text": "Sức bền tối đa của hồng cầu rửa tại nồng độ NaCl 3,6 phần ngàn"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q26",
+      "ordinal": 26,
+      "prompt": "Sự thay đổi tốc độ lắng máu phụ thuộc chủ yếu vào chất cấu tạo màng hồng cầu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid sialic"
+        },
+        {
+          "key": "B",
+          "text": "Glycoprotein"
+        },
+        {
+          "key": "C",
+          "text": "Glycolipid"
+        },
+        {
+          "key": "D",
+          "text": "Triglyceride"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q27",
+      "ordinal": 27,
+      "prompt": "Hemoglobin ở người trưởng thành bình thường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "HbA"
+        },
+        {
+          "key": "B",
+          "text": "HbE"
+        },
+        {
+          "key": "C",
+          "text": "HbS"
+        },
+        {
+          "key": "D",
+          "text": "HbF"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q28",
+      "ordinal": 28,
+      "prompt": "Nồng độ hemoglobin bình thường trung bình:",
+      "options": [
+        {
+          "key": "A",
+          "text": "14-16g/100mL máu"
+        },
+        {
+          "key": "B",
+          "text": "10-12g/100mL máu"
+        },
+        {
+          "key": "C",
+          "text": "12-14g/100mL máu"
+        },
+        {
+          "key": "D",
+          "text": "16-18g/100mL máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q29",
+      "ordinal": 29,
+      "prompt": "Kháng nguyên của nhóm máu hệ ABO:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hiện được từ lúc bào thai 5-6 tuần"
+        },
+        {
+          "key": "B",
+          "text": "Phát hiện được từ lúc bào thai 5-6 tháng"
+        },
+        {
+          "key": "C",
+          "text": "Phát hiện được từ lúc 5-6 tuần sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Phát hiện được từ lúc 5-6 tháng sau sinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q30",
+      "ordinal": 30,
+      "prompt": "Kháng nguyên của nhóm máu hệ ABO:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2-4 năm sau sinh"
+        },
+        {
+          "key": "B",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2-4 tuần sau sinh"
+        },
+        {
+          "key": "C",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2-4 tháng sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2-4 tháng sau thụ thai"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q31",
+      "ordinal": 31,
+      "prompt": "Kháng thể của hệ thống nhóm máu hệ ABO:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kháng thể được hình thành từ tháng thứ 2-8 sau sinh"
+        },
+        {
+          "key": "B",
+          "text": "Kháng thể được hình thành từ tuần thứ 8-10 ở giai đoạn bào thai"
+        },
+        {
+          "key": "C",
+          "text": "Kháng thể được hình thành từ tháng thứ 8 ở giai đoạn bào thai"
+        },
+        {
+          "key": "D",
+          "text": "Kháng thể được hình thành từ tuần thứ 8-10 sau sinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q32",
+      "ordinal": 32,
+      "prompt": "Kháng thể của hệ thống nhóm máu hệ ABO:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đạt nồng độ tối đa vào khoảng 8-10 tuổi"
+        },
+        {
+          "key": "B",
+          "text": "Đạt nồng độ tối đa vào khoảng 8-10 tuần sau sinh"
+        },
+        {
+          "key": "C",
+          "text": "Đạt nồng độ tối đa vào khoảng tháng thứ 8 sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Đạt nồng độ tối đa vào khoảng tháng thứ 8 ở giai đoạn bào thai"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q33",
+      "ordinal": 33,
+      "prompt": "Nhóm máu nào sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu O, Rhesus dương:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu O, Rhesus âm"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu A, Rhesus dương"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu A, Rhesus âm"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q34",
+      "ordinal": 34,
+      "prompt": "Quá trình sinh sản hồng cầu, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tủy xương là nơi duy nhất tạo hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Bắt đầu từ tế bào gốc vạn năng"
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình sản sinh, kích thước hồng cầu giảm dần"
+        },
+        {
+          "key": "D",
+          "text": "Trong quá trình sản sinh, nhân đông đặc và bị đẩy ra ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q35",
+      "ordinal": 35,
+      "prompt": "Nhóm máu sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu AB, Rhesus âm, đã được truyền máu Rhesus dương trước đó:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu B, Rhesus âm"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu A, Rhesus dương"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu O, Rhesus dương"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q36",
+      "ordinal": 36,
+      "prompt": "Sắt được chuyên chở trong máu dưới dạng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferrin"
+        },
+        {
+          "key": "B",
+          "text": "Heme"
+        },
+        {
+          "key": "C",
+          "text": "Ferritin"
+        },
+        {
+          "key": "D",
+          "text": "Myoglobin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q37",
+      "ordinal": 37,
+      "prompt": "Bạch cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ các tế bào máu gốc vạn năng trong tủy xương"
+        },
+        {
+          "key": "B",
+          "text": "Biệt hóa thành 3 dòng: dòng tủy, dòng hạt và dòng lympho"
+        },
+        {
+          "key": "C",
+          "text": "Các tế bào tiền thân dòng lympho phát triển thành ba dòng là bạch cầu lympho T, bạch cầu lympho B và dòng đơn nhân"
+        },
+        {
+          "key": "D",
+          "text": "Bạch cầu lympho không rời khỏi tủy xương trước khi chín"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q38",
+      "ordinal": 38,
+      "prompt": "Đời sống bạch cầu, CHỌN CÂU ĐÚNG NHẤT:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thay đổi theo từng loại"
+        },
+        {
+          "key": "B",
+          "text": "Bạch cầu hạt có đời sống vài giờ"
+        },
+        {
+          "key": "C",
+          "text": "Bạch cầu mono phát triển thành đại thực bào, có đời sống vài ngày"
+        },
+        {
+          "key": "D",
+          "text": "Đời sống của bạch cầu lympho ngắn nhất"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q39",
+      "ordinal": 39,
+      "prompt": "Bạch cầu hạt trung tính, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân chưa chia múi hoặc chia nhiều múi màu cam đậm"
+        },
+        {
+          "key": "B",
+          "text": "Bào tương có nhiều hạt rất nhỏ, mịn đều nhau"
+        },
+        {
+          "key": "C",
+          "text": "Bào tương bắt màu hồng tím"
+        },
+        {
+          "key": "D",
+          "text": "Bạch cầu càng già, càng nhiều múi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q40",
+      "ordinal": 40,
+      "prompt": "Bạch cầu chiếm số lượng thấp nhất trong công thức bạch cầu thông thường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Basophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q41",
+      "ordinal": 41,
+      "prompt": "Bạch cầu chiếm số lượng cao nhất trong công thức bạch cầu thông thường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Lymphocyte"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q42",
+      "ordinal": 42,
+      "prompt": "Công thức Arneth, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiên cứu trên bạch cầu Lymphocyte"
+        },
+        {
+          "key": "B",
+          "text": "Bạch cầu càng già nhân càng chia nhiều múi"
+        },
+        {
+          "key": "C",
+          "text": "Giúp thăm dò tốc độ sinh sản của bạch cầu"
+        },
+        {
+          "key": "D",
+          "text": "Giúp thăm dò tốc độ phá hủy của bạch cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q43",
+      "ordinal": 43,
+      "prompt": "Các kháng thể miễn dịch khác với kháng thể tự nhiên ở chỗ, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các kháng thể miễn dịch không qua được hàng rào nhau thai"
+        },
+        {
+          "key": "B",
+          "text": "Hoạt tính mạnh ở 37oC"
+        },
+        {
+          "key": "C",
+          "text": "Nếu bị kích thích lập lại thì hoạt tính cao lên"
+        },
+        {
+          "key": "D",
+          "text": "Cường độ, hiệu giá và độ nhạy cao hơn nhiều"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q44",
+      "ordinal": 44,
+      "prompt": "Phân loại các tế bào tạo máu, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp tế bào giới hạn"
+        },
+        {
+          "key": "B",
+          "text": "Lớp tế bào gốc"
+        },
+        {
+          "key": "C",
+          "text": "Lớp tế bào tăng sinh và biệt hóa"
+        },
+        {
+          "key": "D",
+          "text": "Lớp tế bào thực hiện chức năng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q45",
+      "ordinal": 45,
+      "prompt": "Vitamin B12 cần thiết cho quá trình sinh sản hồng cầu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để biến đổi ribonucleotid thành deoxyribonucleotid"
+        },
+        {
+          "key": "B",
+          "text": "Tủy xương có khả năng dự trữ một lượng B12 rất lớn gấp 1000 lần nhu cầu hằng ngày"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu vitamin B12 sẽ tăng biệt hóa dòng hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu vitamin B12 gây gia tăng số lượng hồng cầu với kích thước rất lớn"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q46",
+      "ordinal": 46,
+      "prompt": "Trong trường hợp mắc bệnh lao, loại tế bào sau đây sẽ tăng lên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q47",
+      "ordinal": 47,
+      "prompt": "Vitamin B12 cần thiết cho quá trình sinh sản hồng cầu, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu vitamin B12 sẽ tăng biệt hóa dòng hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Để biến đổi ribonucleotid thành deoxyribonucleotid"
+        },
+        {
+          "key": "C",
+          "text": "Gan có khả năng dự trữ một lượng vitamin B12 rất lớn"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu vitamin B12 sẽ hình thành đại hồng cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q48",
+      "ordinal": 48,
+      "prompt": "Bệnh nhân thiếu máu hồng cầu to ưu sắc có thể gặp trong tình huống sau, CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Bệnh viêm teo niêm mạc dạ dày không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "C",
+          "text": "Cắt 1 phần dạ dày mà không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu acid folic"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q49",
+      "ordinal": 49,
+      "prompt": "Bệnh nhân thiếu máu hồng cầu nhỏ nhược sắc có thể gặp trong tình huống sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Bệnh viêm teo niêm mạc dạ dày không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "C",
+          "text": "Cắt 1 phần dạ dày mà không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu acid folic"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q50",
+      "ordinal": 50,
+      "prompt": "Acid folic được hấp thu chủ yếu tại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "B",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "C",
+          "text": "Manh tràng"
+        },
+        {
+          "key": "D",
+          "text": "Trực tràng"
+        }
+      ],
+      "correctKey": "A"
+    }
+  ]
+}

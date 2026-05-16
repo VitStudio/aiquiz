@@ -1,0 +1,2840 @@
+{
+  "chapterId": "azota-chuong-1",
+  "chapterTitle": "HỒNG CẦU NHÓM MÁU",
+  "expectedCount": 118,
+  "actualCount": 118,
+  "questions": [
+    {
+      "id": "azota-q1",
+      "ordinal": 1,
+      "prompt": "Bệnh nhân thiếu máu hồng cầu to ưu sắc có thể gặp trong tình huống sau, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Bệnh viêm teo niêm mạc dạ dày không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "C",
+          "text": "Cắt 1 phần dạ dày mà không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu acid folic"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q2",
+      "ordinal": 2,
+      "prompt": "Sức bền hồng cầu, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ tiêu huyết giới hạn đối với hồng cầu là NaCl 0,9 phần trăm"
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ tiêu huyết tối thiểu là tại đó hồng cầu bắt đầu vỡ"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ tiêu huyết tối đa là tại đó hồng cầu vỡ hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Hồng cầu trong máu động mạch có độ bền cao hơn trong máu tĩnh mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q3",
+      "ordinal": 3,
+      "prompt": "Quá trình sinh sản hồng cầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu từ tế bào gốc vạn năng"
+        },
+        {
+          "key": "B",
+          "text": "Tủy xương là nơi duy nhất tạo hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình sản sinh, kích thước hồng cầu to dần"
+        },
+        {
+          "key": "D",
+          "text": "Trong quá trình sản sinh, nhân đông đặc và bị đẩy dần vào trong"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q4",
+      "ordinal": 4,
+      "prompt": "Kích thước hồng cầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "7-8 micromet"
+        },
+        {
+          "key": "B",
+          "text": "3-4 micromet"
+        },
+        {
+          "key": "C",
+          "text": "5-6 micromet"
+        },
+        {
+          "key": "D",
+          "text": "9-10 micromet"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q5",
+      "ordinal": 5,
+      "prompt": "Những yếu tố sau ảnh hưởng đến số lượng hồng cầu, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,2"
+        },
+        {
+          "key": "B",
+          "text": "2,3,4"
+        },
+        {
+          "key": "C",
+          "text": "2"
+        },
+        {
+          "key": "D",
+          "text": "1,4"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q6",
+      "ordinal": 6,
+      "prompt": "Bệnh nhân thiếu máu hồng cầu nhỏ nhược sắc có thể gặp trong tình huống sau.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu acid folic"
+        },
+        {
+          "key": "C",
+          "text": "Cắt 1 phần dạ dày mà không bổ sung vitamin B12 thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Bệnh viêm teo niêm mạc dạ dày không bổ sung vitamin B12 thường xuyên"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q7",
+      "ordinal": 7,
+      "prompt": "Các chất cần thiết tạo hồng cầu gồm, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tyrosin."
+        },
+        {
+          "key": "B",
+          "text": "Vitamin B12."
+        },
+        {
+          "key": "C",
+          "text": "Acid folic"
+        },
+        {
+          "key": "D",
+          "text": "Sắt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q8",
+      "ordinal": 8,
+      "prompt": "Acid folic,CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu acid folic sẽ gây ra thiếu máu với các nguyên hồng cầu khổng lồ"
+        },
+        {
+          "key": "B",
+          "text": "Được hấp thu chủ yếu ở hỗng tràng dưới thể monoglutamat"
+        },
+        {
+          "key": "C",
+          "text": "Giúp tăng sự methyl hóa quá trình thành lập ADN"
+        },
+        {
+          "key": "D",
+          "text": "Acid folic là một vitamin tan trong dầu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q9",
+      "ordinal": 9,
+      "prompt": ". Độ nhớt máu tùy thuộc chủ yếu vào yếu tố nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình dạng tế bào bạch cầu"
+        },
+        {
+          "key": "B",
+          "text": "Số lượng yếu tố đông máu"
+        },
+        {
+          "key": "C",
+          "text": "Lượng trglyceride trong huyết tương"
+        },
+        {
+          "key": "D",
+          "text": "Dung tích lắng đọng hồng cầu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q10",
+      "ordinal": 10,
+      "prompt": "Nồng độ hemoglobin bình thường trung bình.",
+      "options": [
+        {
+          "key": "A",
+          "text": "14–16 g/100 mL máu"
+        },
+        {
+          "key": "B",
+          "text": "10–12 g/100 mL máu"
+        },
+        {
+          "key": "C",
+          "text": "12–14 g/100 mL máu"
+        },
+        {
+          "key": "D",
+          "text": "16–18 g/100 mL"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q11",
+      "ordinal": 11,
+      "prompt": "Thành phần các chuỗi globin của Hemoglobin A gồm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 chuỗi alpha, 2 chuỗi zeta"
+        },
+        {
+          "key": "B",
+          "text": "2 chuỗi alpha, 2 chuỗi gamma"
+        },
+        {
+          "key": "C",
+          "text": "2 chuỗi alpha, 2 chuỗi beta"
+        },
+        {
+          "key": "D",
+          "text": "2 chuỗi alpha, 2 chuỗi delta"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q12",
+      "ordinal": 12,
+      "prompt": "Bệnh nhân nữ 25 tuổi nhóm máu A+ (Rhesus +) có chỉ định truyền máu. Chọn nhóm máu thích",
+      "options": [
+        {
+          "key": "A",
+          "text": "O"
+        },
+        {
+          "key": "B",
+          "text": "A+"
+        },
+        {
+          "key": "C",
+          "text": "A"
+        },
+        {
+          "key": "D",
+          "text": "O+"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q13",
+      "ordinal": 13,
+      "prompt": "Bệnh nhân nữ 25 tuổi nhóm máu A+ (Rhesus +), bệnh suy tủy có thể truyền máu các nhóm",
+      "options": [
+        {
+          "key": "A",
+          "text": "O"
+        },
+        {
+          "key": "B",
+          "text": "A+"
+        },
+        {
+          "key": "C",
+          "text": "A"
+        },
+        {
+          "key": "D",
+          "text": "B+"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q14",
+      "ordinal": 14,
+      "prompt": "Thiếu máu nhược sắc là do thiếu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sắt"
+        },
+        {
+          "key": "B",
+          "text": "Acid folic"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin B₁₂"
+        },
+        {
+          "key": "D",
+          "text": "Kẽm"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q15",
+      "ordinal": 15,
+      "prompt": "Acid folic.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp tăng sự methyl hóa quá trình thành lập ADN"
+        },
+        {
+          "key": "B",
+          "text": "Acid folic là một vitamin tan trong dầu"
+        },
+        {
+          "key": "C",
+          "text": "Được hấp thu chủ yếu ở tá tràng dưới thể monoglutamat"
+        },
+        {
+          "key": "D",
+          "text": "Thừa acid folic sẽ gây ra thiếu máu với các nguyên hồng cầu khổng lồ"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q16",
+      "ordinal": 16,
+      "prompt": "Áp suất keo máu được tạo ra bởi các yếu tố sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Protein máu"
+        },
+        {
+          "key": "B",
+          "text": "Albumin"
+        },
+        {
+          "key": "C",
+          "text": "Hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "NaCl"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q17",
+      "ordinal": 17,
+      "prompt": "Khi dự trữ máu lâu trên 1 tháng, yếu tố sau đây trong máu sẽ thay đổi.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất keo"
+        },
+        {
+          "key": "B",
+          "text": "pH"
+        },
+        {
+          "key": "C",
+          "text": "Độ nhớt"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q18",
+      "ordinal": 18,
+      "prompt": "Quá trình sinh sản hồng cầu, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tủy xương là nơi chủ yếu tạo hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Bắt đầu từ tế bào gốc vạn năng"
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình sản sinh, kích thước hồng cầu giảm dần"
+        },
+        {
+          "key": "D",
+          "text": "Trong quá trình sản sinh, nhân đông đặc và bị đẩy ra ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q19",
+      "ordinal": 19,
+      "prompt": "Số lượng hồng cầu có thể tăng trong trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bệnh phổi tắc nghẽn mạn tính"
+        },
+        {
+          "key": "B",
+          "text": "Suy thận mạn"
+        },
+        {
+          "key": "C",
+          "text": "Đa hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Bỏng nặng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q20",
+      "ordinal": 20,
+      "prompt": "Số lượng hồng cầu có thể giảm trong trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suy thận mạn"
+        },
+        {
+          "key": "B",
+          "text": "Bệnh phổi tắc nghẽn mạn tính"
+        },
+        {
+          "key": "C",
+          "text": "Viêm loét dạ dày tá tràng"
+        },
+        {
+          "key": "D",
+          "text": "Tiểu huyết sắc tố kịch phát về đêm"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q21",
+      "ordinal": 21,
+      "prompt": "Thiếu máu hồng cầu to nguyên sắc có thể gặp trong tình huống sau, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Viêm teo niêm mạc dạ dày không bổ sung vitamin B₁₂ thường xuyên"
+        },
+        {
+          "key": "C",
+          "text": "Cắt một phần dạ dày mà không bổ sung vitamin B₁₂ thường xuyên"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu acid folic"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q22",
+      "ordinal": 22,
+      "prompt": "Vitamin B₁₂ và sắt có nhiều trong các thức ăn có nguồn gốc.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các loại thức ăn biển"
+        },
+        {
+          "key": "B",
+          "text": "Cả động vật và thực vật"
+        },
+        {
+          "key": "C",
+          "text": "Thực vật"
+        },
+        {
+          "key": "D",
+          "text": "Động vật"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q23",
+      "ordinal": 23,
+      "prompt": "Thành phần của máu bao gồm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các tế bào máu và huyết thanh"
+        },
+        {
+          "key": "B",
+          "text": "Các tế bào máu và huyết tương"
+        },
+        {
+          "key": "C",
+          "text": "Các tế bào máu, nước và các yếu tố đông máu"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q24",
+      "ordinal": 24,
+      "prompt": "Yếu tố sau có thể làm thay đổi sức bền của hồng cầu, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành phần men trong hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Cấu trúc màng hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Cấu trúc của phân tử hemoglobin"
+        },
+        {
+          "key": "D",
+          "text": "Số lượng các chuỗi polypeptid trong phân tử hemoglobin"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q25",
+      "ordinal": 25,
+      "prompt": "Độ pH của máu phụ thuộc chủ yếu vào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na⁺."
+        },
+        {
+          "key": "B",
+          "text": "Cl⁻"
+        },
+        {
+          "key": "C",
+          "text": "K⁺"
+        },
+        {
+          "key": "D",
+          "text": "HCO₃⁻ và H⁺"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q26",
+      "ordinal": 26,
+      "prompt": "Chọn phát biểu đúng về tủy xương ở người.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có 3 loại tủy xương. tủy đỏ, tủy vàng và tủy người già"
+        },
+        {
+          "key": "B",
+          "text": "Có 2 loại tủy xương"
+        },
+        {
+          "key": "C",
+          "text": "Tủy đỏ và tủy vàng có vai trò tạo máu như nhau"
+        },
+        {
+          "key": "D",
+          "text": "Trẻ sơ sinh, tủy đỏ chiếm 2/3, tủy vàng chiếm 1/3"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q27",
+      "ordinal": 27,
+      "prompt": "Vitamin B₁₂ được cung cấp từ những loại thức ăn sau.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Củ dền, đậu xanh, thịt bò"
+        },
+        {
+          "key": "B",
+          "text": "Củ dền, rau xanh, thịt bò"
+        },
+        {
+          "key": "C",
+          "text": "Trứng, sữa, thịt bò"
+        },
+        {
+          "key": "D",
+          "text": "Cá, rau xanh, thịt gà"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q28",
+      "ordinal": 28,
+      "prompt": "Số lượng hồng cầu giảm trong các trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Viêm loét dạ dày"
+        },
+        {
+          "key": "B",
+          "text": "Chấn thương"
+        },
+        {
+          "key": "C",
+          "text": "Bỏng"
+        },
+        {
+          "key": "D",
+          "text": "Trĩ"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q29",
+      "ordinal": 29,
+      "prompt": "Tủy xương, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có 2 loại tủy xương"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ có tủy đỏ mới có chức năng tạo máu"
+        },
+        {
+          "key": "C",
+          "text": "Tủy đỏ và tủy vàng có vai trò tạo máu như nhau"
+        },
+        {
+          "key": "D",
+          "text": "Ở trẻ sơ sinh, toàn bộ các xương đều chứa tủy đỏ"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q30",
+      "ordinal": 30,
+      "prompt": "Bất đồng nhóm máu mẹ và con.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thai luôn bị chết trong bụng mẹ"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ xảy ra với nhóm máu hệ Rhesus"
+        },
+        {
+          "key": "C",
+          "text": "Xảy ra với tất cả các nhóm máu hệ ABO"
+        },
+        {
+          "key": "D",
+          "text": "Thường xảy ra với nhóm máu hệ Rhesus ở những lần sinh sau"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q31",
+      "ordinal": 31,
+      "prompt": "Số lượng hồng cầu tăng trong các trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suy tim kéo dài, bị ngạt"
+        },
+        {
+          "key": "B",
+          "text": "Đa hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Mất nước do tiêu chảy, nôn ói"
+        },
+        {
+          "key": "D",
+          "text": "Xuất huyết"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q32",
+      "ordinal": 32,
+      "prompt": "Kháng thể của hệ nhóm máu ABO.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đạt nồng độ tối đa vào khoảng 8–10 tuổi"
+        },
+        {
+          "key": "B",
+          "text": "Đạt nồng độ tối đa vào khoảng 8–10 tuần sau sinh"
+        },
+        {
+          "key": "C",
+          "text": "Đạt nồng độ tối đa vào khoảng tháng thứ 8 sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Đạt nồng độ tối đa ở giai đoạn bào thai"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q33",
+      "ordinal": 33,
+      "prompt": "Vitamin B₁₂ cần thiết cho quá trình sinh sản hồng cầu, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu vitamin B₁₂ sẽ tăng biệt hóa dòng hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Để biến đổi ribonucleotide thành deoxyribonucleotide"
+        },
+        {
+          "key": "C",
+          "text": "Gan có khả năng dự trữ một lượng vitamin B₁₂ rất lớn"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu vitamin B₁₂ sẽ hình thành đại hồng cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q34",
+      "ordinal": 34,
+      "prompt": "Điều hòa sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình thường tủy xương sản xuất mỗi ngày từ 0,5–1% hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Erythropoietin có nguồn gốc chủ yếu từ gan"
+        },
+        {
+          "key": "C",
+          "text": "Khi cơ thể có nhu cầu, tủy xương có thể tăng sản xuất hồng cầu gấp 17–18 lần so với bình thường"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ có erythropoietin mới có tác dụng điều hòa số lượng hồng cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q35",
+      "ordinal": 35,
+      "prompt": "Các chất sau cần thiết cho quá trình thành lập ADN hồng cầu trong tủy xương.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid folic và Vitamin B12"
+        },
+        {
+          "key": "B",
+          "text": "Fe²⁺"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin E và sắt"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin C"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q36",
+      "ordinal": 36,
+      "prompt": "Hấp thu sắt, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xảy ra ở đoạn đầu ruột non"
+        },
+        {
+          "key": "B",
+          "text": "Fe²⁺ dễ hấp thu hơn Fe³⁺"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin C giúp tăng hấp thu sắt"
+        },
+        {
+          "key": "D",
+          "text": "Lượng sắt hấp thu luôn tỉ lệ với nhu cầu cơ thể"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q37",
+      "ordinal": 37,
+      "prompt": "Quá trình sinh các huyết cầu bắt đầu từ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lách"
+        },
+        {
+          "key": "B",
+          "text": "Gan"
+        },
+        {
+          "key": "C",
+          "text": "Các tế bào gốc vạn năng trong tủy xương"
+        },
+        {
+          "key": "D",
+          "text": "Tuyến ức"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q38",
+      "ordinal": 38,
+      "prompt": "Hemoglobin, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hem là sắc tố giống nhau giữa các loài"
+        },
+        {
+          "key": "B",
+          "text": "Globin không màu thay đổi tùy loài"
+        },
+        {
+          "key": "C",
+          "text": "Hem và globin khác nhau, thay đổi tùy loài"
+        },
+        {
+          "key": "D",
+          "text": "Hemoglobin của người lớn và trẻ em khác nhau"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q39",
+      "ordinal": 39,
+      "prompt": "Hemoglobin.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm 3 thành phần. Fe, hem và globin"
+        },
+        {
+          "key": "B",
+          "text": "Globin là sắc tố giống nhau giữa các loài"
+        },
+        {
+          "key": "C",
+          "text": "Cấu trúc Hb tương tự globin, giống nhau giữa các loài"
+        },
+        {
+          "key": "D",
+          "text": "Trong sự thành lập Hb, ngoài acid amin và sắt, còn có một số chất phụ như Cu, B6, Co, Ni"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q40",
+      "ordinal": 40,
+      "prompt": "Sự thay đổi tốc độ lắng máu phụ thuộc chủ yếu vào chất cấu tạo màng hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glycoprotein"
+        },
+        {
+          "key": "B",
+          "text": "Glycolipid"
+        },
+        {
+          "key": "C",
+          "text": "Acid sialic"
+        },
+        {
+          "key": "D",
+          "text": "Cholesterol"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q41",
+      "ordinal": 41,
+      "prompt": "Các loại hemoglobin khác nhau là do.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân porphyrin"
+        },
+        {
+          "key": "B",
+          "text": "Gốc heme"
+        },
+        {
+          "key": "C",
+          "text": "Các chuỗi globin"
+        },
+        {
+          "key": "D",
+          "text": "Vị trí gắn Fe"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q42",
+      "ordinal": 42,
+      "prompt": "Một người đàn ông nhóm máu A, có 2 con; huyết thanh của một con làm ngưng kết hồng cầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bố phải đồng hợp tử nhóm A"
+        },
+        {
+          "key": "B",
+          "text": "Hai con có thể là con của hai người đàn bà khác nhau"
+        },
+        {
+          "key": "C",
+          "text": "Con gây ngưng kết có thể mang nhóm O"
+        },
+        {
+          "key": "D",
+          "text": "Con không gây ngưng kết có thể mang nhóm B"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q43",
+      "ordinal": 43,
+      "prompt": "Hemoglobin ở giai đoạn bào thai là.",
+      "options": [
+        {
+          "key": "A",
+          "text": "HbA"
+        },
+        {
+          "key": "B",
+          "text": "HbC"
+        },
+        {
+          "key": "C",
+          "text": "HbF"
+        },
+        {
+          "key": "D",
+          "text": "HbS"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q44",
+      "ordinal": 44,
+      "prompt": "Hemoglobin chính yếu ở người trưởng thành bình thường là.",
+      "options": [
+        {
+          "key": "A",
+          "text": "HbA"
+        },
+        {
+          "key": "B",
+          "text": "HbF"
+        },
+        {
+          "key": "C",
+          "text": "HbS"
+        },
+        {
+          "key": "D",
+          "text": "HbE"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q45",
+      "ordinal": 45,
+      "prompt": "Khi hồng cầu già, thành phần nào bị thoái biến.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Globin"
+        },
+        {
+          "key": "B",
+          "text": "Heme"
+        },
+        {
+          "key": "C",
+          "text": "Ion Fe²⁺"
+        },
+        {
+          "key": "D",
+          "text": "Bilirubin"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q46",
+      "ordinal": 46,
+      "prompt": "Sắt được chuyên chở trong máu dưới dạng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferrin"
+        },
+        {
+          "key": "B",
+          "text": "Heme"
+        },
+        {
+          "key": "C",
+          "text": "Ferritin"
+        },
+        {
+          "key": "D",
+          "text": "Myoglobin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q47",
+      "ordinal": 47,
+      "prompt": "Sắt được dự trữ trong cơ thể dưới dạng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferrin"
+        },
+        {
+          "key": "B",
+          "text": "Heme"
+        },
+        {
+          "key": "C",
+          "text": "Ferritin"
+        },
+        {
+          "key": "D",
+          "text": "Myoglobin"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q48",
+      "ordinal": 48,
+      "prompt": "Hình dạng hồng cầu trưởng thành bình thường.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình đĩa lõm hai mặt"
+        },
+        {
+          "key": "B",
+          "text": "Hình cầu"
+        },
+        {
+          "key": "C",
+          "text": "Nhiều hình dạng. sao, oval, liềm, đa lõm hai mặt"
+        },
+        {
+          "key": "D",
+          "text": "Hình nón"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q49",
+      "ordinal": 49,
+      "prompt": "Kháng thể miễn dịch khác với kháng thể tự nhiên, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không qua được hàng rào nhau thai"
+        },
+        {
+          "key": "B",
+          "text": "Hoạt tính mạnh ở 37 °C"
+        },
+        {
+          "key": "C",
+          "text": "Nếu bị kích thích lặp lại thì hoạt tính tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Cường độ, hiệu giá và độ nhạy cao hơn nhiều"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q50",
+      "ordinal": 50,
+      "prompt": "Bệnh nhân MetHb, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fe²⁺ trong hồng cầu sẽ chuyển thành Fe³⁺"
+        },
+        {
+          "key": "B",
+          "text": "Hồng cầu mất khả năng vận chuyển oxy"
+        },
+        {
+          "key": "C",
+          "text": "Bệnh nhân có triệu chứng xanh tím"
+        },
+        {
+          "key": "D",
+          "text": "Giảm triệu chứng khi thở oxy liều cao"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q51",
+      "ordinal": 51,
+      "prompt": "Sắt hấp thu chủ yếu tại.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Manh tràng"
+        },
+        {
+          "key": "D",
+          "text": "Trực tràng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q52",
+      "ordinal": 52,
+      "prompt": "Để xác định nhóm máu bằng phương pháp định nhóm xuôi, sử dụng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hồng cầu mẫu"
+        },
+        {
+          "key": "B",
+          "text": "Huyết tương mẫu"
+        },
+        {
+          "key": "C",
+          "text": "Huyết thanh mẫu"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q53",
+      "ordinal": 53,
+      "prompt": "Tác dụng của hormon androgen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tạo erythropoietin"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích tổng hợp hemoglobin"
+        },
+        {
+          "key": "C",
+          "text": "Rút ngắn thời gian trưởng thành của tế bào dòng hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Tăng phóng thích hồng cầu ra máu ngoại vi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q54",
+      "ordinal": 54,
+      "prompt": "Kháng thể hệ nhóm máu ABO.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình thành từ tháng 2–8 sau sinh"
+        },
+        {
+          "key": "B",
+          "text": "Hình thành từ tuần 8–10 giai đoạn bào thai"
+        },
+        {
+          "key": "C",
+          "text": "Hình thành từ tháng 8 ở giai đoạn bào thai"
+        },
+        {
+          "key": "D",
+          "text": "Hình thành từ tuần 8–10 sau sinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q55",
+      "ordinal": 55,
+      "prompt": "Kháng thể hệ ABO là.",
+      "options": [
+        {
+          "key": "A",
+          "text": "IgG"
+        },
+        {
+          "key": "B",
+          "text": "Tự nhiên"
+        },
+        {
+          "key": "C",
+          "text": "Miễn dịch"
+        },
+        {
+          "key": "D",
+          "text": "Tự miễn"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q56",
+      "ordinal": 56,
+      "prompt": "Hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nhân, hình đĩa lõm hai mặt"
+        },
+        {
+          "key": "B",
+          "text": "Có nhân, hình đĩa, kích thước 7–8 µm"
+        },
+        {
+          "key": "C",
+          "text": "Không nhân, hình cầu, kích thước 7–8 µm"
+        },
+        {
+          "key": "D",
+          "text": "Không nhân, hình đĩa, kích thước 7–8 µm"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q57",
+      "ordinal": 57,
+      "prompt": "Phản ứng kết hợp giữa Hb và O₂, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hb gắn 4 phân tử O₂"
+        },
+        {
+          "key": "B",
+          "text": "Là phản ứng oxi hóa–khử"
+        },
+        {
+          "key": "C",
+          "text": "O₂ chỉ gắn liên kết với Fe"
+        },
+        {
+          "key": "D",
+          "text": "Phân ly/kết hợp phụ thuộc phân áp O₂"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q58",
+      "ordinal": 58,
+      "prompt": "Thời gian máu chảy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ khi mạch máu tổn thương đến khi hình thành cục máu đông"
+        },
+        {
+          "key": "B",
+          "text": "Từ khi mạch máu tổn thương đến khi máu chảy chậm lại"
+        },
+        {
+          "key": "C",
+          "text": "2–5 phút"
+        },
+        {
+          "key": "D",
+          "text": "Trung bình 4 phút"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q59",
+      "ordinal": 59,
+      "prompt": "Vitamin B₁₂ sau khi hấp thu được dự trữ chủ yếu tại.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gan"
+        },
+        {
+          "key": "B",
+          "text": "Lách"
+        },
+        {
+          "key": "C",
+          "text": "Tủy xương"
+        },
+        {
+          "key": "D",
+          "text": "Thận"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q60",
+      "ordinal": 60,
+      "prompt": "Cơ quan tạo máu đầu tiên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gan"
+        },
+        {
+          "key": "B",
+          "text": "Lách"
+        },
+        {
+          "key": "C",
+          "text": "Tủy xương"
+        },
+        {
+          "key": "D",
+          "text": "Hạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q61",
+      "ordinal": 61,
+      "prompt": "Đặc điểm hình dạng hồng cầu hình đĩa lõm hai mặt giúp, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hồng cầu không dính vào nhau"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng diện tích tiếp xúc của hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Làm tăng tốc độ khuếch tán khí"
+        },
+        {
+          "key": "D",
+          "text": "Làm cho hồng cầu có thể biến dạng dễ dàng khi xuyên qua các mao mạch có đường kính rất nhỏ"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q62",
+      "ordinal": 62,
+      "prompt": "Bình thường hồng cầu có dạng hình đĩa lõm hai mặt với các mục đích sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng diện tích tiếp xúc"
+        },
+        {
+          "key": "B",
+          "text": "Làm tăng vận tốc khuếch tán khí"
+        },
+        {
+          "key": "C",
+          "text": "Biến dạng dễ dàng khi xuyên qua mao mạch vào tổ chức"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ với mục đích làm tăng phân ly HbO₂"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q63",
+      "ordinal": 63,
+      "prompt": "Phân loại các tế bào tạo máu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp tế bào gốc"
+        },
+        {
+          "key": "B",
+          "text": "Lớp tế bào tăng sinh và biệt hóa"
+        },
+        {
+          "key": "C",
+          "text": "Lớp tế bào thực hiện chức năng"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q64",
+      "ordinal": 64,
+      "prompt": "Kháng nguyên của nhóm máu hệ ABO.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2–4 năm sau sinh"
+        },
+        {
+          "key": "B",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2–4 tuần sau sinh"
+        },
+        {
+          "key": "C",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2–4 tháng sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Lượng kháng nguyên tăng dần và đạt đến mức ổn định sau 2–4 tháng sau thụ thai"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q65",
+      "ordinal": 65,
+      "prompt": "Thành phần cấu tạo sau đây làm cho hồng cầu mang điện tích âm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân tử acid sialic trên bề mặt"
+        },
+        {
+          "key": "B",
+          "text": "Men pyruvat kinase"
+        },
+        {
+          "key": "C",
+          "text": "Màng bán thấm"
+        },
+        {
+          "key": "D",
+          "text": "Men G6PD"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q66",
+      "ordinal": 66,
+      "prompt": "Số lượng hồng cầu (SLHC) phụ thuộc vào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng oxy đến mô càng ít, SLHC càng ít"
+        },
+        {
+          "key": "B",
+          "text": "Mức độ hoạt động của cơ thể"
+        },
+        {
+          "key": "C",
+          "text": "Tuổi càng cao, SLHC càng tăng"
+        },
+        {
+          "key": "D",
+          "text": "Sự bài tiết erythropoietin của tuyến thượng thận"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q67",
+      "ordinal": 67,
+      "prompt": "Số lượng hồng cầu tăng lên trong các trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thai"
+        },
+        {
+          "key": "B",
+          "text": "Nôn ói nhiều"
+        },
+        {
+          "key": "C",
+          "text": "Sốt xuất huyết"
+        },
+        {
+          "key": "D",
+          "text": "Tứ chứng Fallot"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q68",
+      "ordinal": 68,
+      "prompt": "Độ nhớt của máu phụ thuộc vào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ protein và số lượng huyết cầu"
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ protein và nồng độ các chất điện giải"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ phospholipid và lipoprotein"
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ NaCl và globulin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q69",
+      "ordinal": 69,
+      "prompt": "Độ bền hồng cầu, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ tiêu huyết giới hạn đối với hồng cầu là NaCl 0.48%"
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ tiêu huyết tối thiểu là tại đó hồng cầu bắt đầu phù"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ tiêu huyết tối đa là tại đó hồng cầu vỡ hoàn toàn"
+        },
+        {
+          "key": "D",
+          "text": "Hồng cầu trong máu động mạch có độ bền cao hơn trong máu tĩnh mạch"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q70",
+      "ordinal": 70,
+      "prompt": "Quá trình sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu từ tế bào máu gốc vạn năng biệt hóa thành tế bào dòng tủy"
+        },
+        {
+          "key": "B",
+          "text": "Nguyên hồng cầu ưa acid → hồng cầu lưới → hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Trong quá trình sản sinh, kích thước hồng cầu to dần"
+        },
+        {
+          "key": "D",
+          "text": "Trong quá trình sản sinh, nhân cô đặc và bị đẩy ra ngoài, hình thành hemoglobin"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q71",
+      "ordinal": 71,
+      "prompt": "Kháng thể hệ Rhesus được hình thành trong các trường hợp sau.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người có máu Rh– nhận nhiều lần liên tục máu Rh+"
+        },
+        {
+          "key": "B",
+          "text": "Người có máu Rh+ nhận nhiều lần liên tục máu Rh–"
+        },
+        {
+          "key": "C",
+          "text": "Mẹ có nhóm máu Rh– nhiều lần mang thai có máu Rh+"
+        },
+        {
+          "key": "D",
+          "text": "Mẹ có máu Rh+ nhiều lần mang thai có máu Rh–"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q72",
+      "ordinal": 72,
+      "prompt": "Các nguyên nhân sau đây có thể gây thiếu máu nhược sắc, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ nữ mang thai"
+        },
+        {
+          "key": "B",
+          "text": "Nhiễm giun móc"
+        },
+        {
+          "key": "C",
+          "text": "Chảy máu đường tiêu hóa rỉ rả kéo dài"
+        },
+        {
+          "key": "D",
+          "text": "Lao hồi manh tràng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q73",
+      "ordinal": 73,
+      "prompt": "Một bệnh nhân nữ, 36 tuổi, vào viện vì mệt và rong huyết. Xét nghiệm. số lượng hồng cầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu máu do thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Nhiễm trùng"
+        },
+        {
+          "key": "C",
+          "text": "Suy tủy"
+        },
+        {
+          "key": "D",
+          "text": "Ung thư dòng bạch"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q74",
+      "ordinal": 74,
+      "prompt": "Các trường hợp sau đây làm tăng ái lực của Hb với oxy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ 2,3-DPG tăng"
+        },
+        {
+          "key": "B",
+          "text": "Nhiệt độ tăng"
+        },
+        {
+          "key": "C",
+          "text": "Tăng PCO₂"
+        },
+        {
+          "key": "D",
+          "text": "pH tăng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q75",
+      "ordinal": 75,
+      "prompt": "Nhóm máu nào sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu A, Rhesus dương,",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu A, Rhesus dương"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu A, Rhesus âm"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu O, Rhesus âm"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q76",
+      "ordinal": 76,
+      "prompt": "Nhóm máu sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu AB, Rhesus âm, đã",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu B, Rhesus âm"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu A, Rhesus dương"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu O, Rhesus dương"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q77",
+      "ordinal": 77,
+      "prompt": "Nhóm máu nào sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu O, Rhesus",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu O, Rhesus âm"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu A, Rhesus dương"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu A, Rhesus âm"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q78",
+      "ordinal": 78,
+      "prompt": "Nhóm máu sau đây có thể được chọn để truyền cho bệnh nhân nhóm máu A, Rhesus dương,",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhóm máu B, Rhesus dương"
+        },
+        {
+          "key": "B",
+          "text": "Nhóm máu B, Rhesus âm"
+        },
+        {
+          "key": "C",
+          "text": "Nhóm máu O, Rhesus âm"
+        },
+        {
+          "key": "D",
+          "text": "Nhóm máu AB, Rhesus dương"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q79",
+      "ordinal": 79,
+      "prompt": "Phản ứng kết hợp giữa Hb và O₂.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đây là phản ứng oxi hóa"
+        },
+        {
+          "key": "B",
+          "text": "O₂ được gắn với Fe²⁺ trong thành phần heme"
+        },
+        {
+          "key": "C",
+          "text": "Sự kết hợp hay phân ly giữa Hb và O₂ phụ thuộc chủ yếu vào nồng độ Hb trong máu"
+        },
+        {
+          "key": "D",
+          "text": "Một phân tử Hb có thể gắn với 4 nguyên tử O₂"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q80",
+      "ordinal": 80,
+      "prompt": "Tủy xương.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có 3 loại tủy xương. tủy đỏ, tủy vàng và tủy người già"
+        },
+        {
+          "key": "B",
+          "text": "Ở các xương dài, tủy vàng dần dần bị nhiễm mỡ trở thành tủy đỏ"
+        },
+        {
+          "key": "C",
+          "text": "Sau 20 tuổi, tủy đỏ chỉ khu trú ở các xương dẹt"
+        },
+        {
+          "key": "D",
+          "text": "Tủy đỏ và tủy vàng có vai trò tạo máu như nhau"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q81",
+      "ordinal": 81,
+      "prompt": "Các yếu tố sau đều làm giảm ái lực của Hb với oxy, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhiệt độ tăng"
+        },
+        {
+          "key": "B",
+          "text": "pH giảm"
+        },
+        {
+          "key": "C",
+          "text": "Phân áp CO₂ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Chất 2,3-DPG giảm"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q82",
+      "ordinal": 82,
+      "prompt": "Trong sự gắn kết giữa oxy với hemoglobin, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oxy là oxy nguyên tử"
+        },
+        {
+          "key": "B",
+          "text": "Phản ứng giữa oxy với Hb không phải là phản ứng oxi hóa"
+        },
+        {
+          "key": "C",
+          "text": "Sắt vẫn có hóa trị II"
+        },
+        {
+          "key": "D",
+          "text": "Một phân tử Hb gắn được với 4 phân tử oxy"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q83",
+      "ordinal": 83,
+      "prompt": "Kháng nguyên của nhóm máu hệ ABO.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát hiện được từ lúc bào thai 5–6 tuần"
+        },
+        {
+          "key": "B",
+          "text": "Phát hiện được từ lúc bào thai 5–6 tháng"
+        },
+        {
+          "key": "C",
+          "text": "Phát hiện được từ lúc 5–6 tuần sau sinh"
+        },
+        {
+          "key": "D",
+          "text": "Phát hiện được từ lúc 5–6 tháng sau sinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q84",
+      "ordinal": 84,
+      "prompt": "Khi ngộ độc CO, người ta cho bệnh nhân thở hỗn hợp khí gồm 95% O₂ và 5% CO₂, CHỌN",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích hô hấp"
+        },
+        {
+          "key": "B",
+          "text": "Phân ly HbCO"
+        },
+        {
+          "key": "C",
+          "text": "Tăng áp lực của O₂ với Hb"
+        },
+        {
+          "key": "D",
+          "text": "Hỗ trợ thông khí"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q85",
+      "ordinal": 85,
+      "prompt": "Thiếu máu ưu sắc là do thiếu, CHỌN CÂU ĐÚNG NHẤT.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid folic hoặc vitamin B12, hoặc thiếu cả hai"
+        },
+        {
+          "key": "B",
+          "text": "Sắt"
+        },
+        {
+          "key": "C",
+          "text": "Acid folic"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin B12"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q86",
+      "ordinal": 86,
+      "prompt": "Tỷ trọng của máu phụ thuộc vào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Số lượng bạch cầu và tiểu cầu"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ protein và số lượng huyết cầu"
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ Na⁺ và Cl⁻"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q87",
+      "ordinal": 87,
+      "prompt": "Giá trị xét nghiệm VS thay đổi phụ thuộc vào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình dạng hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Số lượng hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Kích thước hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q88",
+      "ordinal": 88,
+      "prompt": "Những yếu tố sau ảnh hưởng đến số lượng hồng cầu, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng hoạt động thể lực"
+        },
+        {
+          "key": "B",
+          "text": "Sống vùng núi cao"
+        },
+        {
+          "key": "C",
+          "text": "Sống ở vùng xích đạo với áp suất khí quyển là 760 mmHg"
+        },
+        {
+          "key": "D",
+          "text": "Cơ thể thiếu oxy"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q89",
+      "ordinal": 89,
+      "prompt": "Nhóm máu được xác định dựa trên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự hiện diện của kháng nguyên trong huyết tương"
+        },
+        {
+          "key": "B",
+          "text": "Sự hiện diện của các kháng thể trong huyết thanh"
+        },
+        {
+          "key": "C",
+          "text": "Thành phần protein trên màng hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Sự hiện diện hay vắng mặt của các kháng nguyên trên màng hồng cầu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q90",
+      "ordinal": 90,
+      "prompt": "Vitamin B12 có nhiều trong các loại thực phẩm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trứng"
+        },
+        {
+          "key": "B",
+          "text": "Sữa và các sản phẩm từ sữa"
+        },
+        {
+          "key": "C",
+          "text": "Thịt gia cầm"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q91",
+      "ordinal": 91,
+      "prompt": "Sức bền hồng cầu, chọn câu sai.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sức bền tối thiểu của máu toàn phần tại nồng độ NaCl 4,6 phần ‰"
+        },
+        {
+          "key": "B",
+          "text": "Sức bền tối thiểu của hồng cầu rửa tại nồng độ NaCl 4,3 phần ‰"
+        },
+        {
+          "key": "C",
+          "text": "Sức bền tối đa của máu toàn phần tại nồng độ NaCl 3,4 phần ‰"
+        },
+        {
+          "key": "D",
+          "text": "Sức bền tối đa của hồng cầu rửa tại nồng độ NaCl 3,6 phần ‰"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q92",
+      "ordinal": 92,
+      "prompt": "Sắt được hấp thu chủ yếu tại.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dạ dày"
+        },
+        {
+          "key": "B",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "C",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "D",
+          "text": "Đại tràng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q93",
+      "ordinal": 93,
+      "prompt": "Acid folic được hấp thu chủ yếu tại.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Manh tràng"
+        },
+        {
+          "key": "D",
+          "text": "Trực tràng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q94",
+      "ordinal": 94,
+      "prompt": "Đoạn nào trong ống tiêu hóa có liên quan đến hấp thu vitamin B12.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dạ dày – Tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Tá tràng – Hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Hỗng tràng – Hồi tràng"
+        },
+        {
+          "key": "D",
+          "text": "Dạ dày – Hồi tràng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q95",
+      "ordinal": 95,
+      "prompt": "Chức năng chính của hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Miễn dịch"
+        },
+        {
+          "key": "B",
+          "text": "Tạo áp suất keo"
+        },
+        {
+          "key": "C",
+          "text": "Hô hấp, vận chuyển khí"
+        },
+        {
+          "key": "D",
+          "text": "Cân bằng acid–base"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q96",
+      "ordinal": 96,
+      "prompt": "Quá trình sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu từ tế bào máu gốc vạn năng biệt hóa thành tế bào dòng hạt"
+        },
+        {
+          "key": "B",
+          "text": "Tiền nguyên hồng cầu → nguyên hồng cầu ưa acid → nguyên hồng cầu ưa base → hồng cầu lưới → hồng"
+        },
+        {
+          "key": "C",
+          "text": "Tiền nguyên hồng cầu → nguyên hồng cầu ưa base → nguyên hồng cầu ưa acid → hồng cầu lưới → hồng"
+        },
+        {
+          "key": "D",
+          "text": "Nguyên hồng cầu ưa acid → hồng cầu lưới → hồng cầu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q97",
+      "ordinal": 97,
+      "prompt": "Quá trình sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu từ tế bào máu gốc đa năng biệt hóa thành tế bào dòng tuỷ"
+        },
+        {
+          "key": "B",
+          "text": "Tiền nguyên hồng cầu → nguyên hồng cầu đa sắc → nguyên hồng cầu ưa base → hồng cầu lưới → hồng"
+        },
+        {
+          "key": "C",
+          "text": "Tiền nguyên hồng cầu → nguyên hồng cầu ưa base → nguyên hồng cầu ưa acid → hồng cầu lưới → hồng"
+        },
+        {
+          "key": "D",
+          "text": "Tiền nguyên hồng cầu → hồng cầu lưới → hồng cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q98",
+      "ordinal": 98,
+      "prompt": "Hematocrit là tỷ lệ phần trăm giữa.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng thể tích hồng cầu và thể tích máu toàn phần"
+        },
+        {
+          "key": "B",
+          "text": "Tổng thể tích hồng cầu và thể tích huyết trong"
+        },
+        {
+          "key": "C",
+          "text": "Tổng thể tích hồng cầu và thể tích huyết tương"
+        },
+        {
+          "key": "D",
+          "text": "Tổng thể tích hồng cầu và thể tích huyết thanh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q99",
+      "ordinal": 99,
+      "prompt": "Ở người trưởng thành, các cơ quan sau đây có khả năng tạo hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lách"
+        },
+        {
+          "key": "B",
+          "text": "Tủy của các xương dẹt"
+        },
+        {
+          "key": "C",
+          "text": "Tủy của tất cả các xương"
+        },
+        {
+          "key": "D",
+          "text": "Tủy của các xương dài"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q100",
+      "ordinal": 100,
+      "prompt": "Vitamin B12 sau khi được hấp thu từ ống tiêu hóa sẽ được dự trữ ở.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tủy xương"
+        },
+        {
+          "key": "B",
+          "text": "Tụy tạng"
+        },
+        {
+          "key": "C",
+          "text": "Lách"
+        },
+        {
+          "key": "D",
+          "text": "Gan"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q101",
+      "ordinal": 101,
+      "prompt": "Vitamin B12 cần thiết cho quá trình sinh sản hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để biến đổi ribonucleotide thành deoxyribonucleotide"
+        },
+        {
+          "key": "B",
+          "text": "Tủy xương có khả năng dự trữ một lượng B12 rất lớn gấp 1000 lần nhu cầu hàng ngày"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu vitamin B12 sẽ tăng biệt hóa dòng hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu vitamin B12 gây gia tăng số lượng hồng cầu với kích thước rất lớn"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q102",
+      "ordinal": 102,
+      "prompt": "Số lượng hồng cầu giảm trong các trường hợp sau, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thai"
+        },
+        {
+          "key": "B",
+          "text": "Tứ chứng Fallot"
+        },
+        {
+          "key": "C",
+          "text": "Nhiễm giun móc"
+        },
+        {
+          "key": "D",
+          "text": "Tán huyết"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q103",
+      "ordinal": 103,
+      "prompt": "Quá trình sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong những tuần đầu của thời kỳ bào thai, hồng cầu được sinh ra từ gan"
+        },
+        {
+          "key": "B",
+          "text": "Từ tháng thứ bảy, hồng cầu được sinh sản chủ yếu từ lách"
+        },
+        {
+          "key": "C",
+          "text": "Ở người trưởng thành quá trình tạo hồng cầu chủ yếu được tạo ra ở gan, lách và tủy xương"
+        },
+        {
+          "key": "D",
+          "text": "Hồng cầu được sinh ra đầu tiên tại túi noãn hoàng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q104",
+      "ordinal": 104,
+      "prompt": "Quá trình sản sinh hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong những tuần đầu của thời kỳ bào thai, hồng cầu được sinh ra từ lá thai giữa"
+        },
+        {
+          "key": "B",
+          "text": "Từ tháng thứ bảy, hồng cầu được sinh sản chủ yếu từ lách"
+        },
+        {
+          "key": "C",
+          "text": "Ở người trưởng thành quá trình tạo hồng cầu chủ yếu được tạo ra ở gan, lách và tủy xương"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "azota-q105",
+      "ordinal": 105,
+      "prompt": "Vai trò của sắt trong quá trình tạo máu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo nên hình dạng đặc trưng của hồng cầu"
+        },
+        {
+          "key": "B",
+          "text": "Thành lập nhân bạch cầu"
+        },
+        {
+          "key": "C",
+          "text": "Cấu tạo heme"
+        },
+        {
+          "key": "D",
+          "text": "Là thành phần các hạt của tiểu cầu"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q106",
+      "ordinal": 106,
+      "prompt": "Thiếu máu hồng cầu nhỏ, nhược sắc là do.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu vitamin B12"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu acid folic"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu Fe"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu protein"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q107",
+      "ordinal": 107,
+      "prompt": "Nguyên nhân gây thiếu máu ác tính, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu vitamin B12"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu bài tiết yếu tố nội tại của dạ dày"
+        },
+        {
+          "key": "C",
+          "text": "Giảm erythropoietin"
+        },
+        {
+          "key": "D",
+          "text": "Cắt dạ dày mà không tiêm B12 thường xuyên"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q108",
+      "ordinal": 108,
+      "prompt": "Một bệnh nhân nam, 50 tuổi, tiền sử viêm teo niêm mạc 4 năm nay, không tái khám hay điều",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu máu do thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu máu do thiếu acid folic"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu máu do thiếu vitamin B12"
+        },
+        {
+          "key": "D",
+          "text": "Thiếu máu ở người già"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q109",
+      "ordinal": 109,
+      "prompt": "Biểu hiện nào sau đây trong bệnh viêm teo niêm mạc dạ dày mạn tính.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toan hóa huyết tương"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu máu nguyên hồng cầu không to"
+        },
+        {
+          "key": "C",
+          "text": "Liệt cơ"
+        },
+        {
+          "key": "D",
+          "text": "Tiêu chảy"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q110",
+      "ordinal": 110,
+      "prompt": "Các nguyên nhân sau đây có thể gây thiếu máu nhược sắc, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sắt"
+        },
+        {
+          "key": "B",
+          "text": "Thiếu vitamin B12"
+        },
+        {
+          "key": "C",
+          "text": "Chảy máu đường tiêu hóa rỉ rả kéo dài"
+        },
+        {
+          "key": "D",
+          "text": "Nhiễm giun móc"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q111",
+      "ordinal": 111,
+      "prompt": "Sắt có nhiều trong các loại thực phẩm sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rau cải xanh"
+        },
+        {
+          "key": "B",
+          "text": "Thịt bò"
+        },
+        {
+          "key": "C",
+          "text": "Huyết"
+        },
+        {
+          "key": "D",
+          "text": "Óc heo"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q112",
+      "ordinal": 112,
+      "prompt": "Yếu tố điều hòa số lượng hồng cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thromboplastin mô"
+        },
+        {
+          "key": "B",
+          "text": "Thrombopoietin"
+        },
+        {
+          "key": "C",
+          "text": "Erythropoietin"
+        },
+        {
+          "key": "D",
+          "text": "Erythrocyte"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q113",
+      "ordinal": 113,
+      "prompt": "Màng hồng cầu, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm 3 lớp"
+        },
+        {
+          "key": "B",
+          "text": "Trên màng có các phân tử acid sialic mang điện tích âm"
+        },
+        {
+          "key": "C",
+          "text": "Trong điều kiện bình thường, đôi khi hồng cầu dính lại với nhau"
+        },
+        {
+          "key": "D",
+          "text": "Tốc độ lắng máu bình thường ở nam trưởng thành sau 1 giờ < 15 mm"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q114",
+      "ordinal": 114,
+      "prompt": "Các yếu tố sau đây có tác dụng kích thích sự hấp thu sắt, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid ascorbic"
+        },
+        {
+          "key": "B",
+          "text": "Trữ lượng sắt trong cơ thể giảm"
+        },
+        {
+          "key": "C",
+          "text": "Acid phytic trong ngũ cốc"
+        },
+        {
+          "key": "D",
+          "text": "Tăng sinh số lượng hồng cầu"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q115",
+      "ordinal": 115,
+      "prompt": "Các nguyên nhân sau đây có thể gây thiếu máu nhược sắc, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ nữ mang thai"
+        },
+        {
+          "key": "B",
+          "text": "Viêm hồi – manh tràng"
+        },
+        {
+          "key": "C",
+          "text": "Ăn không đủ, ăn kiêng"
+        },
+        {
+          "key": "D",
+          "text": "Uống nhiều trà, cà phê"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "azota-q116",
+      "ordinal": 116,
+      "prompt": "Các nguyên nhân thường gặp gây thiếu vitamin B12, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cắt dạ dày"
+        },
+        {
+          "key": "B",
+          "text": "Viêm teo niêm mạc dạ dày"
+        },
+        {
+          "key": "C",
+          "text": "Ăn chay trường"
+        },
+        {
+          "key": "D",
+          "text": "Viêm hồi tràng"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "azota-q117",
+      "ordinal": 117,
+      "prompt": "Các chất cần thiết cho sự thành lập hồng cầu, ngoại trừ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid folic"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin B12"
+        },
+        {
+          "key": "C",
+          "text": "Sắt"
+        },
+        {
+          "key": "D",
+          "text": "Thrombopoietin"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "azota-q118",
+      "ordinal": 118,
+      "prompt": "Sinh thiết tủy nên được thực hiện ở.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xương sọ"
+        },
+        {
+          "key": "B",
+          "text": "Xương cột sống"
+        },
+        {
+          "key": "C",
+          "text": "Xương sườn"
+        },
+        {
+          "key": "D",
+          "text": "Xương chậu hoặc xương ức"
+        }
+      ],
+      "correctKey": "D"
+    }
+  ]
+}

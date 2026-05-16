@@ -1,0 +1,3560 @@
+{
+  "chapterId": "sinh-san",
+  "chapterTitle": "SINH SAN",
+  "expectedCount": 148,
+  "actualCount": 148,
+  "questions": [
+    {
+      "id": "sinh-san-q1",
+      "ordinal": 1,
+      "prompt": "Các tế bào Leydig mang chức năng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiết Testosterone"
+        },
+        {
+          "key": "B",
+          "text": "Tiết Progesterone"
+        },
+        {
+          "key": "C",
+          "text": "Tiết ADH"
+        },
+        {
+          "key": "D",
+          "text": "Tiết HCl"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q2",
+      "ordinal": 2,
+      "prompt": "Bộ máy sinh dục nam gồm các phần chính sau đây, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống dẫn tinh và các tuyến phụ thuộc"
+        },
+        {
+          "key": "B",
+          "text": "Bìu"
+        },
+        {
+          "key": "C",
+          "text": "Dương vật"
+        },
+        {
+          "key": "D",
+          "text": "Niệu đạo"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q3",
+      "ordinal": 3,
+      "prompt": "Tác dụng của inhibin là ức chế bài tiết:",
+      "options": [
+        {
+          "key": "A",
+          "text": "GnRH."
+        },
+        {
+          "key": "B",
+          "text": "LH."
+        },
+        {
+          "key": "C",
+          "text": "FSH."
+        },
+        {
+          "key": "D",
+          "text": "Testosteron."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q4",
+      "ordinal": 4,
+      "prompt": "Ở nam, inhibin có vai trò điều hòa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng hồng cầu."
+        },
+        {
+          "key": "B",
+          "text": "Chuyển hóa cơ sở."
+        },
+        {
+          "key": "C",
+          "text": "Chuyển hóa protein."
+        },
+        {
+          "key": "D",
+          "text": "Số lượng tinh trùng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q5",
+      "ordinal": 5,
+      "prompt": "Khi số lượng tinh trùng ở ống sinh tinh quá nhiều:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Sertoli sẽ tăng tiết inhibin."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Sertoli sẽ giảm tiết inhibin."
+        },
+        {
+          "key": "C",
+          "text": "Tế bào Leydig sẽ tăng tiết inhibin."
+        },
+        {
+          "key": "D",
+          "text": "Tế bào Leydig sẽ giảm tiết inhibin."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q6",
+      "ordinal": 6,
+      "prompt": "Bộ phận nhận cảm của phản xạ cương:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dương vật với kích thích cơ học."
+        },
+        {
+          "key": "B",
+          "text": "Vỏ não với kích thích cơ học."
+        },
+        {
+          "key": "C",
+          "text": "Da bụng, mặt trước đùi."
+        },
+        {
+          "key": "D",
+          "text": "Da quanh bộ phận sinh dục."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q7",
+      "ordinal": 7,
+      "prompt": "Số nang trứng nguyên thủy ở thời kỳ bào thai khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 triệu."
+        },
+        {
+          "key": "B",
+          "text": "2 triệu."
+        },
+        {
+          "key": "C",
+          "text": "300.000-400.000."
+        },
+        {
+          "key": "D",
+          "text": "6-12."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q8",
+      "ordinal": 8,
+      "prompt": "Số nang trứng nguyên thủy sau khi sinh khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 triệu."
+        },
+        {
+          "key": "B",
+          "text": "2 triệu."
+        },
+        {
+          "key": "C",
+          "text": "300.000-400.000."
+        },
+        {
+          "key": "D",
+          "text": "6-12."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q9",
+      "ordinal": 9,
+      "prompt": "Số nang trứng nguyên thủy khi bước vào thời kỳ dậy thì khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 triệu."
+        },
+        {
+          "key": "B",
+          "text": "2 triệu."
+        },
+        {
+          "key": "C",
+          "text": "300.000-400.000."
+        },
+        {
+          "key": "D",
+          "text": "6-12."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q10",
+      "ordinal": 10,
+      "prompt": "Hoạt động sinh dục nữ gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 chu kỳ: buồng trứng, nội mạc tử cung và kinh nguyệt."
+        },
+        {
+          "key": "B",
+          "text": "2 chu kỳ: buồng trứng và nội mạc tử cung."
+        },
+        {
+          "key": "C",
+          "text": "2 chu kỳ: nội mạc tử cung và kinh nguyệt."
+        },
+        {
+          "key": "D",
+          "text": "1 chu kỳ là chu kỳ là chu kinh nguyệt."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q11",
+      "ordinal": 11,
+      "prompt": "Trong chu kỳ kinh nguyệt, hình ảnh lá cây dương xỉ trên phiến đồ niêm dịch cổ tử cung rõ nhất là vào ngày:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "5."
+        },
+        {
+          "key": "C",
+          "text": "14."
+        },
+        {
+          "key": "D",
+          "text": "21."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q12",
+      "ordinal": 12,
+      "prompt": "Trong chu kỳ kinh nguyệt, nội mạc tử cung phát triển nhất là vào ngày:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3-5."
+        },
+        {
+          "key": "B",
+          "text": "13-14."
+        },
+        {
+          "key": "C",
+          "text": "21-22."
+        },
+        {
+          "key": "D",
+          "text": "27-28."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q13",
+      "ordinal": 13,
+      "prompt": "Tế bào có mặt ở các ống sinh tinh, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Leydig"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Sertoli"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào dòng tinh"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào típ 1"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q14",
+      "ordinal": 14,
+      "prompt": "Hormon nào sau đây của vùng hạ đồi có vai trò kích thích tuyến yên bài tiết hormon FSH ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "CRH"
+        },
+        {
+          "key": "B",
+          "text": "GHRH"
+        },
+        {
+          "key": "C",
+          "text": "GnRH"
+        },
+        {
+          "key": "D",
+          "text": "TRH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q15",
+      "ordinal": 15,
+      "prompt": "Điều gì sau đây diễn ra ở người nam khi sử dụng các nhóm thuốc uống hoặc thực phẩm có chứa nhiều testosterone?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích tinh hoàn tăng tạo tinh trùng"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích tuyến yên tăng tiết FSH"
+        },
+        {
+          "key": "C",
+          "text": "Giảm nồng độ testosterone trong tinh hoàn"
+        },
+        {
+          "key": "D",
+          "text": "Kích thích vùng hạ đồi tăng tiết GnRH"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q16",
+      "ordinal": 16,
+      "prompt": "Hàng rào máu – tinh hoàn do tế bào nào sau đây tạo thành?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các tế bào sinh tinh lưỡng bội"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào nội mô mạch máu"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào Leydig"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào Sertoli"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q17",
+      "ordinal": 17,
+      "prompt": "Hormon LH do tuyến yên tiết ra tác động chủ yếu lên quá trình nào sau đây tại tinh hoàn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác động lên quá trình sinh tinh"
+        },
+        {
+          "key": "B",
+          "text": "Tác động lên quá trình biệt hóa tinh tử thành tinh trùng"
+        },
+        {
+          "key": "C",
+          "text": "Tác động lên quá trình tổng hợp testosterone"
+        },
+        {
+          "key": "D",
+          "text": "Tác động lên quá trình tạo tinh dịch"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q18",
+      "ordinal": 18,
+      "prompt": "Sự tạo tinh trùng tại các ống sinh tinh cần sự có mặt của hormon nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Testosterone"
+        },
+        {
+          "key": "B",
+          "text": "FSH"
+        },
+        {
+          "key": "C",
+          "text": "LH"
+        },
+        {
+          "key": "D",
+          "text": "Testosterone và FSH"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q19",
+      "ordinal": 19,
+      "prompt": "Hormon FSH do tuyến yên tiết ra tác động chủ yếu lên tế bào nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác động trực tiếp lên các tinh trùng"
+        },
+        {
+          "key": "B",
+          "text": "Tác động lên các tế bào sinh tinh lưỡng bội"
+        },
+        {
+          "key": "C",
+          "text": "Tác động lên các tế bào mô kẽ Leydig"
+        },
+        {
+          "key": "D",
+          "text": "Tác động lên tế bào Sertoli"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q20",
+      "ordinal": 20,
+      "prompt": "Chất nào sau đây có vai trò làm nhỏ kích thước bướu trong bệnh lý phì đại tiền liệt tuyến ở nam giới ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kháng testosterone"
+        },
+        {
+          "key": "B",
+          "text": "Kháng LH"
+        },
+        {
+          "key": "C",
+          "text": "Kháng 5 alpha reductase"
+        },
+        {
+          "key": "D",
+          "text": "Kháng estrogen"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q21",
+      "ordinal": 21,
+      "prompt": "Câu nào sau đây đúng với sự tạo tinh trùng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kéo dài từ tuổi dậy thì đến khoảng 70 tuổi"
+        },
+        {
+          "key": "B",
+          "text": "Tinh trùng được tạo ra từ các tế bào Sertoli"
+        },
+        {
+          "key": "C",
+          "text": "Tinh trùng được tạo ra từ tinh nguyên bào trong khoảng 74 ngày"
+        },
+        {
+          "key": "D",
+          "text": "Tinh trùng được tạo ra từ các tế bào Leydig"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q22",
+      "ordinal": 22,
+      "prompt": "Tế bào nào sau đây có 23 nhiễm sắc thể đơn trong nhân ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tinh nguyên bào B"
+        },
+        {
+          "key": "B",
+          "text": "Tinh bào bậc 1"
+        },
+        {
+          "key": "C",
+          "text": "Tinh bào bậc 2"
+        },
+        {
+          "key": "D",
+          "text": "Tinh tử"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q23",
+      "ordinal": 23,
+      "prompt": "Câu nào sau đây đúng với thể cực đầu của tinh trùng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứa nhiều hormon testosterone"
+        },
+        {
+          "key": "B",
+          "text": "Chứa một loại enzyme đặc biệt ở trạng thái không hoạt động"
+        },
+        {
+          "key": "C",
+          "text": "Nằm rải rác trên phần đuôi tinh trùng"
+        },
+        {
+          "key": "D",
+          "text": "Chứa nhiều ty thể cung cấp năng lượng cho tinh trùng di chuyển"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q24",
+      "ordinal": 24,
+      "prompt": "Độ dài của mào tinh là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "5m"
+        },
+        {
+          "key": "B",
+          "text": "6m"
+        },
+        {
+          "key": "C",
+          "text": "7m"
+        },
+        {
+          "key": "D",
+          "text": "8m"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q25",
+      "ordinal": 25,
+      "prompt": "Câu nào sau đây đúng khi nói về tế bào Leydig ở tinh hoàn ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là tế bào nằm trong mô kẽ của mào tinh hoàn"
+        },
+        {
+          "key": "B",
+          "text": "Chịu tác động của hormon LH từ tuyến yên trước"
+        },
+        {
+          "key": "C",
+          "text": "Có vai trò bài tiết hormon inhibin"
+        },
+        {
+          "key": "D",
+          "text": "Được biệt hóa từ các tinh nguyên bào trong tinh hoàn"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q26",
+      "ordinal": 26,
+      "prompt": "Điều nào sau đây xảy ra khi tinh hoàn còn trong ổ bụng (không xuống được bìu) sau khi sinh ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm sự sinh tinh do bị ảnh hưởng bởi nhiệt độ cao trong ổ bụng"
+        },
+        {
+          "key": "B",
+          "text": "Không bị ảnh hưởng nhờ có mạng lưới tĩnh mạch điều hòa nhiệt độ"
+        },
+        {
+          "key": "C",
+          "text": "Tăng tổng hợp testosterone do được cung cấp nhiều cholesterol hơn"
+        },
+        {
+          "key": "D",
+          "text": "Không làm tăng nguy cơ ung thư tinh hoàn so với người bình thường"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q27",
+      "ordinal": 27,
+      "prompt": "Câu nào sau đây đúng khi nói về tinh trùng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được sản xuất nhiều hơn khi nhiệt độ tinh hoàn nâng lên đến 37oC"
+        },
+        {
+          "key": "B",
+          "text": "Có khả năng di chuyển rất nhanh sau khi vừa tạo ra tại ống sinh tinh"
+        },
+        {
+          "key": "C",
+          "text": "Bình thường có chứa 23 nhiễm sắc thể"
+        },
+        {
+          "key": "D",
+          "text": "Còn có tên gọi khác là tinh tử"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q28",
+      "ordinal": 28,
+      "prompt": "Câu nào sau đây đúng đối với hiện tượng cương ở dương vật ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do kích thích tại chỗ làm co thắt các tĩnh mạch thể hang"
+        },
+        {
+          "key": "B",
+          "text": "Do kích thích thần kinh đối giao cảm làm giãn các động mạch thể hang"
+        },
+        {
+          "key": "C",
+          "text": "Thường bị rối loạn sau khi phẫu thuật thắt ống dẫn tinh"
+        },
+        {
+          "key": "D",
+          "text": "Không bị ảnh hưởng nếu tủy sống bị cắt ngang tại T12"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q29",
+      "ordinal": 29,
+      "prompt": "Phần lớn chất dịch trong tinh dịch ở người nam là do nơi nào sau đây bài tiết ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mào tinh hoàn"
+        },
+        {
+          "key": "B",
+          "text": "Các ống sinh tinh"
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh"
+        },
+        {
+          "key": "D",
+          "text": "Túi tinh"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q30",
+      "ordinal": 30,
+      "prompt": "Các prostaglandin tìm thấy trong tinh dịch chủ yếu là sản phẩm bài tiết của cấu trúc nào sau đây ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuyến tiền liệt"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Sertoli"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào Leydig"
+        },
+        {
+          "key": "D",
+          "text": "Mào tinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q31",
+      "ordinal": 31,
+      "prompt": "Các câu sau đây đều đúng đối với tinh trùng, NGOẠI TRỪ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được hình thành từ các tinh nguyên bào"
+        },
+        {
+          "key": "B",
+          "text": "Di chuyển từ ống sinh tinh đến mào tinh nhờ cử động của đuôi"
+        },
+        {
+          "key": "C",
+          "text": "Hầu hết được dự trữ trong hệ thống ống dẫn tinh"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ sống được khoảng 2 ngày trong đường sinh dục nữ"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q32",
+      "ordinal": 32,
+      "prompt": "Tế bào nào sau đây ở tinh hoàn bài tiết hormon testosterone?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào biểu mô của lưới tinh"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Leydig"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào Sertoli"
+        },
+        {
+          "key": "D",
+          "text": "Tinh nguyên bào"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q33",
+      "ordinal": 33,
+      "prompt": "Hormon testosterone có chức năng nào sau đây ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm túi tinh nhỏ lại sau tuổi dậy thì"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích sản sinh hormon LH tại tuyến yên"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích quá trình sinh tinh trong các tế bào Sertoli"
+        },
+        {
+          "key": "D",
+          "text": "Làm tăng hoạt động của lớp lưới tuyến thượng thận"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q34",
+      "ordinal": 34,
+      "prompt": "Câu nào sau đây đúng với khi nói về tinh trùng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tại mào tinh, tinh trùng chưa có khả năng thụ tinh"
+        },
+        {
+          "key": "B",
+          "text": "Có thể sống 3-4 ngày trong đường sinh dục nữ"
+        },
+        {
+          "key": "C",
+          "text": "Nhờ có đuôi mà di chuyển được từ ống sinh tinh đến túi tinh"
+        },
+        {
+          "key": "D",
+          "text": "Khi mật độ tinh trùng trong tinh dịch bình thường có thể loại trừ vô sinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q35",
+      "ordinal": 35,
+      "prompt": "Giai đoạn thứ 3 của quá trình tạo tinh trùng KHÔNG xảy ra hoạt động nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiền tinh trùng quay đầu vào tế bào Sertoli"
+        },
+        {
+          "key": "B",
+          "text": "Hình thành cực đầu, tụ đặc và kéo dài nhân cho tinh trùng"
+        },
+        {
+          "key": "C",
+          "text": "Tiền tinh trùng được nhận thêm một phần bào tương để hoàn thiện cấu trúc"
+        },
+        {
+          "key": "D",
+          "text": "Kéo dài đuôi cho tinh trùng"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q36",
+      "ordinal": 36,
+      "prompt": "Các câu sau đây đều đúng khi nói về hormon testosterone, NGOẠI TRỪ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tinh hoàn di chuyển xuống bìu ở ba tháng giữa trong thai kỳ"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích tủy xương tăng sản sinh hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Làm tăng tiết chất dầu ở da gây nên mụn trứng cá"
+        },
+        {
+          "key": "D",
+          "text": "Gây nên hiện tượng vỡ giọng ở các bé trai khi dậy thì"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q37",
+      "ordinal": 37,
+      "prompt": "Các câu sau đây đều đúng khi nói về hormon FSH, NGOẠI TRỪ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do tuyến yên trước bài tiết"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích tế bào Leydig tiết testosterone (chức năng của LH)"
+        },
+        {
+          "key": "C",
+          "text": "Có vai trò nuôi dưỡng tế bào Sertoli"
+        },
+        {
+          "key": "D",
+          "text": "Giúp biệt hóa tinh tử thành tinh trùng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q38",
+      "ordinal": 38,
+      "prompt": "Phẫu thuật cắt bỏ cả 2 tinh hoàn (do u) ở người trưởng thành sẽ gây nên hậu quả nào sau đây ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ FSH huyết tương giảm thấp"
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ testosterone huyết tương tăng cao"
+        },
+        {
+          "key": "C",
+          "text": "Tuyến tiền liệt tăng hoạt động bù trừ"
+        },
+        {
+          "key": "D",
+          "text": "Tuyến yên tăng bài tiết hormon LH"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q39",
+      "ordinal": 39,
+      "prompt": "Phóng tinh là một phản xạ do vùng nào sau đây của hệ thần kinh trung ương điều khiển ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vỏ não"
+        },
+        {
+          "key": "B",
+          "text": "Đồi thị"
+        },
+        {
+          "key": "C",
+          "text": "Cầu não"
+        },
+        {
+          "key": "D",
+          "text": "Tủy cùng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q40",
+      "ordinal": 40,
+      "prompt": "Chất nào sau đây có thể đi xuyên qua được hàng rào máu - tinh hoàn ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "LH"
+        },
+        {
+          "key": "C",
+          "text": "Prolactin"
+        },
+        {
+          "key": "D",
+          "text": "Testosterone"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q41",
+      "ordinal": 41,
+      "prompt": "Hormon nào sau đây có nồng độ thấp và hầu như không thay đổi theo thời gian trong nửa đầu của chu kỳ kinh nguyệt ở người nữ ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "LH"
+        },
+        {
+          "key": "C",
+          "text": "GnRH"
+        },
+        {
+          "key": "D",
+          "text": "Progesterone"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q42",
+      "ordinal": 42,
+      "prompt": "Tế bào trứng chỉ trở thành giao tử thật sự (hoàn thành quá trình giảm phân, có bộ nhiễm sắc thể đơn bội) vào thời điểm nào trong chu kỳ kinh nguyệt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi nang trứng phát triển thành nang trưởng thành (có 1 hốc lớn)"
+        },
+        {
+          "key": "B",
+          "text": "Vào thời điểm rụng trứng"
+        },
+        {
+          "key": "C",
+          "text": "Khi thể vàng tạo thành"
+        },
+        {
+          "key": "D",
+          "text": "Khi tinh trùng gặp trứng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q43",
+      "ordinal": 43,
+      "prompt": "Nói về pha phát triển nang noãn, điều nào sau đây đúng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xảy ra trong nửa sau của chu kỳ kinh nguyệt"
+        },
+        {
+          "key": "B",
+          "text": "Tương ứng với pha tăng sinh của nội mạc tử cung"
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ progesterone tăng cao trong máu"
+        },
+        {
+          "key": "D",
+          "text": "Các tuyến tử cung bắt đầu xuất tiết, mạch máu tử cung dãn rộng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q44",
+      "ordinal": 44,
+      "prompt": "Đỉnh tiết của hormon LH tại tuyến yên là do quá trình điều hòa ngược dương tính từ hormon nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "Inhibin"
+        },
+        {
+          "key": "C",
+          "text": "Estradiol"
+        },
+        {
+          "key": "D",
+          "text": "Progesterone"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q45",
+      "ordinal": 45,
+      "prompt": "Tác dụng có lợi của hormon estrogen ở nữ, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngăn ngừa loãng xương"
+        },
+        {
+          "key": "B",
+          "text": "Ngăn ngừa xơ vữa động mạch"
+        },
+        {
+          "key": "C",
+          "text": "Ngăn ngừa tạo huyết khối tĩnh mạch"
+        },
+        {
+          "key": "D",
+          "text": "Làm giảm cholesterol huyết tương"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q46",
+      "ordinal": 46,
+      "prompt": "Chọn cặp tác động đúng của FSH/LH:",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH tác dụng lên tế bào Sertoli, kích thích tế bào Sertoli tiết testosterol"
+        },
+        {
+          "key": "B",
+          "text": "FSH tác dụng lên tế bào Leydig, kích thích tế bào Leydig tiết testosterol"
+        },
+        {
+          "key": "C",
+          "text": "LH tác dụng lên tế bào Leydig, kích thích tế bào Leydig tiết testosterol"
+        },
+        {
+          "key": "D",
+          "text": "LH tác dụng lên tế bào Sertoli, kích thích tế bào Sertoli tiết testosterol"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q47",
+      "ordinal": 47,
+      "prompt": "Đỉnh tiết của estradiol trong chu kỳ kinh nguyệt dẫn đến hiện tượng điều hòa ngược dương tính lên hormon nào sau đây tại tuyến yên?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "LH"
+        },
+        {
+          "key": "C",
+          "text": "ACTH"
+        },
+        {
+          "key": "D",
+          "text": "Prolactin"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q48",
+      "ordinal": 48,
+      "prompt": "Hormon nào sau đây có kích thích sự bài tiết estradiol trong nửa đầu của chu kỳ kinh nguyệt ở người nữ ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "LH"
+        },
+        {
+          "key": "C",
+          "text": "GnRH"
+        },
+        {
+          "key": "D",
+          "text": "Androgen"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q49",
+      "ordinal": 49,
+      "prompt": "Ở một người phụ nữ bình thường, nồng độ LH trong huyết tương cao nhất vào lúc nào ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trước khi rụng trứng"
+        },
+        {
+          "key": "B",
+          "text": "Sau khi rụng trứng"
+        },
+        {
+          "key": "C",
+          "text": "Trước khi hành kinh"
+        },
+        {
+          "key": "D",
+          "text": "Sau khi hành kinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q50",
+      "ordinal": 50,
+      "prompt": "Câu nào sau đây đúng khi nói về các nang trứng ở người phụ nữ ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Còn được gọi là nang De Graaf"
+        },
+        {
+          "key": "B",
+          "text": "Biến mất lúc mãn kinh"
+        },
+        {
+          "key": "C",
+          "text": "Phóng noãn và tạo thể vàng"
+        },
+        {
+          "key": "D",
+          "text": "Có vai trò chế tiết hormon progesterone"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q51",
+      "ordinal": 51,
+      "prompt": "Câu nào sau đây đúng khi nói về hiện tượng rụng trứng ở phụ nữ ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thường đi kèm với hiện tượng thân nhiệt giảm"
+        },
+        {
+          "key": "B",
+          "text": "Được khơi mào bởi xung động ở thần kinh chi phối buồng trứng"
+        },
+        {
+          "key": "C",
+          "text": "Xảy ra khi vùng hạ đồi tăng tiết hormon GnRH"
+        },
+        {
+          "key": "D",
+          "text": "Xảy ra khi nồng độ LH tăng cao trong máu"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q52",
+      "ordinal": 52,
+      "prompt": "Các câu sau đây đều đúng đối với estrogen, NGOẠI TRỪ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây ra mụn trứng cá ở phụ nữ dậy thì"
+        },
+        {
+          "key": "B",
+          "text": "Làm cốt hóa đĩa sụn nối ở đầu các xương dài"
+        },
+        {
+          "key": "C",
+          "text": "Làm tăng sinh nội mạc tử cung trong pha phát triển nang noãn"
+        },
+        {
+          "key": "D",
+          "text": "Làm chất nhầy ở cổ tử cung loãng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q53",
+      "ordinal": 53,
+      "prompt": "Hormon progesterone có vai trò quan trọng trong thời kỳ mang thai. Tất cả các hoạt động sau đây của progesterone đều đúng, NGOẠI TRỪ :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích co cơ tử cung"
+        },
+        {
+          "key": "B",
+          "text": "Phát triển thùy và nang tuyến vú"
+        },
+        {
+          "key": "C",
+          "text": "Giúp cho sự phát triển của trứng đã thụ tinh"
+        },
+        {
+          "key": "D",
+          "text": "Kích thích pha xuất tiết của nội mạc tử cung"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q54",
+      "ordinal": 54,
+      "prompt": "Hiện tượng nào sau đây xảy ra sau khi rụng trứng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ progesterone trong huyết tương giảm"
+        },
+        {
+          "key": "B",
+          "text": "Nội mạc tử cung biến đổi sang trạng thái xuất tiết"
+        },
+        {
+          "key": "C",
+          "text": "LH được bài tiết tăng dần"
+        },
+        {
+          "key": "D",
+          "text": "Nồng độ FSH trong huyết thanh tăng cao"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q55",
+      "ordinal": 55,
+      "prompt": "Một phụ nữ 24 tuổi có chu kỳ kinh đều đặn, mỗi chu kỳ thường kéo dài 21-23 ngày. Hiện tượng rụng trứng xảy ra vào khoảng ngày thứ mấy của chu kỳ kinh ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngày 7 – 9"
+        },
+        {
+          "key": "B",
+          "text": "Ngày 10 - 12"
+        },
+        {
+          "key": "C",
+          "text": "Ngày 14 - 16"
+        },
+        {
+          "key": "D",
+          "text": "Ngày 18 - 20"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q56",
+      "ordinal": 56,
+      "prompt": "Các hormone kích thích sản sinh tinh trùng, NGOẠI TRỪ",
+      "options": [
+        {
+          "key": "A",
+          "text": "FSH"
+        },
+        {
+          "key": "B",
+          "text": "Inhibin"
+        },
+        {
+          "key": "C",
+          "text": "LH"
+        },
+        {
+          "key": "D",
+          "text": "Somatomedin"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q57",
+      "ordinal": 57,
+      "prompt": "Giai đoạn các nang trứng nguyên thủy phát triển thành nang trứng tiền rụng trứng tương ứng với giai đoạn nào, chọn câu ĐÚNG?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giai đoạn hành kinh và giai đoạn tăng sinh"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn tăng sinh và giai đoạn phân tiết"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn phân tiết và giai đoạn hành kinh"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ có giai đoạn phân tiết (14 ngày)"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q58",
+      "ordinal": 58,
+      "prompt": "Đặc điểm giai đoạn phân tiết của chu kì tử cung là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp nội mạc tử cung gần như không thay đổi"
+        },
+        {
+          "key": "B",
+          "text": "Chủ yếu bài tiết estrogen"
+        },
+        {
+          "key": "C",
+          "text": "Các tuyến dài ra, thẳng, không tiết dịch"
+        },
+        {
+          "key": "D",
+          "text": "Cuối giai đoạn này, nồng độ estrogen và progesteron xuống thấp"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q59",
+      "ordinal": 59,
+      "prompt": "Trong chu kì tử cung, estrogen đạt được 2 đỉnh ở các thời điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trước khi rụng trứng (1) và giai đoạn hành kinh (2), đỉnh (1) thấp hơn"
+        },
+        {
+          "key": "B",
+          "text": "Trước khi rụng trứng (1) và giữa chu kì hoàng thể (2), đỉnh (2) thấp hơn"
+        },
+        {
+          "key": "C",
+          "text": "Trước khi rụng trứng (1) và giữa chu kì hoàng thể (2), đỉnh (1) thấp hơn"
+        },
+        {
+          "key": "D",
+          "text": "Trước khi rụng trứng (1) và giai đoạn hành kinh (2), đỉnh (2) thấp hơn"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q60",
+      "ordinal": 60,
+      "prompt": "Trưởng thành về chức năng, tinh trùng phải trải qua một giai đoạn cuối cùng tại mào tinh, khoảng từ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 đến 15 ngày."
+        },
+        {
+          "key": "B",
+          "text": "13 đến 24 ngày."
+        },
+        {
+          "key": "C",
+          "text": "10 đến 20 ngày."
+        },
+        {
+          "key": "D",
+          "text": "12 đến 21 ngày."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q61",
+      "ordinal": 61,
+      "prompt": "Sự sắp xếp của các tế bào Sertoli trong ống sinh tinh chọn câu SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình tháp"
+        },
+        {
+          "key": "B",
+          "text": "Hình tháp đỉnh hướng về màng đáy"
+        },
+        {
+          "key": "C",
+          "text": "Hình tháp đỉnh hướng vào trong lòng ống"
+        },
+        {
+          "key": "D",
+          "text": "Hình tháp đáy hướng về phía màng đáy"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q62",
+      "ordinal": 62,
+      "prompt": "Sự thành thục (trưởng thành) tinh trùng: khởi đầu khi ra khỏi ống sinh tinh và diễn ra ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mào tinh."
+        },
+        {
+          "key": "B",
+          "text": "Ống dẫn tinh."
+        },
+        {
+          "key": "C",
+          "text": "Túi tinh"
+        },
+        {
+          "key": "D",
+          "text": "Ống xuất tinh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q63",
+      "ordinal": 63,
+      "prompt": "Quá trình trưởng thành của tinh trùng: là khả năng: (chọn câu SAI).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Di chuyển."
+        },
+        {
+          "key": "B",
+          "text": "Nhận diện."
+        },
+        {
+          "key": "C",
+          "text": "Thụ tinh trứng."
+        },
+        {
+          "key": "D",
+          "text": "Thời gian sống"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q64",
+      "ordinal": 64,
+      "prompt": "Phát biểu nào sau đây KHÔNG ĐÚNG về chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là sự biến đổi ở niên mạc tử cung."
+        },
+        {
+          "key": "B",
+          "text": "Gây chảy máu một cách có chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Có độ dài khoảng 25-32 ngày."
+        },
+        {
+          "key": "D",
+          "text": "Gồm 2 giai đoạn."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q65",
+      "ordinal": 65,
+      "prompt": "Phát biểu nào sau đây KHÔNG ĐÚNG về 3 pha trong chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thay đổi lớp nội mạc theo hormon."
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn tăng sinh: tái tạo lớp chức năng mới."
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn phân tiết: 20 ngày cuối chu kỳ. 14"
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn hành kinh: ngày 1-4, nội mạc CKKN cũ bong."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q66",
+      "ordinal": 66,
+      "prompt": "Giai đoạn phân tiết luôn cố định:",
+      "options": [
+        {
+          "key": "A",
+          "text": "14 ngày."
+        },
+        {
+          "key": "B",
+          "text": "15 ngày."
+        },
+        {
+          "key": "C",
+          "text": "16 ngày."
+        },
+        {
+          "key": "D",
+          "text": "17 ngày."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q67",
+      "ordinal": 67,
+      "prompt": "Ý nào sau đây KHÔNG đúng với màng ngăn máu-tinh hoàn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các tế bào sertoli kế cận nhau gắn chặt vào nhau nhờ những liên kết bịt tạo nên một hàng rào giữa khoảng kẽ và lòng ống sinh tinh gọi là màng ngăn máu-tinh hoàn."
+        },
+        {
+          "key": "B",
+          "text": "Không cho các tế bào sertoli đi qua , cho tế bào mầm đi qua dễ dàng"
+        },
+        {
+          "key": "C",
+          "text": "Ngăn không cho các phân tử lớn như protein, BC lympho,…đi qua"
+        },
+        {
+          "key": "D",
+          "text": "Duy trì thành phần dịch trong ống sinh tinh; bảo vệ tế bào mầm khỏi các chất độc hại và ngăn tạo kháng thể kháng tinh trùng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q68",
+      "ordinal": 68,
+      "prompt": "Đặc điểm nào sau đây phù hợp với ống sinh tinh?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành ống sinh tinh chỉ chứa tế bào sertoli"
+        },
+        {
+          "key": "B",
+          "text": "Thành phần dịch trong lòng ống sinh tinh giống với huyết tương"
+        },
+        {
+          "key": "C",
+          "text": "Thành phần dịch trong lòng ống sinh tinh hoàn toàn khác với huyết tương: nó chứa ít protein với glucose nhưng nhiều androgen, estrogen, K+, inositol, glutamic, acid asprtic"
+        },
+        {
+          "key": "D",
+          "text": "Dưới tác dụng của testosteron thành phần dịch ống sinh tinh được duy trì"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q69",
+      "ordinal": 69,
+      "prompt": "Cấu trúc nào sau đây KHÔNG bài tiết Testosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Sertoli → bài tiết inhibin"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Leydig"
+        },
+        {
+          "key": "C",
+          "text": "Vỏ thượng thận"
+        },
+        {
+          "key": "D",
+          "text": "Nang noãn"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q70",
+      "ordinal": 70,
+      "prompt": "Giai đoạn nào của chu kỳ kinh nguyệt tuyến yên tiết FSH và LH ít nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giai đoạn tăng sinh"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn phân tiết"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn hành kinh"
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn sau khi hành kinh"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q71",
+      "ordinal": 71,
+      "prompt": "Trong giai đoạn phân tiết của chu kỳ kinh nguyệt KHÔNG có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn cố định 14 ngày"
+        },
+        {
+          "key": "B",
+          "text": "Tuyến yên tiết FSH và LH nhưng chủ yếu tiết FSH"
+        },
+        {
+          "key": "C",
+          "text": "LH làm xuất hiện hoàng thể -> 7-8 ngày sau phóng noãn -> tiết chủ yếu progesteron và một phần estrogen."
+        },
+        {
+          "key": "D",
+          "text": "Lớp chức năng nội mạc phát triển mạnh , niêm mạc dày 5-6 mm, các tuyến bài tiết “ sữa tử cung”, động mạch xoắn"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q72",
+      "ordinal": 72,
+      "prompt": "Đặc điểm nào sau đây KHÔNG phải là chức năng của tế bào Sertoli:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo khung chống đỡ"
+        },
+        {
+          "key": "B",
+          "text": "Bảo vệ các tế bào dòng tinh"
+        },
+        {
+          "key": "C",
+          "text": "Tạo dịch tiết đổ vào lòng ống sinh tinh"
+        },
+        {
+          "key": "D",
+          "text": "Tiết Estrogen chủ yếu trong thời kỳ bào thai"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q73",
+      "ordinal": 73,
+      "prompt": "Đặc điểm nào sau đây KHÔNG đúng khi nói về tính chất của máu kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung bình 30-80ml/lần hành kinh"
+        },
+        {
+          "key": "B",
+          "text": "Thành phần của máu kinh nguyệt gồm: các thành phần của máu, mảnh vụn niêm mạc tử cung thoái hóa, chất nhày cổ tử cung, tế bào niêm mạc âm đạo bong ra và nhiều vi khuẩn thường trú trong âm đạo."
+        },
+        {
+          "key": "C",
+          "text": "Chủ yếu là máu tĩnh mạch, 25% là động mạch"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q74",
+      "ordinal": 74,
+      "prompt": "Trong các cơ quan cấu tạo của sinh dục nam ý nào sau đây SAI?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dương vật: niệu đạo nằm trong thể xốp"
+        },
+        {
+          "key": "B",
+          "text": "Bìu: nằm trong khoang cơ thể *"
+        },
+        {
+          "key": "C",
+          "text": "Tinh hoàn: có thể nhiều thùy, mỗi thùy nhiều ống sinh tinh, giữa các ống sinh tinh có tế bào kẽ"
+        },
+        {
+          "key": "D",
+          "text": "Mào tinh: tiếp nối các ống sinh tinh"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q75",
+      "ordinal": 75,
+      "prompt": "Tác dụng nào sau đây KHÔNG phải của Androgen?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng chuyển hóa cơ sở"
+        },
+        {
+          "key": "B",
+          "text": "Tăng số lượng hồng cầu"
+        },
+        {
+          "key": "C",
+          "text": "Tăng nhẹ tái hấp thu Na+ và nước ở ống lượn xa"
+        },
+        {
+          "key": "D",
+          "text": "Kích thích sản sinh tế bào trứng *"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q76",
+      "ordinal": 76,
+      "prompt": "Đặc điểm nào sau đây phù hợp với quá trình hình thành và dự trữ tinh trùng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sản sinh tinh trùng: xảy ra ở ống dẫn tinh"
+        },
+        {
+          "key": "B",
+          "text": "Sự trưởng thành tinh trùng: xảy ra ở mào tinh"
+        },
+        {
+          "key": "C",
+          "text": "Dự trữ tinh trùng: xảy ra ở ống sinh tinh"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q77",
+      "ordinal": 77,
+      "prompt": "Hormon estrogen ở cổ tử cung làm tế bào tuyến cổ tử cung tiết nhiều chất nhầy như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong, dai và loãng *"
+        },
+        {
+          "key": "B",
+          "text": "Đục, dai"
+        },
+        {
+          "key": "C",
+          "text": "Trong, đặc"
+        },
+        {
+          "key": "D",
+          "text": "Đục, dai và loãng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q78",
+      "ordinal": 78,
+      "prompt": "Đặc điểm của buồng trứng bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buồng trứng là một cơ quan sản sinh ra tế bào trứng"
+        },
+        {
+          "key": "B",
+          "text": "Vừa có chức năng nội tiết và ngoại tiết"
+        },
+        {
+          "key": "C",
+          "text": "Có rất nhiều nang, vào tuổi dậy thì có khoảng 300.000-400.000 nang."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q79",
+      "ordinal": 79,
+      "prompt": "Đặc điểm nào sau đây KHÔNG ĐÚNG khi nói về tác dụng của Estrogen trên chuyển hóa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tổng hợp protein ở tử cung, tuyến vú và xương"
+        },
+        {
+          "key": "B",
+          "text": "Tăng lắng đọng mỡ dưới da"
+        },
+        {
+          "key": "C",
+          "text": "Tăng nồng độ cholesteol toàn phần"
+        },
+        {
+          "key": "D",
+          "text": "Tăng nhẹ giữ muối và nước"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q80",
+      "ordinal": 80,
+      "prompt": "Đặc điểm nào sau đây KHÔNG đúng với Inhibin.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có nguồn gốc từ tế bào Sertoli"
+        },
+        {
+          "key": "B",
+          "text": "Được bài tiết ra khi sản sinh quá nhiều tinh trùng"
+        },
+        {
+          "key": "C",
+          "text": "Tăng bài tiết FSH để giảm sinh tinh trùng"
+        },
+        {
+          "key": "D",
+          "text": "Bản chất là Glycoprotein"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q81",
+      "ordinal": 81,
+      "prompt": "Đặc điểm nào sau đây KHÔNG đúng với Progesterone.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là hoocmon chính của thai kỳ"
+        },
+        {
+          "key": "B",
+          "text": "Làm đặc chất nhày của cổ tử cung"
+        },
+        {
+          "key": "C",
+          "text": "Cơ quan đích ở buồng trứng (tử cung, tuyến vú, cổ tử cung)"
+        },
+        {
+          "key": "D",
+          "text": "Tiết tăng dần trong pha nang noãn, đạt đỉnh ở pha thể vàng"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q82",
+      "ordinal": 82,
+      "prompt": "Tác động nào sau đây đúng của estrogen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm tăng Cholesterol trong huyết tương"
+        },
+        {
+          "key": "B",
+          "text": "Phát sinh nội mạc tử cung"
+        },
+        {
+          "key": "C",
+          "text": "Làm cơ tử cung ít nhạy cảm với Oxytocin"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả sai"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q83",
+      "ordinal": 83,
+      "prompt": "Đặc điểm nào sau đây KHÔNG phải của Estrogen:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích phát triển nang trứng"
+        },
+        {
+          "key": "B",
+          "text": "Làm tử cung nhạy cảm với Oxytocin"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích phát triển ống dẫn sữa ở vú"
+        },
+        {
+          "key": "D",
+          "text": "Làm chất nhày cổ tử cung đặc"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q84",
+      "ordinal": 84,
+      "prompt": "Đặc điểm nào sau đây đúng khi nói về chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm 4 pha"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn phân tiết:14 ngày cuối chu kỳ"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn hành kinh: từ ngày thứ 5 đến 14"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q85",
+      "ordinal": 85,
+      "prompt": "Đặc điểm nào sau đây KHÔNG phù hợp với cơ quan sinh dục nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhiệt độ tinh hoàn thấp hơn thân nhiệt 1-2 độ C"
+        },
+        {
+          "key": "B",
+          "text": "Mào tinh dài 6m"
+        },
+        {
+          "key": "C",
+          "text": "Ống sinh tinh mào tinh lưới tinh ống dẫn tinh ống phóng tinh cùng với túi tinh niệu đạo"
+        },
+        {
+          "key": "D",
+          "text": "Tinh hoàn có 20% là mô liên kết: các tế bào Leydig"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q86",
+      "ordinal": 86,
+      "prompt": "Giai đoạn nào trong sự tạo thành tinh trùng có sự tống xuất các bào quan không cần thiết:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pha Golgi"
+        },
+        {
+          "key": "B",
+          "text": "Pha Cap"
+        },
+        {
+          "key": "C",
+          "text": "Pha Acrosome"
+        },
+        {
+          "key": "D",
+          "text": "Pha trưởng thành"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q87",
+      "ordinal": 87,
+      "prompt": "Đặc điểm nào sau đây về tế bào sertoli là SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có bộ Golgi phát triển"
+        },
+        {
+          "key": "B",
+          "text": "Nhân hình trứng với bào tương cuộn lại nhiều"
+        },
+        {
+          "key": "C",
+          "text": "Chức năng tạo khung chống đỡ và bảo vệ các tế bào trứng (bảo vệ các TB dòng tinh)"
+        },
+        {
+          "key": "D",
+          "text": "Chức năng thực bào các bào tương của tiền tinh trùng bị hư"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q88",
+      "ordinal": 88,
+      "prompt": "Đặc điểm nào sau đây KHÔNG đúng về các giai đoạn của chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm có 3 pha"
+        },
+        {
+          "key": "B",
+          "text": "Pha phát triển nang noãn tái tạo lớp chức năng mới"
+        },
+        {
+          "key": "C",
+          "text": "Pha hoàng thể 14 ngày cuối chu kì"
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn hành kinh ngày 5-10, nội mạc CKKN cũ bong"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q89",
+      "ordinal": 89,
+      "prompt": "Đặc điểm nào sau đây phù hợp với giai đoạn phân tiết của chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuyến yên tiết FSH chủ yếu LH"
+        },
+        {
+          "key": "B",
+          "text": "Còn gọi là pha phát triển nang noãn"
+        },
+        {
+          "key": "C",
+          "text": "Luôn cố định 28 ngày"
+        },
+        {
+          "key": "D",
+          "text": "Ở buồng trứng FSH làm xuất hiện hoàng thể"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q90",
+      "ordinal": 90,
+      "prompt": "Bộ máy sinh dục nam KHÔNG gồm thành phần nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bìu"
+        },
+        {
+          "key": "B",
+          "text": "Dương vật"
+        },
+        {
+          "key": "C",
+          "text": "Niệu đạo"
+        },
+        {
+          "key": "D",
+          "text": "Ống dẫn tinh và các tuyến phụ thuộc"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q91",
+      "ordinal": 91,
+      "prompt": "Phát biểu nào sau đây ĐÚNG về cơ quan sinh dục nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiều dài mào tinh là 4mm"
+        },
+        {
+          "key": "B",
+          "text": "Mỗi tinh hoàn có khoảng 900 ống sinh tinh"
+        },
+        {
+          "key": "C",
+          "text": "Niệu đạo nằm trong thể hang"
+        },
+        {
+          "key": "D",
+          "text": "Mỗi ống sinh tinh dài khoảng 10mm"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q92",
+      "ordinal": 92,
+      "prompt": "Trong các dạng lưu hành của Estrogen, dạng nào có tác dụng mạnh nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estron (E1)"
+        },
+        {
+          "key": "B",
+          "text": "Estriol (E3)"
+        },
+        {
+          "key": "C",
+          "text": "17β-estradiol (E2)"
+        },
+        {
+          "key": "D",
+          "text": "Cả ba loại đều có tác dụng như nhau"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q93",
+      "ordinal": 93,
+      "prompt": "Tác dụng nào sau đây KHÔNG phải của estrogen:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm xuất hiện và bảo tồn các đặc tính sinh dục nữ thứ phát từ tuổi dậy thì đến mãn kinh"
+        },
+        {
+          "key": "B",
+          "text": "Tăng lắng đọng mỡ ở vú"
+        },
+        {
+          "key": "C",
+          "text": "Làm các tế bào nội mạc tử cung tiết chất nhầy, dai và loãng"
+        },
+        {
+          "key": "D",
+          "text": "Giảm co bóp tử cung"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q94",
+      "ordinal": 94,
+      "prompt": "Trong chu kỳ kinh nguyệt, đặc điểm nào sau đây phù hợp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong pha phát triển noãn, FSH giúp nang trứng trưởng thành"
+        },
+        {
+          "key": "B",
+          "text": "Giữa chu kì kinh nguyệt tần số GnRH đạt mức thấp nhất do tác động feedback âm"
+        },
+        {
+          "key": "C",
+          "text": "Trong pha nang trứng, Inhibin thấp dẫn đến tăng FSH"
+        },
+        {
+          "key": "D",
+          "text": "Trong pha nang trứng Estrogen kích thích bài tiết LH"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q95",
+      "ordinal": 95,
+      "prompt": "Đặc điểm nào sau đây KHÔNG đúng với cơ quan sinh dục nữ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estrogen chỉ được tiết ra ở lớp áo ngoài nang trứng"
+        },
+        {
+          "key": "B",
+          "text": "pH âm đạo có tính acid"
+        },
+        {
+          "key": "C",
+          "text": "Estrogen và Progesterol đều là Steroid"
+        },
+        {
+          "key": "D",
+          "text": "Thứ tự tác dụng của các dạng lưu hành của estrogen là E2>E1>E3"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q96",
+      "ordinal": 96,
+      "prompt": "Quá trình hình thành và dự trữ tinh trùng KHÔNG bao gồm giai đoạn nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sản sinh tinh trùng"
+        },
+        {
+          "key": "B",
+          "text": "Sự trưởng thành tinh trùng"
+        },
+        {
+          "key": "C",
+          "text": "Dự trữ tinh trùng"
+        },
+        {
+          "key": "D",
+          "text": "Phóng tinh"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q97",
+      "ordinal": 97,
+      "prompt": "Hormon nào KHÔNG tác động đến quá trình sản sinh tinh trùng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GnRH"
+        },
+        {
+          "key": "B",
+          "text": "GRH"
+        },
+        {
+          "key": "C",
+          "text": "FSH"
+        },
+        {
+          "key": "D",
+          "text": "LH"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q98",
+      "ordinal": 98,
+      "prompt": "Chức năng của ống sinh tinh là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sản sinh tinh trùng"
+        },
+        {
+          "key": "B",
+          "text": "Dự trữ tinh trùng"
+        },
+        {
+          "key": "C",
+          "text": "Tiết ra dịch"
+        },
+        {
+          "key": "D",
+          "text": "Phóng tinh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q99",
+      "ordinal": 99,
+      "prompt": "Giai đoạn nào sau đây KHÔNG có trong chu kỳ kinh nguyệt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng sinh"
+        },
+        {
+          "key": "B",
+          "text": "Phân tiết"
+        },
+        {
+          "key": "C",
+          "text": "Hành kinh"
+        },
+        {
+          "key": "D",
+          "text": "Bài tiết"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q100",
+      "ordinal": 100,
+      "prompt": "Thời gian của chu kỳ kinh nguyệt là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "15 ngày"
+        },
+        {
+          "key": "B",
+          "text": "25-30 ngày"
+        },
+        {
+          "key": "C",
+          "text": "12-15 ngày"
+        },
+        {
+          "key": "D",
+          "text": "33 ngày"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q101",
+      "ordinal": 101,
+      "prompt": "Đặc điểm nào sau đây ĐÚNG với giai đoạn tăng sinh trong chu kỳ kinh nguyệt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuyến yên bài tiết FSH và LH, trong đó FSH là chủ yếu"
+        },
+        {
+          "key": "B",
+          "text": "Tuyến yên bài tiết FSH và LH, trong đó LH là chủ yếu"
+        },
+        {
+          "key": "C",
+          "text": "Tử cung bài tiết FSH và LH, trong đó LH là chủ yếu"
+        },
+        {
+          "key": "D",
+          "text": "Tử cung bài tiết FSH và LH, trong đó FSH là chủ yếu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q102",
+      "ordinal": 102,
+      "prompt": "Mô cương trong dương vật là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể xốp."
+        },
+        {
+          "key": "B",
+          "text": "Thể hang."
+        },
+        {
+          "key": "C",
+          "text": "Thể xốp và thể hang."
+        },
+        {
+          "key": "D",
+          "text": "Thể xốp và niệu đạo."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q103",
+      "ordinal": 103,
+      "prompt": "Các tuyến ngoại tiết của bộ máy sinh dục nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Túi tinh."
+        },
+        {
+          "key": "B",
+          "text": "Tiền liệt tuyến."
+        },
+        {
+          "key": "C",
+          "text": "Tuyến hành-niệu đạo."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q104",
+      "ordinal": 104,
+      "prompt": "Tinh trùng được sản sinh ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống sinh tinh."
+        },
+        {
+          "key": "B",
+          "text": "Mào tinh."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh."
+        },
+        {
+          "key": "D",
+          "text": "Túi tinh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q105",
+      "ordinal": 105,
+      "prompt": "Chức năng ĐÚNG của Progesteron là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích nang trứng phát triển"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích sinh nội mạc tử cung"
+        },
+        {
+          "key": "C",
+          "text": "Làm cơ tử cung nhạy cảm với Oxytocin"
+        },
+        {
+          "key": "D",
+          "text": "Làm đặc chất nhày ở cổ tử cung"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q106",
+      "ordinal": 106,
+      "prompt": "Số lượng tinh trùng được sản sinh mỗi ngày là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 triệu."
+        },
+        {
+          "key": "B",
+          "text": "120 triệu."
+        },
+        {
+          "key": "C",
+          "text": "150 triệu."
+        },
+        {
+          "key": "D",
+          "text": "200 triệu."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q107",
+      "ordinal": 107,
+      "prompt": "Quá trình sản sinh tinh trùng mất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 ngày."
+        },
+        {
+          "key": "B",
+          "text": "48 ngày."
+        },
+        {
+          "key": "C",
+          "text": "74 ngày."
+        },
+        {
+          "key": "D",
+          "text": "98 ngày."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q108",
+      "ordinal": 108,
+      "prompt": "Giai đoạn chuyển từ 2n nhiễm sắc thể thành n nhiễm sắc thể trong quá trình sản sinh tinh trùng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào mầm nguyên thủy -> tinh bào bậc I."
+        },
+        {
+          "key": "B",
+          "text": "Tinh bào bậc I → tinh bào bậc II."
+        },
+        {
+          "key": "C",
+          "text": "Tinh bào bậc II -> tiền tinh trùng."
+        },
+        {
+          "key": "D",
+          "text": "Tiền tinh trùng -> tinh trùng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q109",
+      "ordinal": 109,
+      "prompt": "Tế bào ngay trước khi hình thành tinh trùng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào mầm nguyên thủy."
+        },
+        {
+          "key": "B",
+          "text": "Tinh bào bậc I."
+        },
+        {
+          "key": "C",
+          "text": "Tinh bào bậc II."
+        },
+        {
+          "key": "D",
+          "text": "Tiền tinh trùng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q110",
+      "ordinal": 110,
+      "prompt": "Trình tự của quá trình sinh tinh:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào mầm → tinh bào → tiền tinh trùng → tinh trùng."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào mầm -> tiền tinh trùng -> tinh bào -> tinh trùng."
+        },
+        {
+          "key": "C",
+          "text": "Tiền tinh trùng -> tế bào mầm -> tinh bào -> tinh trùng."
+        },
+        {
+          "key": "D",
+          "text": "Tiền tinh trùng -> tinh bào -> tế bào mầm -> tinh trùng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q111",
+      "ordinal": 111,
+      "prompt": "Tế bào có nhiệm vụ bảo vệ và nuôi dưỡng các tế bào dòng tinh:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Sertoli."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Leydig."
+        },
+        {
+          "key": "C",
+          "text": "Tế bào mầm."
+        },
+        {
+          "key": "D",
+          "text": "Tinh bào."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q112",
+      "ordinal": 112,
+      "prompt": "Tinh trùng được trưởng thành ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống sinh tinh."
+        },
+        {
+          "key": "B",
+          "text": "Mào tinh."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh."
+        },
+        {
+          "key": "D",
+          "text": "Túi tinh."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q113",
+      "ordinal": 113,
+      "prompt": "Tinh trùng bắt đầu di động thật sự ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống sinh tinh sau khi được sản sinh."
+        },
+        {
+          "key": "B",
+          "text": "Ống mào tinh sau khi được trưởng thành."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh sau khi được dự trữ."
+        },
+        {
+          "key": "D",
+          "text": "Trong đường sinh dục nữ sau khi được phóng tinh."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q114",
+      "ordinal": 114,
+      "prompt": "Tinh trùng được dự trữ ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ống sinh tinh."
+        },
+        {
+          "key": "B",
+          "text": "Mào tinh."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh."
+        },
+        {
+          "key": "D",
+          "text": "Túi tinh."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q115",
+      "ordinal": 115,
+      "prompt": "Nhiệt độ được sử dụng để bảo quản tinh trùng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "175oC."
+        },
+        {
+          "key": "B",
+          "text": "< 37oC từ 1-20oC."
+        },
+        {
+          "key": "C",
+          "text": "37oC."
+        },
+        {
+          "key": "D",
+          "text": "37oC từ 1-20oC."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q116",
+      "ordinal": 116,
+      "prompt": "Các chức năng sau đây là của nhau thai, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chức năng nội tiết"
+        },
+        {
+          "key": "B",
+          "text": "Chức năng miễn dịch"
+        },
+        {
+          "key": "C",
+          "text": "Chức năng ngoại tiết"
+        },
+        {
+          "key": "D",
+          "text": "Trao đổi chất giữa mẹ và thai"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q117",
+      "ordinal": 117,
+      "prompt": "Khi nhiệt độ đường sinh dục nữ giảm, tinh trùng sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng hoạt động."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động bình thường."
+        },
+        {
+          "key": "C",
+          "text": "Giảm hoạt động."
+        },
+        {
+          "key": "D",
+          "text": "Chết."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q118",
+      "ordinal": 118,
+      "prompt": "pH không thích hợp cho hoạt động của tinh trùng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Trung tính."
+        },
+        {
+          "key": "C",
+          "text": "Acid."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q119",
+      "ordinal": 119,
+      "prompt": "pH giúp tinh trùng hoạt động mạnh:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Trung tính."
+        },
+        {
+          "key": "C",
+          "text": "Acid."
+        },
+        {
+          "key": "D",
+          "text": "Trung tính và kiềm"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q120",
+      "ordinal": 120,
+      "prompt": "Để bảo vệ tinh trùng trong đường sinh dục nữ, tinh dịch phải có pH:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiềm."
+        },
+        {
+          "key": "B",
+          "text": "Trung tính."
+        },
+        {
+          "key": "C",
+          "text": "Acid."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ Kiềm và Acid."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q121",
+      "ordinal": 121,
+      "prompt": "Vô sinh có thể xảy ra trong trường hợp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tinh hoàn ẩn 2 bên."
+        },
+        {
+          "key": "B",
+          "text": "Có kháng thể kháng tinh trùng trong âm đạo."
+        },
+        {
+          "key": "C",
+          "text": "Viêm teo tinh hoàn 2 bên do quai bị."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q122",
+      "ordinal": 122,
+      "prompt": "Kháng thể kháng tinh trùng có thể xuất hiện trong:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Máu."
+        },
+        {
+          "key": "B",
+          "text": "Các dịch cơ thể."
+        },
+        {
+          "key": "C",
+          "text": "Dịch âm đạo."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q123",
+      "ordinal": 123,
+      "prompt": "Các yếu tố ảnh hưởng không tốt đến số lượng và chất lượng tinh trùng, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prolactin nồng độ cao"
+        },
+        {
+          "key": "B",
+          "text": "Rượu, thuốc lá, ma túy."
+        },
+        {
+          "key": "C",
+          "text": "Tia X, tia phóng xạ."
+        },
+        {
+          "key": "D",
+          "text": "pH hơi kiềm"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q124",
+      "ordinal": 124,
+      "prompt": "Androgen bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Testosteron."
+        },
+        {
+          "key": "B",
+          "text": "Dihydrotestosteron."
+        },
+        {
+          "key": "C",
+          "text": "Androstenedion."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q125",
+      "ordinal": 125,
+      "prompt": "Hormon chính của androgen là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Testosteron."
+        },
+        {
+          "key": "B",
+          "text": "Dihydrotestosteron."
+        },
+        {
+          "key": "C",
+          "text": "Androstenedion."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q126",
+      "ordinal": 126,
+      "prompt": "Bản chất của androgen là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid amin."
+        },
+        {
+          "key": "B",
+          "text": "Peptid."
+        },
+        {
+          "key": "C",
+          "text": "Acid béo."
+        },
+        {
+          "key": "D",
+          "text": "Steroid."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q127",
+      "ordinal": 127,
+      "prompt": "Bản chất của hormon Estrogen và Progesteron là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Protein"
+        },
+        {
+          "key": "B",
+          "text": "Steroid"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin"
+        },
+        {
+          "key": "D",
+          "text": "Glycoprotein"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q128",
+      "ordinal": 128,
+      "prompt": "Bản chất của testosteron là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid amin."
+        },
+        {
+          "key": "B",
+          "text": "Peptid."
+        },
+        {
+          "key": "C",
+          "text": "Acid béo."
+        },
+        {
+          "key": "D",
+          "text": "Steroid."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q129",
+      "ordinal": 129,
+      "prompt": "Testosteron là một steroid có:",
+      "options": [
+        {
+          "key": "A",
+          "text": "17 carbon."
+        },
+        {
+          "key": "B",
+          "text": "19 carbon."
+        },
+        {
+          "key": "C",
+          "text": "21 carbon."
+        },
+        {
+          "key": "D",
+          "text": "23 carbon."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q130",
+      "ordinal": 130,
+      "prompt": "Nguồn gốc của testosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Sertoli."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Leydig."
+        },
+        {
+          "key": "C",
+          "text": "Tinh bào bậc I."
+        },
+        {
+          "key": "D",
+          "text": "Tinh trùng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q131",
+      "ordinal": 131,
+      "prompt": "Nguồn gốc của testosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô kẽ tinh hoàn và vỏ thượng thận."
+        },
+        {
+          "key": "B",
+          "text": "Ống sinh tinh và mào tinh."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh và túi tinh."
+        },
+        {
+          "key": "D",
+          "text": "Tiền liệt tuyến và tuyến hành niệu đạo."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q132",
+      "ordinal": 132,
+      "prompt": "Testosteron không được bài tiết trong giai đoạn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bào thai."
+        },
+        {
+          "key": "B",
+          "text": "Sau sinh đến dậy thì."
+        },
+        {
+          "key": "C",
+          "text": "Sau dậy thì đến tuổi mãn dục."
+        },
+        {
+          "key": "D",
+          "text": "Sau tuổi mãn dục."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q133",
+      "ordinal": 133,
+      "prompt": "Trong thời kỳ bào thai, hormon kích thích sản sinh testosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "LH."
+        },
+        {
+          "key": "B",
+          "text": "HCG."
+        },
+        {
+          "key": "C",
+          "text": "Estrogen."
+        },
+        {
+          "key": "D",
+          "text": "Progesteron."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q134",
+      "ordinal": 134,
+      "prompt": "Trong thời kỳ bào thai, testosteron bắt đầu được bài tiết vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuần thứ 7."
+        },
+        {
+          "key": "B",
+          "text": "Tuần thứ 17."
+        },
+        {
+          "key": "C",
+          "text": "Tuần thứ 27."
+        },
+        {
+          "key": "D",
+          "text": "Tuần thứ 36."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q135",
+      "ordinal": 135,
+      "prompt": "Trong thời kỳ bào thai, testosteron có tác dụng làm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình thành bộ phận sinh dục nam và đưa tinh hoàn xuống bìu."
+        },
+        {
+          "key": "B",
+          "text": "Xuất hiện các đặc tính sinh dục thứ phát và sản sinh tinh trùng."
+        },
+        {
+          "key": "C",
+          "text": "Bài tiết HCG và duy trì đời sống hoàng thể."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q136",
+      "ordinal": 136,
+      "prompt": "Bào thai nam nếu thiếu testosteron có thể dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình thành bộ phận sinh dục nữ."
+        },
+        {
+          "key": "B",
+          "text": "Suy dinh dưỡng bào thai."
+        },
+        {
+          "key": "C",
+          "text": "Không hình thành ống bẹn."
+        },
+        {
+          "key": "D",
+          "text": "Đa ối."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q137",
+      "ordinal": 137,
+      "prompt": "Bào thai nam nếu thiếu testosteron có thể dẫn đến:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sinh non."
+        },
+        {
+          "key": "B",
+          "text": "Thai to."
+        },
+        {
+          "key": "C",
+          "text": "Tinh hoàn ẩn."
+        },
+        {
+          "key": "D",
+          "text": "Thiểu ối."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q138",
+      "ordinal": 138,
+      "prompt": "Hormon hCG có cấu trúc giống với hormon nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "LH"
+        },
+        {
+          "key": "B",
+          "text": "FSH"
+        },
+        {
+          "key": "C",
+          "text": "Testosterol"
+        },
+        {
+          "key": "D",
+          "text": "GnRH"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q139",
+      "ordinal": 139,
+      "prompt": "Trong thời kỳ bào thai, tinh hoàn di chuyển từ ổ bụng xuống bìu vào khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tháng thứ 2-3."
+        },
+        {
+          "key": "B",
+          "text": "Tháng thứ 4-5."
+        },
+        {
+          "key": "C",
+          "text": "Tháng thứ 6-7."
+        },
+        {
+          "key": "D",
+          "text": "Tháng thứ 8-9."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q140",
+      "ordinal": 140,
+      "prompt": "Các đặc tính sinh dục nam thứ phát, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tóc cứng và thô, mọc nhiều lông, râu, da dày và thô."
+        },
+        {
+          "key": "B",
+          "text": "Giọng nói có tần số cao do dây thanh âm mỏng."
+        },
+        {
+          "key": "C",
+          "text": "Phát triển cơ xương, phát triển cơ quan sinh dục."
+        },
+        {
+          "key": "D",
+          "text": "Tâm lý mạnh mẽ, hướng ngoại, thích người khác giới."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q141",
+      "ordinal": 141,
+      "prompt": "Testosteron có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kích thích sự hình thành tinh nguyên bào."
+        },
+        {
+          "key": "B",
+          "text": "Kích thích sự hình thành tiền tinh trùng."
+        },
+        {
+          "key": "C",
+          "text": "Kích thích tế bào sertoli tổng hợp và bài tiết protein nuôi dưỡng tinh trùng."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q142",
+      "ordinal": 142,
+      "prompt": "Testosteron làm phát triển khung chậu theo chiều:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngang."
+        },
+        {
+          "key": "B",
+          "text": "Trước sau."
+        },
+        {
+          "key": "C",
+          "text": "Dài. (hình ống)"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q143",
+      "ordinal": 143,
+      "prompt": "Testosteron làm phát triển cơ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn cơ thể."
+        },
+        {
+          "key": "B",
+          "text": "Ở các chi."
+        },
+        {
+          "key": "C",
+          "text": "Ở thân mình."
+        },
+        {
+          "key": "D",
+          "text": "Ở bộ phận sinh dục."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q144",
+      "ordinal": 144,
+      "prompt": "Testosteron làm tăng tổng hợp protein ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Da."
+        },
+        {
+          "key": "B",
+          "text": "Thanh quản."
+        },
+        {
+          "key": "C",
+          "text": "Xương."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "sinh-san-q145",
+      "ordinal": 145,
+      "prompt": "Hormon trực tiếp kích thích sản sinh testosteron:",
+      "options": [
+        {
+          "key": "A",
+          "text": "GnRH."
+        },
+        {
+          "key": "B",
+          "text": "FSH."
+        },
+        {
+          "key": "C",
+          "text": "LH."
+        },
+        {
+          "key": "D",
+          "text": "Inhibin."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "sinh-san-q146",
+      "ordinal": 146,
+      "prompt": "Bản chất của inhibin là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid amin."
+        },
+        {
+          "key": "B",
+          "text": "Glycoprotein."
+        },
+        {
+          "key": "C",
+          "text": "Acid béo."
+        },
+        {
+          "key": "D",
+          "text": "Steroid."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "sinh-san-q147",
+      "ordinal": 147,
+      "prompt": "Nguồn gốc của hormon inhibin ở nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào Sertoli."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào Leydig."
+        },
+        {
+          "key": "C",
+          "text": "Tinh bào bậc I."
+        },
+        {
+          "key": "D",
+          "text": "Tinh trùng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "sinh-san-q148",
+      "ordinal": 148,
+      "prompt": "Nguồn gốc của inhibin ở nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô kẽ tinh hoàn."
+        },
+        {
+          "key": "B",
+          "text": "Ống sinh tinh."
+        },
+        {
+          "key": "C",
+          "text": "Ống dẫn tinh."
+        },
+        {
+          "key": "D",
+          "text": "Mào tinh."
+        }
+      ],
+      "correctKey": "B"
+    }
+  ]
+}

@@ -1,0 +1,2408 @@
+{
+  "chapterId": "tim-part-1-2",
+  "chapterTitle": "Tim phần 1 (101-200)",
+  "expectedCount": 100,
+  "actualCount": 100,
+  "questions": [
+    {
+      "id": "tim-q101",
+      "ordinal": 101,
+      "prompt": "Tế bào được mô tả tròn nhỏ, ít bào quan và tơ cơ trong nút xoang là tế bào có chức năng chính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo nhịp."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn nhịp."
+        },
+        {
+          "key": "C",
+          "text": "Co bóp."
+        },
+        {
+          "key": "D",
+          "text": "Block xung động."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q102",
+      "ordinal": 102,
+      "prompt": "Thực nghiệm tách rời tim ếch ra khỏi lồng ngực, tim vẫn đập dù không có kích thích là do tim có tính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hưng phấn."
+        },
+        {
+          "key": "B",
+          "text": "Trơ có chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Nhịp điệu."
+        },
+        {
+          "key": "D",
+          "text": "Dẫn truyền."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q103",
+      "ordinal": 103,
+      "prompt": "Phẫu thuật mở lồng ngực ếch, cắt các dây thần kinh chi phối tim, thấy tim vẫn đập, đây là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thực nghiệm in situ chứng minh tính hưng phấn của tim."
+        },
+        {
+          "key": "B",
+          "text": "Thực nghiệm in situ chứng minh tính nhịp điệu của tim."
+        },
+        {
+          "key": "C",
+          "text": "Thực nghiệm ex vivo chứng minh tính hưng phấn của tim."
+        },
+        {
+          "key": "D",
+          "text": "Thực nghiệm ex vivo chứng minh tính nhịp điệu của tim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q104",
+      "ordinal": 104,
+      "prompt": "Phẫu thuật cắt rời tim ếch ra khỏi lồng ngực, thấy tim vẫn đập, đây là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thực nghiệm in situ chứng minh tính hưng phấn của tim."
+        },
+        {
+          "key": "B",
+          "text": "Thực nghiệm in situ chứng minh tính nhịp điệu của tim."
+        },
+        {
+          "key": "C",
+          "text": "Thực nghiệm ex vivo chứng minh tính hưng phấn của tim."
+        },
+        {
+          "key": "D",
+          "text": "Thực nghiệm ex vivo chứng minh tính nhịp điệu của tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q105",
+      "ordinal": 105,
+      "prompt": "Tim ghép vẫn có thể phát xung tốt dù không nhận được sự chi phối thần kinh vì tim có tính",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hưng phấn."
+        },
+        {
+          "key": "B",
+          "text": "Trơ có chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Nhịp điệu."
+        },
+        {
+          "key": "D",
+          "text": "Dẫn truyền."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q106",
+      "ordinal": 106,
+      "prompt": "Trong thí nghiệm tim ếch cô lập (ex vivo), cắt tim thành 2 phần giữa tâm nhĩ và tâm thất, nhận thấy",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cả 2 phần đều không đập."
+        },
+        {
+          "key": "B",
+          "text": "Phần xoang-nhĩ đập, phần thất không đập."
+        },
+        {
+          "key": "C",
+          "text": "Phần xoang-nhĩ đập chậm hơn phần thất."
+        },
+        {
+          "key": "D",
+          "text": "Phần xoang-nhĩ đập nhanh hơn phần thất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q107",
+      "ordinal": 107,
+      "prompt": "Chọn phát biểu sai về tính nhịp điệu của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng phát xung động nhịp nhàng dưới sự chi phối của hệ thần kinh."
+        },
+        {
+          "key": "B",
+          "text": "Tách rời tim ra khỏi cơ thể và nuôi dưỡng thích hợp, tim vẫn đập lâu dài."
+        },
+        {
+          "key": "C",
+          "text": "Tim ghép vẫn có thể hoạt động tốt và thích ứng với các tình huống stress."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả các phần của tim đều có khả năng tự phát xung động."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q108",
+      "ordinal": 108,
+      "prompt": "Ổ lạc (chủ nhịp ngoại lai) khi nơi tạo nhịp cho tim là các mô sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Mô dẫn truyền."
+        },
+        {
+          "key": "C",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q109",
+      "ordinal": 109,
+      "prompt": "Tần số phát xung của động của bó His là",
+      "options": [
+        {
+          "key": "A",
+          "text": "15-30 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "30-40 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "40-60 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "60-70 lần/phút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q110",
+      "ordinal": 110,
+      "prompt": "Tần số phát xung động của mạng Purkinje là",
+      "options": [
+        {
+          "key": "A",
+          "text": "15-40 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "30-40 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "40-60 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "60-70 lần/phút."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q111",
+      "ordinal": 111,
+      "prompt": "Ở tim sự phát xung động sinh lý thuộc về",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q112",
+      "ordinal": 112,
+      "prompt": "Tính chất của tâm nhĩ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành mỏng, chế độ áp suất thấp."
+        },
+        {
+          "key": "B",
+          "text": "Thành mỏng, chế độ áp suất cao."
+        },
+        {
+          "key": "C",
+          "text": "Thành dày, chế độ áp suất thấp."
+        },
+        {
+          "key": "D",
+          "text": "Thành dày, chế độ áp suất cao."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q113",
+      "ordinal": 113,
+      "prompt": "Tế bào chuyển tiếp xung động từ nút xoang ra cơ tâm nhĩ có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn nhỏ, ít bào quan và ít tơ cơ."
+        },
+        {
+          "key": "B",
+          "text": "Hình dạng trung gian giữa tế bào tạo nhịp và tế bào cơ nhĩ bình thường."
+        },
+        {
+          "key": "C",
+          "text": "Dài, không có khả năng co bóp do thiếu tơ cơ."
+        },
+        {
+          "key": "D",
+          "text": "Nằm bao quanh bên ngoài nút xoang và là nơi khởi đầu của các bó liên nút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q114",
+      "ordinal": 114,
+      "prompt": "Mô tạo nhịp tự nhiên ở tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q115",
+      "ordinal": 115,
+      "prompt": "Ở tim khả năng phát xung động lớn nhất thuộc về",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q116",
+      "ordinal": 116,
+      "prompt": "Bình thường ở tim, mô có khả năng phát xung động làm ức chế sự phát xung của các mô khác là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q117",
+      "ordinal": 117,
+      "prompt": "So sánh khả năng phát xung động của các mô trong tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang>nút nhĩ-thất>bó His."
+        },
+        {
+          "key": "B",
+          "text": "Nút xoang>bó His>nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Nút xoang>mạng Purkinje>nút nhĩ-thất."
+        },
+        {
+          "key": "D",
+          "text": "Nút xoang>mạng Purkinje>bó His."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q118",
+      "ordinal": 118,
+      "prompt": "Khả năng phát xung động tối đa của nút xoang là",
+      "options": [
+        {
+          "key": "A",
+          "text": "70-80 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "80-100 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "100-120 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "120-150 lần/phút."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q119",
+      "ordinal": 119,
+      "prompt": "Bình thường nút xoang phát xung động với tần số khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "60-70 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "70-80 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "80-90 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "90-100 lần/phút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q120",
+      "ordinal": 120,
+      "prompt": "Khi nút xoang bị bệnh lý, mô sẽ thay thế tạo nhịp cho tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q121",
+      "ordinal": 121,
+      "prompt": "Tần số phát xung động của nút nhĩ-thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "15-40 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "30-40 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "40-60 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "60-70 lần/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q122",
+      "ordinal": 122,
+      "prompt": "Khả năng lan truyền điện thế hoạt động trong tim là tính chất sinh lý",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính hưng phấn."
+        },
+        {
+          "key": "B",
+          "text": "Tính trơ có chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Tính nhịp điệu."
+        },
+        {
+          "key": "D",
+          "text": "Tính dẫn truyền."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q123",
+      "ordinal": 123,
+      "prompt": "Chọn phát biểu sai về tính dẫn truyền của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làn sóng khử cực bắt đầu từ nút xoang theo hệ thống dẫn truyền lan ra toàn bộ tim."
+        },
+        {
+          "key": "B",
+          "text": "Vận tốc lan truyền điện thế hoạt động của cơ nhĩ, cơ thất nhanh hơn mô nút."
+        },
+        {
+          "key": "C",
+          "text": "Loại cơ tim đáp ứng chậm dễ bị tắc nghẽn dẫn truyền hơn loại cơ tim đáp ứng nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Loại cơ tim đáp ứng nhanh sẽ không dẫn truyền khi kích thích lặp đi lặp lại với tần số cao."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q124",
+      "ordinal": 124,
+      "prompt": "Nút Aschoff-Tawara có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nằm trong rãnh nơi tĩnh mạch chủ trên đổ vào nhĩ phải."
+        },
+        {
+          "key": "B",
+          "text": "Nhỏ hơn nút Keith-Flack."
+        },
+        {
+          "key": "C",
+          "text": "Chủ nhịp chính cho tim."
+        },
+        {
+          "key": "D",
+          "text": "Có hai loại tế bào tạo nhịp và dẫn nhịp."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q125",
+      "ordinal": 125,
+      "prompt": "Tính dẫn truyền của mô nút trong tim có các đặc điểm sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lan truyền với tốc độ chậm so với cơ nhĩ và cơ thất."
+        },
+        {
+          "key": "B",
+          "text": "Khó bị tắc nghẽn hơn so với các mô khác của tim."
+        },
+        {
+          "key": "C",
+          "text": "Không dẫn truyền với kích thích lặp đi lặp lại có tần số nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Có block sinh lý tại nút nhĩ-thất bảo vệ tâm thất khỏi các rối loạn nhịp nhanh từ tâm\\nnhĩ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q126",
+      "ordinal": 126,
+      "prompt": "Mô có vận tốc dẫn truyền nhanh nhất trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q127",
+      "ordinal": 127,
+      "prompt": "Mô có vận tốc dẫn truyền chậm nhất trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút. và bó His"
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q128",
+      "ordinal": 128,
+      "prompt": "So sánh vận tốc dẫn truyền của các mô trong tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút> cơ nhĩ, cơ thất > bó His và mạng Purkinje."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ > mô nút và bó His > cơ thất, mạng Purkinje."
+        },
+        {
+          "key": "C",
+          "text": "Bó His > mô nút và cơ thất > cơ nhĩ, mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất > cơ nhĩ, mạng Purkinje > mô nút và bó His."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q129",
+      "ordinal": 129,
+      "prompt": "Bó His có vận tốc dẫn truyền tương đương với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q130",
+      "ordinal": 130,
+      "prompt": "Mô nút có vận tốc dẫn truyền tương đương với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Bó His."
+        },
+        {
+          "key": "C",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q131",
+      "ordinal": 131,
+      "prompt": "Cơ nhĩ có vận tốc dẫn truyền tương đương với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút."
+        },
+        {
+          "key": "B",
+          "text": "Bó His."
+        },
+        {
+          "key": "C",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q132",
+      "ordinal": 132,
+      "prompt": "Mạng Purkinje có vận tốc dẫn truyền tương đương với",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ"
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q133",
+      "ordinal": 133,
+      "prompt": "Vận tốc dẫn truyền của mô nút trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05m/giây."
+        },
+        {
+          "key": "B",
+          "text": "1m/giây."
+        },
+        {
+          "key": "C",
+          "text": "2,5m/giây."
+        },
+        {
+          "key": "D",
+          "text": "4m/giây."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q134",
+      "ordinal": 134,
+      "prompt": "Vận tốc dẫn truyền của cơ tâm nhĩ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05m/giây."
+        },
+        {
+          "key": "B",
+          "text": "1m/giây."
+        },
+        {
+          "key": "C",
+          "text": "2,5m/giây."
+        },
+        {
+          "key": "D",
+          "text": "4m/giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q135",
+      "ordinal": 135,
+      "prompt": "Hệ thống đường dẫn truyền xung động chính thức trong tâm nhĩ bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó Bachman, bó Wenckebach, bó Thorel."
+        },
+        {
+          "key": "B",
+          "text": "Bó His và mạng Purkinje."
+        },
+        {
+          "key": "C",
+          "text": "Nhánh phải, nhánh trái và phân nhánh trái trước, trái sau."
+        },
+        {
+          "key": "D",
+          "text": "Cầu Kent, Bó James, Bó Mahaim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q136",
+      "ordinal": 136,
+      "prompt": "Vận tốc dẫn truyền của cơ tâm thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05m/giây."
+        },
+        {
+          "key": "B",
+          "text": "1m/giây."
+        },
+        {
+          "key": "C",
+          "text": "2,5m/giây."
+        },
+        {
+          "key": "D",
+          "text": "4m/giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q137",
+      "ordinal": 137,
+      "prompt": "Vận tốc dẫn truyền của bó His trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05m/giây."
+        },
+        {
+          "key": "B",
+          "text": "1m/giây."
+        },
+        {
+          "key": "C",
+          "text": "2,5m/giây."
+        },
+        {
+          "key": "D",
+          "text": "4m/giây."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q138",
+      "ordinal": 138,
+      "prompt": "Vận tốc dẫn truyền của mạng Purkinje là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05m/giây."
+        },
+        {
+          "key": "B",
+          "text": "1m/giây."
+        },
+        {
+          "key": "C",
+          "text": "2,5m/giây."
+        },
+        {
+          "key": "D",
+          "text": "4m/giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q139",
+      "ordinal": 139,
+      "prompt": "Trình tự của một chu chuyển tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu, tâm thất thu, tâm trương toàn bộ."
+        },
+        {
+          "key": "B",
+          "text": "Tâm nhĩ thu, tâm trương toàn bộ, tâm thất thu."
+        },
+        {
+          "key": "C",
+          "text": "Tâm thất thu, tâm nhĩ thu, tâm trương toàn bộ."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ, tâm thất thu, tâm nhĩ thu."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q140",
+      "ordinal": 140,
+      "prompt": "Mỗi chu kỳ tim kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,4 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,6 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,8 giây."
+        },
+        {
+          "key": "D",
+          "text": "1,0 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q141",
+      "ordinal": 141,
+      "prompt": "Ở tim, con số 0,8 giây gợi ý đến thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xung động nghỉ lại ở nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền xung động qua mạng Purkinje."
+        },
+        {
+          "key": "C",
+          "text": "Một chu kỳ hoạt động tim."
+        },
+        {
+          "key": "D",
+          "text": "Khử cực hai tâm nhĩ (sóng P trên điện tâm đồ)."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q142",
+      "ordinal": 142,
+      "prompt": "Một người có tần số tim là 80 lần/phút, độ dài mỗi chu kỳ hoạt động của tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,70 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,75 giây. Công thức: chu kỳ tim = 60/(tần số tim)"
+        },
+        {
+          "key": "C",
+          "text": "0,80 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,85 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q143",
+      "ordinal": 143,
+      "prompt": "So sánh độ dài 3 giai đoạn của chu kỳ hoạt động tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu > tâm thất thu > tâm trương toàn bộ."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất thu > tâm trương toàn bộ > tâm nhĩ thu."
+        },
+        {
+          "key": "C",
+          "text": "Tâm trương toàn bộ >tâm thất thu > tâm nhĩ thu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thất thu > tâm nhĩ thu > tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q144",
+      "ordinal": 144,
+      "prompt": "So sánh thời gian của 3 giai đoạn trong chu chuyển tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm thất thu dài nhất, tâm nhĩ thu ngắn nhất."
+        },
+        {
+          "key": "B",
+          "text": "Tâm nhĩ thu dài nhất, tâm trương toàn bộ ngắn nhất."
+        },
+        {
+          "key": "C",
+          "text": "Tâm trương toàn bộ dài nhất, tâm nhĩ thu ngắn nhất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thất thu dài nhất, tâm trương toàn bộ ngắn nhất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q145",
+      "ordinal": 145,
+      "prompt": "Giai đoạn tâm nhĩ thu kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,1 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,18 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,25 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q146",
+      "ordinal": 146,
+      "prompt": "Các bó liên nút của tim làm nhiệm vụ dẫn truyền xung động trong",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Vùng bộ nối (giữa nhĩ và thất)."
+        },
+        {
+          "key": "C",
+          "text": "Vách liên thất."
+        },
+        {
+          "key": "D",
+          "text": "Cơ tâm thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q147",
+      "ordinal": 147,
+      "prompt": "Trong chu chuyển tim, con số 0,1 giây gợi ý đến thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q148",
+      "ordinal": 148,
+      "prompt": "Trong giai đoạn tâm nhĩ thu, áp suất trong tâm nhĩ tăng lên",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm mở van nhĩ-thất, bắt đầu bơm máu vào tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Lúc đầu chưa lớn hơn áp suất trong tâm thất nên gọi là co đẳng tích."
+        },
+        {
+          "key": "C",
+          "text": "Van nhĩ-thất đang mở, máu được tống nốt xuống tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Đẩy máu xuống tâm thất và làm mở van tổ chim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q149",
+      "ordinal": 149,
+      "prompt": "Áp suất tâm nhĩ cao hơn tâm thất, van nhĩ-thất đã mở, máu tiếp tục được đưa vào tâm thất. Mô tả này cho thấy tim đang ở giai đoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Đẳng tích."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q150",
+      "ordinal": 150,
+      "prompt": "Trong tổng lượng máu xuống thất, thời kỳ tâm nhĩ thu chiếm khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "30%."
+        },
+        {
+          "key": "B",
+          "text": "50%."
+        },
+        {
+          "key": "C",
+          "text": "70%."
+        },
+        {
+          "key": "D",
+          "text": "90%."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q151",
+      "ordinal": 151,
+      "prompt": "Trong tổng lượng máu xuống thất, thời kỳ tâm nhĩ thu chiếm khoảng gần",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/2."
+        },
+        {
+          "key": "B",
+          "text": "1/3."
+        },
+        {
+          "key": "C",
+          "text": "2/3."
+        },
+        {
+          "key": "D",
+          "text": "3/4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q152",
+      "ordinal": 152,
+      "prompt": "Trường hợp nút nhĩ-thất tạo nhịp, xung động không khử cực được tâm nhĩ làm tâm nhĩ không co bóp thì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Máu không xuống được tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Máu vẫn xuống được tâm thất nhưng rất ít."
+        },
+        {
+          "key": "C",
+          "text": "Phần lớn máu vẫn xuống được tâm thất. (do chênh áp giữa nhĩ và thất)"
+        },
+        {
+          "key": "D",
+          "text": "Máu vẫn xuống tâm thất bình thường."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q153",
+      "ordinal": 153,
+      "prompt": "Giai đoạn tâm nhĩ trương kéo dài",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhỏ hơn giai đoạn tâm trương toàn bộ."
+        },
+        {
+          "key": "B",
+          "text": "Tương đương giai đoạn tâm trương toàn bộ."
+        },
+        {
+          "key": "C",
+          "text": "Từ thời kỳ tống máu đến hết thời kỳ đổ đầy thất."
+        },
+        {
+          "key": "D",
+          "text": "Bằng thời kỳ tâm thất thu + tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q154",
+      "ordinal": 154,
+      "prompt": "Giai đoạn tâm thất thu kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,1 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,3 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,4 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,8 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q155",
+      "ordinal": 155,
+      "prompt": "Trong chu chuyển tim, con số 0,3 giây gợi ý đến giai đoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất thu."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q156",
+      "ordinal": 156,
+      "prompt": "Giai đoạn tâm thất thu có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm 3 thời kỳ, mỗi thời kỳ có 2 thì."
+        },
+        {
+          "key": "B",
+          "text": "Gồm 3 thời kỳ, thời kỳ đầu có 2 thì."
+        },
+        {
+          "key": "C",
+          "text": "Gồm 2 thời kỳ, thời kỳ đầu có 2 thì."
+        },
+        {
+          "key": "D",
+          "text": "Gồm 2 thời kỳ, thời kỳ sau có 2 thì."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q157",
+      "ordinal": 157,
+      "prompt": "Block sinh lý trên đường dẫn truyền xung động của tim xảy ra ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Bó His."
+        },
+        {
+          "key": "C",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "D",
+          "text": "Mạng Purkinje."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q158",
+      "ordinal": 158,
+      "prompt": "Thời kỳ tăng áp của tâm thất kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,10 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,25 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,40 giây."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q159",
+      "ordinal": 159,
+      "prompt": "Trong chu kỳ hoạt động của tim, con số 0,05 giây gợi ý đến thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q160",
+      "ordinal": 160,
+      "prompt": "Thời kỳ tăng áp của tâm thất còn được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Căng tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q161",
+      "ordinal": 161,
+      "prompt": "Thời kỳ tăng áp của tâm thất còn được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Co đẳng tích."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q162",
+      "ordinal": 162,
+      "prompt": "Áp suất tâm thất lớn hơn tâm nhĩ nhưng nhỏ hơn trong động mạch, van nhĩ-thất và van tổ chim đều chưa mở. Mô tả này cho thấy tim đang ở thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q163",
+      "ordinal": 163,
+      "prompt": "Van nhĩ-thất sẽ đóng từ đầu thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q164",
+      "ordinal": 164,
+      "prompt": "Van nhĩ-thất sẽ đóng do",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lực co trong giai đoạn tâm nhĩ thu yếu hơn lực co giai đoạn tâm thất thu."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất trong tâm thất lớn hơn áp suất trong tâm nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Độ dài thời gian tâm nhĩ co ngắn hơn thời gian tâm thất co."
+        },
+        {
+          "key": "D",
+          "text": "Lượng máu tồn lưu trong tâm thất sau khi co lớn hơn trong tâm nhĩ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q165",
+      "ordinal": 165,
+      "prompt": "Thời kỳ co đẳng tích có các đặc điểm sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Còn gọi là thời kỳ tăng áp hay căng tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Van nhĩ-thất và van tổ chim đều đóng."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu trong tâm thất không thay đổi."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất trong tâm thất nhỏ hơn áp suất trong tâm nhĩ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q166",
+      "ordinal": 166,
+      "prompt": "So sánh áp suất trong thời kỳ co đẳng tích của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ > tâm thất > động mạch."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất >tâm nhĩ > động mạch."
+        },
+        {
+          "key": "C",
+          "text": "Động mạch > tâm nhĩ > tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Động mạch > tâm thất > tâm nhĩ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q167",
+      "ordinal": 167,
+      "prompt": "Hoạt động van trong thời kỳ căng tâm thất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van nhĩ-thất đóng, van tổ chim mở."
+        },
+        {
+          "key": "B",
+          "text": "Van nhĩ thất mở, van tổ chim đóng."
+        },
+        {
+          "key": "C",
+          "text": "Van nhĩ-thất và van tổ chim đều mở."
+        },
+        {
+          "key": "D",
+          "text": "Van nhĩ-thất và van tổ chim đều đóng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q168",
+      "ordinal": 168,
+      "prompt": "Thời gian xung động nghỉ lại ở nút nhĩ-thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,03 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,07 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,09 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q169",
+      "ordinal": 169,
+      "prompt": "Trong thời kỳ tăng áp, lượng máu trong tâm thất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lúc đầu tăng lên sau đó giảm xuống."
+        },
+        {
+          "key": "B",
+          "text": "Tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Giảm xuống."
+        },
+        {
+          "key": "D",
+          "text": "Không đổi."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q170",
+      "ordinal": 170,
+      "prompt": "Trong chu chuyển tim, thời kỳ tống máu kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,15 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,25 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,35 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q171",
+      "ordinal": 171,
+      "prompt": "Trong chu chuyển tim, con số 0,25 giây gợi ý đến thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu"
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q172",
+      "ordinal": 172,
+      "prompt": "So sánh thời gian của các giai đoạn trong chu kỳ hoạt động tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu > tăng áp > tống máu."
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp > tâm nhĩ thu > tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu > tăng áp > tâm nhĩ thu."
+        },
+        {
+          "key": "D",
+          "text": "Tống máu > tâm nhĩ thu > tăng áp."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q173",
+      "ordinal": 173,
+      "prompt": "Khi áp suất trong tâm thất lớn hơn trong động mạch, tim đã ở vào thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q174",
+      "ordinal": 174,
+      "prompt": "Hoạt động van trong thời kỳ tống máu của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van nhĩ-thất đóng, van tổ chim mở."
+        },
+        {
+          "key": "B",
+          "text": "Van nhĩ thất mở, van tổ chim đóng."
+        },
+        {
+          "key": "C",
+          "text": "Van nhĩ-thất và van tổ chim đều mở."
+        },
+        {
+          "key": "D",
+          "text": "Van nhĩ-thất và van tổ chim đều đóng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q175",
+      "ordinal": 175,
+      "prompt": "Van động mạch chủ sẽ mở khi áp suất trong tâm trái lớn hơn",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg."
+        },
+        {
+          "key": "B",
+          "text": "50mmHg."
+        },
+        {
+          "key": "C",
+          "text": "80mmHg."
+        },
+        {
+          "key": "D",
+          "text": "100mmHg."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q176",
+      "ordinal": 176,
+      "prompt": "Van động mạch phổi sẽ mở khi áp suất trong tâm phải lớn hơn",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg."
+        },
+        {
+          "key": "B",
+          "text": "50mmHg."
+        },
+        {
+          "key": "C",
+          "text": "80mmHg."
+        },
+        {
+          "key": "D",
+          "text": "100mmHg."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q177",
+      "ordinal": 177,
+      "prompt": "Tăng áp suất trong tâm thất của tim sẽ đẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng tất cả các van tim."
+        },
+        {
+          "key": "B",
+          "text": "Đóng các van bán nguyệt."
+        },
+        {
+          "key": "C",
+          "text": "Mở van hai lá và ba lá."
+        },
+        {
+          "key": "D",
+          "text": "Mở các van tổ chim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q178",
+      "ordinal": 178,
+      "prompt": "Ở thời điểm van động mạch bắt đầu mở, áp suất trong tâm thất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bên phải và bên trái bằng nhau."
+        },
+        {
+          "key": "B",
+          "text": "Bên phải lớn hơn bên trái."
+        },
+        {
+          "key": "C",
+          "text": "Bên trái lớn hơn bên phải."
+        },
+        {
+          "key": "D",
+          "text": "Tùy nhu cầu cơ thể mà bên trái hoặc bên phải có thể lớn hơn."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q179",
+      "ordinal": 179,
+      "prompt": "Nếu xung động từ nhĩ xuống thất không đi qua nút nhĩ-thất thì thời gian dẫn truyền có thể rút ngắn khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,02 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,04 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,07 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,09 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q180",
+      "ordinal": 180,
+      "prompt": "So sánh sức cản đầu ra của dòng máu từ 2 tâm thất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bên phải và bên trái bằng nhau."
+        },
+        {
+          "key": "B",
+          "text": "Bên phải lớn hơn bên trái."
+        },
+        {
+          "key": "C",
+          "text": "Bên trái lớn hơn bên phải."
+        },
+        {
+          "key": "D",
+          "text": "Tùy nhu cầu cơ thể mà bên trái hoặc bên phải có thể lớn hơn."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q181",
+      "ordinal": 181,
+      "prompt": "Máu được tống vào động mạch theo",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 thì."
+        },
+        {
+          "key": "B",
+          "text": "2 thì."
+        },
+        {
+          "key": "C",
+          "text": "3 thì."
+        },
+        {
+          "key": "D",
+          "text": "4 thì."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q182",
+      "ordinal": 182,
+      "prompt": "Trong chu kỳ hoạt động tim, tính từ lúc tâm thất bắt đầu co, máu được tống vào động mạch nhiều nhất sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,18 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,25 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,3 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q183",
+      "ordinal": 183,
+      "prompt": "Trong chu chuyển tim, con số 0,18 giây gợi ý đến thời điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ co cực đại."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất co cực đại."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ dãn cực đại."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thất dãn cực đại."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q184",
+      "ordinal": 184,
+      "prompt": "Trong chu kỳ hoạt động tim, áp suất trong tâm thất đạt cực đại vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Thì tống máu nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Thì tống máu chậm."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ đổ đầy thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q185",
+      "ordinal": 185,
+      "prompt": "Khi tâm thất co cực đại, áp suất trong tâm thất trái và tâm thất phải có trị số lần lượt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "90mmHg và 50mmHg."
+        },
+        {
+          "key": "B",
+          "text": "140mmHg và 90mmHg."
+        },
+        {
+          "key": "C",
+          "text": "110mmHg và 25mmHg."
+        },
+        {
+          "key": "D",
+          "text": "80mmHg và 10mmHg."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q186",
+      "ordinal": 186,
+      "prompt": "Khả năng tống máu mạnh nhất của tâm thất trái rơi vào thời điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,10 giây sau khi bắt đầu co với áp suất khoảng 100mmHg."
+        },
+        {
+          "key": "B",
+          "text": "0,18 giây sau khi bắt đầu co với áp suất khoảng 110mmHg."
+        },
+        {
+          "key": "C",
+          "text": "0,25 giây sau khi bắt đầu co với áp suất khoảng 120mmHg."
+        },
+        {
+          "key": "D",
+          "text": "0,30 giây sau khi bắt đầu co với áp suất khoảng 130mmHg."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q187",
+      "ordinal": 187,
+      "prompt": "Khả năng tống máu mạnh nhất của tâm thất phải rơi vào thời điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,10 giây sau khi bắt đầu co với áp suất khoảng 10mmHg."
+        },
+        {
+          "key": "B",
+          "text": "0,18 giây sau khi bắt đầu co với áp suất khoảng 25mmHg."
+        },
+        {
+          "key": "C",
+          "text": "0,25 giây sau khi bắt đầu co với áp suất khoảng 40mmHg."
+        },
+        {
+          "key": "D",
+          "text": "0,30 giây sau khi bắt đầu co với áp suất khoảng 60mmHg."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q188",
+      "ordinal": 188,
+      "prompt": "Chênh lệch áp suất giữa tâm thất trái lúc co cực đại và động mạch chủ lúc mở van tổ chim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "20mmHg."
+        },
+        {
+          "key": "B",
+          "text": "30mmHg."
+        },
+        {
+          "key": "C",
+          "text": "40mmHg."
+        },
+        {
+          "key": "D",
+          "text": "50mmHg."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q189",
+      "ordinal": 189,
+      "prompt": "Chênh lệch áp suất giữa tâm thất phải lúc co cực đại và động mạch phổi lúc mở van tổ chim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mmHg."
+        },
+        {
+          "key": "B",
+          "text": "15mmHg."
+        },
+        {
+          "key": "C",
+          "text": "20mmHg."
+        },
+        {
+          "key": "D",
+          "text": "25mmHg."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q190",
+      "ordinal": 190,
+      "prompt": "Nếu xung động không nghỉ sinh lý tại nút nhĩ-thất sẽ xảy ra hiện tượng gần như đồng thời",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng các van tim."
+        },
+        {
+          "key": "B",
+          "text": "Mở các van tim."
+        },
+        {
+          "key": "C",
+          "text": "Co bóp nhĩ và thất."
+        },
+        {
+          "key": "D",
+          "text": "Dãn nhĩ và thất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q191",
+      "ordinal": 191,
+      "prompt": "Trong chu kỳ hoạt động tim, thể tích máu trong tâm thất giảm với tốc độ nhanh nhất xảy ra đồng thời với hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Van tổ chim đóng chặt nhất."
+        },
+        {
+          "key": "B",
+          "text": "Cơ tâm thất dãn lớn nhất."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ đưa máu xuống tâm thất ít nhất."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất trong tâm thất tăng cao nhất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q192",
+      "ordinal": 192,
+      "prompt": "Lượng máu được bơm ra động mạch trong thì tống máu nhanh chiếm",
+      "options": [
+        {
+          "key": "A",
+          "text": "2/3 thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "3/4 thể tích tâm thu."
+        },
+        {
+          "key": "C",
+          "text": "3/5 thể tích tâm thu."
+        },
+        {
+          "key": "D",
+          "text": "4/5 thể tích tâm thu."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q193",
+      "ordinal": 193,
+      "prompt": "Lượng máu được bơm ra động mạch trong thì tống máu chậm chiếm",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/3 thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "1/4 thể tích tâm thu."
+        },
+        {
+          "key": "C",
+          "text": "1/5 thể tích tâm thu."
+        },
+        {
+          "key": "D",
+          "text": "2/5 thể tích tâm thu."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q194",
+      "ordinal": 194,
+      "prompt": "Trong thời kỳ tống máu, lượng máu được bơm ra khỏi tâm thất với tốc độ chậm xảy ra ở khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/5 đầu."
+        },
+        {
+          "key": "B",
+          "text": "4/5 đầu."
+        },
+        {
+          "key": "C",
+          "text": "1/5 cuối."
+        },
+        {
+          "key": "D",
+          "text": "4/5 cuối."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q195",
+      "ordinal": 195,
+      "prompt": "Tính từ đầu thời kỳ tống máu, lượng máu bắt đầu được bơm ra khỏi tâm thất với tốc độ chậm dần sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,15 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,18 giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q196",
+      "ordinal": 196,
+      "prompt": "Phần cuối của giai đoạn tâm thất thu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Thì tống máu nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Thì tống máu chậm."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ dãn đẳng tích."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q197",
+      "ordinal": 197,
+      "prompt": "Van tổ chim của tim sẽ đóng lại vào cuối",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Thì tống máu nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Thì tống máu chậm."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ dãn đẳng tích."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q198",
+      "ordinal": 198,
+      "prompt": "Áp suất động mạch chủ và động mạch phổi bắt đầu tăng lớn hơn áp suất tâm thất vào cuối",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ tăng áp."
+        },
+        {
+          "key": "B",
+          "text": "Thì tống máu nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Thì tống máu chậm."
+        },
+        {
+          "key": "D",
+          "text": "Thời kỳ dãn đẳng tích."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q199",
+      "ordinal": 199,
+      "prompt": "Thể tích tâm thu bình thường khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "50-70mL."
+        },
+        {
+          "key": "B",
+          "text": "70-90mL."
+        },
+        {
+          "key": "C",
+          "text": "90-110mL."
+        },
+        {
+          "key": "D",
+          "text": "110-130mL."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q200",
+      "ordinal": 200,
+      "prompt": "Thể tích máu bình thường còn lại trong tâm thất sau khi co bóp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "30mL."
+        },
+        {
+          "key": "B",
+          "text": "50mL."
+        },
+        {
+          "key": "C",
+          "text": "70mL."
+        },
+        {
+          "key": "D",
+          "text": "90mL."
+        }
+      ],
+      "correctKey": "B"
+    }
+  ]
+}

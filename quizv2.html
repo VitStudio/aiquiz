@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm bài: Sinh Lý 2 - MediQuiz</title>
+
+    <!-- Tích hợp Fonts: Lora (Serif) và Inter (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Khởi tạo Theme sớm -->
+    <script>
+        const savedTheme = localStorage.getItem('lms-plain-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <style>
+        :root {
+            /* Bảng màu Plain Paper */
+            --paper-bg: #FDFDFB;
+            --paper-surface: #FFFFFF;
+            --ink-dark: #111111;
+            --ink-medium: #555555;
+            --ink-light: #D4D4D4;
+            --accent: #2563EB;
+            --accent-hover: #1D4ED8;
+
+            /* Môi trường quiz màu sắc thêm */
+            --success: #059669;
+            --success-bg: #ECFDF5;
+            --danger: #DC2626;
+            --danger-bg: #FEF2F2;
+            --warning: #D97706;
+
+            /* Typography */
+            --font-heading: 'Lora', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        [data-theme="dark"] {
+            --paper-bg: #121212;
+            --paper-surface: #1C1C1C;
+            --ink-dark: #F3F4F6;
+            --ink-medium: #A1A1AA;
+            --ink-light: #3F3F46;
+            --accent: #60A5FA;
+            --accent-hover: #93C5FD;
+            --success-bg: rgba(5, 150, 105, 0.2);
+            --danger-bg: rgba(220, 38, 38, 0.2);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--paper-bg);
+            color: var(--ink-dark);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .container {
+            max-width: 1440px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        /* Navbar Minimalist */
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 4vw;
+            /* Thu nhỏ padding dọc */
+            border-bottom: 1px solid var(--ink-light);
+            flex-shrink: 0;
+            background: var(--paper-bg);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            /* Thu nhỏ text brand */
+            color: var(--ink-dark);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .icon-btn {
+            background: transparent;
+            border: none;
+            color: var(--ink-medium);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            /* Giảm nhẹ size icon */
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .icon-btn:hover {
+            color: var(--ink-dark);
+            background: var(--ink-light);
+        }
+
+        /* Typography */
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            color: var(--ink-dark);
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        p {
+            color: var(--ink-medium);
+        }
+
+        /* Vùng cuộn chính Focus */
+        .scroll-area {
+            flex: 1;
+            overflow: hidden;
+            /* Xoá view scroll */
+            padding: 1rem 4vw;
+            /* Thu hẹp padding trên dưới */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            /* Giữa màn hình */
+        }
+
+        .focus-content {
+            width: 100%;
+            max-width: 860px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Header trong nội dung cuộn */
+        header {
+            display: none;
+            /* Ẩn header */
+        }
+
+        .meta-text {
+            font-size: 0.85rem;
+            color: var(--ink-medium);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.75rem;
+            display: block;
+            font-weight: 500;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            border: 1px solid var(--ink-dark);
+            background: transparent;
+            color: var(--ink-dark);
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+
+        .btn:hover:not(:disabled) {
+            background: var(--ink-dark);
+            color: var(--paper-surface);
+        }
+
+        .btn-primary {
+            background: var(--ink-dark);
+            color: var(--paper-surface);
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            background: transparent;
+            color: var(--ink-dark);
+        }
+
+        .btn:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            background: transparent;
+            color: var(--ink-dark);
+            border-color: var(--ink-light);
+        }
+
+        /* Bottom Bar chứa danh sách câu hỏi */
+        .bottom-bar {
+            padding: 0.5rem 4vw;
+            background: var(--paper-bg);
+            border-top: 1px solid var(--ink-light);
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .bottom-bar-inner {
+            width: 100%;
+            max-width: 860px;
+            display: flex;
+            align-items: flex-end;
+            /* Đẩy các item xuống dưới cùng */
+            gap: 1rem;
+        }
+
+        .sidebar-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-medium);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Bảng câu hỏi (Pills) */
+        .question-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+            gap: 0.5rem;
+            max-height: 80px;
+            /* Tối đa 2 hàng */
+            overflow-y: auto;
+            padding-right: 0.5rem;
+        }
+
+        .question-pill {
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: monospace;
+            border: 1px solid var(--ink-light);
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.9rem;
+            background: var(--paper-surface);
+            position: relative;
+            color: var(--ink-dark);
+            padding: 0;
+        }
+
+        .question-pill:hover {
+            border-color: var(--ink-medium);
+        }
+
+        .question-pill.current {
+            border-color: var(--ink-dark);
+            font-weight: 700;
+            background: var(--ink-dark);
+            color: var(--paper-surface);
+        }
+
+        /* Cập nhật màu đúng sai hiển thị tức thì */
+        .question-pill.answered-correct {
+            background-color: var(--success);
+            color: white;
+            border-color: var(--success);
+        }
+
+        .question-pill.answered-wrong {
+            background-color: var(--danger);
+            color: white;
+            border-color: var(--danger);
+        }
+
+        .question-pill .pill-flag {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            width: 8px;
+            height: 8px;
+            background: var(--warning);
+            border-radius: 50%;
+            color: transparent;
+            overflow: hidden;
+            font-size: 0;
+            border: 1px solid var(--paper-surface);
+        }
+
+        /* Options */
+        .options-table {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .option-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1rem 1.5rem;
+            border: 1px solid var(--ink-light);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            width: 100%;
+            background: var(--paper-surface);
+            text-align: left;
+            font-family: inherit;
+            color: inherit;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .option-item:hover:not(.readonly) {
+            border-color: var(--ink-dark);
+            transform: translateY(-2px);
+        }
+
+        .option-item.selected {
+            border-color: var(--ink-dark);
+            background: var(--paper-surface);
+            box-shadow: 2px 2px 0 var(--ink-dark);
+            transform: translateY(-2px);
+            z-index: 1;
+        }
+
+        .option-item.correct {
+            background-color: var(--success-bg);
+            border-color: var(--success);
+            color: var(--success);
+        }
+
+        .option-item.wrong {
+            background-color: var(--danger-bg);
+            border-color: var(--danger);
+            color: var(--danger);
+        }
+
+        .option-item.reveal-correct {
+            border-color: var(--success);
+            box-shadow: 2px 2px 0 var(--success);
+            color: var(--success);
+        }
+
+        .option-key {
+            font-family: monospace;
+            font-weight: 700;
+            color: inherit;
+            opacity: 0.7;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .option-item.selected .option-key {
+            opacity: 1;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-overlay:not(.hidden) {
+            display: flex;
+        }
+
+        .modal-card {
+            background: var(--paper-surface);
+            padding: 3rem;
+            border: 1px solid var(--ink-dark);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 4px 4px 0 var(--ink-dark);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .instant-feedback {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .instant-feedback.correct {
+            color: var(--success);
+        }
+
+        .instant-feedback.wrong {
+            color: var(--danger);
+        }
+
+        /* Responsive */
+        @media (max-width: 960px) {
+            .question-grid {
+                max-height: 80px;
+            }
+
+            .keyboard-hints {
+                display: none;
+            }
+
+            .brand span {
+                display: none;
+            }
+
+            .top-nav {
+                padding: 0.5rem 1rem;
+            }
+
+            .scroll-area {
+                padding: 1rem;
+                justify-content: flex-start; /* Cho phép scroll từ trên xuống nếu nội dung dài */
+                overflow-y: auto; 
+            }
+
+            .focus-content {
+                padding: 1rem 0;
+            }
+
+            .bottom-bar {
+                padding: 0.5rem 1rem;
+            }
+
+            .bottom-bar-inner {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.5rem;
+            }
+
+            .bottom-bar-inner > div:last-child {
+                flex-direction: row !important;
+                justify-content: space-between !important;
+            }
+
+            #question-title {
+                font-size: 1.2rem !important;
+                margin-bottom: 1.5rem !important;
+            }
+
+            .option-item {
+                padding: 0.8rem 1rem;
+                font-size: 1rem;
+            }
+
+            .sidebar-title {
+                display: none;
+            }
+        }
+
+        /* Landscape Mobile & Very Small screens */
+        @media (max-height: 500px) and (orientation: landscape) {
+            .top-nav {
+                padding: 0.25rem 1rem;
+            }
+            .brand i { font-size: 1rem; }
+            .nav-actions #timer { font-size: 0.9rem; }
+            
+            .scroll-area {
+                padding: 0.5rem 1rem;
+            }
+            #question-title {
+                font-size: 1.1rem !important;
+                margin-bottom: 1rem !important;
+            }
+            .q-header-line {
+                margin-bottom: 0.75rem !important;
+            }
+            .bottom-bar {
+                padding: 0.25rem 1rem;
+            }
+            .question-grid {
+                max-height: 40px; /* Chỉ hiện 1 hàng nếu màn hình quá lùn */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container" id="quiz-screen">
+        <!-- Thanh điều hướng góc trên -->
+        <nav class="top-nav">
+            <div class="brand">
+                <i class="ph-fill ph-stethoscope"></i>
+                <span>MediQuiz</span>
+            </div>
+            <div class="nav-actions">
+                <div id="timer"
+                    style="font-family: monospace; font-weight: 600; font-size: 1rem; color: var(--ink-dark); margin-right: 0.5rem; display: flex; align-items: center; gap: 0.25rem;">
+                    <i class="ph ph-timer"></i> <span>45:00</span>
+                </div>
+                <button class="icon-btn" id="theme-toggle" title="Đổi giao diện Sáng/Tối">
+                    <i class="ph ph-moon" id="theme-icon"></i>
+                </button>
+                <button class="icon-btn" id="back-home-btn" title="Thoát bài thi">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Vùng cuộn chứa nội dung trọng tâm -->
+        <main class="scroll-area">
+            <div class="focus-content">
+                <!-- Header (Ẩn đi để app.js không lỗi) -->
+                <header style="display: none;">
+                    <span class="meta-text" id="quiz-chapter-label">Đang tải...</span>
+                    <h1 id="top-title"
+                        style="border-bottom: 2px solid var(--ink-dark); padding-bottom: 1rem; margin-bottom: 1rem;">
+                        ĐANG THỰC HIỆN BÀI THI</h1>
+                    <div
+                        style="font-size: 0.9rem; color: var(--ink-medium); display: flex; justify-content: space-between; align-items: center;">
+                        <div>Chế độ: <span id="quiz-mode-label" style="font-weight: 600;">Làm bài</span></div>
+                    </div>
+                </header>
+
+                <!-- Các nút điều hướng ẩn (để app.js không lỗi nhưng xoá khỏi UI) -->
+                <div style="display: none;">
+                    <button id="prev-btn"></button>
+                    <button id="next-btn"></button>
+                </div>
+
+                <!-- Nội dung Câu hỏi -->
+                <div class="q-header-line"
+                    style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--ink-light); padding-bottom: 0.75rem; margin-bottom: 1.5rem;">
+                    <span id="question-chapter"
+                        style="font-family: var(--font-heading); font-weight: 600; font-size: 1.25rem; color: var(--ink-dark);">CÂU
+                        HỎI...</span>
+                    <button id="mark-review-btn" class="btn" style="padding: 0.4rem 1rem; font-size: 0.85rem;"><i
+                            class="ph ph-flag"></i> Đánh dấu</button>
+                </div>
+
+                <h2 id="question-title"
+                    style="font-size: 1.5rem; margin-top: 0; margin-bottom: 2rem; line-height: 1.5; font-family: var(--font-body); font-weight: 500;">
+                    ...</h2>
+
+                <div id="option-list" class="options-table">
+                    <!-- Options rendered by app.js -->
+                </div>
+
+                <p id="instant-feedback" class="instant-feedback" style="margin-top: 1.5rem; text-align: center;"></p>
+            </div>
+        </main>
+
+        <!-- Thanh cố định đáy (Danh sách câu hỏi & Nút Nộp Bài) -->
+        <footer class="bottom-bar">
+            <div class="bottom-bar-inner">
+                <div style="flex: 1;">
+                    <div class="sidebar-title">Danh sách câu hỏi</div>
+                    <div id="question-nav" class="question-grid"></div>
+                </div>
+                <div
+                    style="display: flex; flex-direction: column; gap: 0.5rem; justify-content: center; flex-shrink: 0;">
+                    <button id="retry-btn" class="btn hidden"><i class="ph ph-arrow-counter-clockwise"></i> Làm
+                        lại</button>
+                    <button id="submit-btn" class="btn btn-primary"><i class="ph ph-check"></i> Nộp bài thi</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- MODAL -->
+    <div id="app-modal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <h2 id="modal-title" style="margin-bottom: 1rem;">Nộp bài?</h2>
+            <p id="modal-message" style="margin-bottom: 2rem;">Bạn chắc chắn muốn kết thúc bài làm?</p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <button id="modal-cancel-btn" class="btn">Hủy</button>
+                <button id="modal-confirm-btn" class="btn btn-primary">Đồng ý</button>
+            </div>
+        </div>
+    </div>
+    <script type="module"
+        src="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/assets/v0.0.39/search-snippet.es.js"></script>
+
+    <chat-bubble-snippet api-url="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/"
+        placeholder="Ask me Sinh Ly 2 for the test..." theme="dark" hide-branding="true">
+    </chat-bubble-snippet>
+    <script src="app.js"></script>
+    <script>
+        // --- Logic Dark/Light Mode ---
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const htmlEl = document.documentElement;
+
+        const updateIcon = (theme) => {
+            if (theme === 'dark') {
+                themeIcon.className = 'ph ph-sun';
+            } else {
+                themeIcon.className = 'ph ph-moon';
+            }
+        };
+
+        updateIcon(htmlEl.getAttribute('data-theme'));
+
+        themeToggleBtn.addEventListener('click', () => {
+            const currentTheme = htmlEl.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+            htmlEl.setAttribute('data-theme', newTheme);
+            localStorage.setItem('lms-plain-theme', newTheme);
+            updateIcon(newTheme);
+        });
+
+        // When body gets review-mode class, change topbar title to "KẾT QUẢ BÀI THI"
+        const observer = new MutationObserver((mutations) => {
+            mutations.forEach((mutation) => {
+                if (mutation.attributeName === 'class') {
+                    if (document.body.classList.contains('review-mode')) {
+                        const title = document.getElementById('top-title');
+                        if (title) {
+                            title.innerText = "KẾT QUẢ BÀI THI";
+                            title.style.color = "var(--success)";
+                            title.style.borderColor = "var(--success)";
+                        }
+                    }
+                }
+            });
+        });
+        observer.observe(document.body, { attributes: true });
+
+        // Timer siêu cơ bản (độc lập với app.js)
+        let timeLeft = 2700;
+        setInterval(() => {
+            if (!document.body.classList.contains('review-mode') && timeLeft > 0) {
+                timeLeft--;
+                const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+                const timerSpan = document.querySelector('#timer span');
+                if (timerSpan) {
+                    timerSpan.innerText = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+                }
+            }
+        }, 1000);
+    </script>
+</body>
+
+</html>

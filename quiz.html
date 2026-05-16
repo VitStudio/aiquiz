@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Làm Bài - Trắc Nghiệm Sinh Lý 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <main class="quiz-page-shell">
+    <section id="quiz-screen" class="panel quiz-panel">
+      <article class="quiz-main">
+        <div class="question-head">
+          <p id="question-chapter" class="question-chapter"></p>
+          <h2 id="question-title"></h2>
+        </div>
+        <div id="option-list" class="option-list"></div>
+        <p id="instant-feedback" class="instant-feedback"></p>
+        <div id="question-nav" class="question-nav"></div>
+        <div class="action-row split">
+          <button id="prev-btn" class="btn btn-secondary" type="button">Câu trước</button>
+          <button id="next-btn" class="btn btn-secondary" type="button">Câu tiếp theo</button>
+        </div>
+      </article>
+
+      <footer class="quiz-bottom-bar" style="flex-wrap: wrap;">
+        <div class="keyboard-hints meta-line" style="width: 100%; text-align: center; font-size: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--panel-border); margin-bottom: 4px;">
+          <strong>Phím tắt:</strong> [1-4] Chọn đáp án &middot; [Enter] Câu tiếp &middot; [Backspace] Câu trước &middot; [+/-] Zoom text
+        </div>
+        <div>
+          <h3 id="quiz-chapter-label"></h3>
+          <p id="quiz-mode-label" class="meta-line"></p>
+        </div>
+        <div class="bottom-actions">
+          <button id="back-home-btn" class="btn btn-secondary" type="button">Trang chủ</button>
+          <button id="mark-review-btn" class="btn btn-secondary" type="button">
+            <span class="icon-flag" aria-hidden="true">&#9873;</span>
+            Đánh dấu xem lại
+          </button>
+          <button id="submit-btn" class="btn btn-danger" type="button">Nộp bài</button>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <div id="app-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title"></h3>
+      <p id="modal-message"></p>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="btn btn-secondary" type="button">Hủy</button>
+        <button id="modal-confirm-btn" class="btn btn-primary" type="button">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+  <!-- Import the library -->
+  <script type="module"
+    src="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/assets/v0.0.39/search-snippet.es.js"></script>
+
+  <chat-bubble-snippet api-url="https://cc3775fc-7ea1-49d2-bf52-60d9aa984d15.search.ai.cloudflare.com/"
+    placeholder="Ask me Sinh Ly 2 for the test..." theme="dark" hide-branding="true">
+  </chat-bubble-snippet>
+  <script src="app.js"></script>
+</body>
+
+</html>

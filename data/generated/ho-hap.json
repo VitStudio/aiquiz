@@ -1,0 +1,2024 @@
+{
+  "chapterId": "ho-hap",
+  "chapterTitle": "HO HAP",
+  "expectedCount": 84,
+  "actualCount": 84,
+  "questions": [
+    {
+      "id": "ho-hap-q1",
+      "ordinal": 1,
+      "prompt": "Giai đoạn thứ hai của quá trình sinh lý hô hấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trao đổi khí tại phổi"
+        },
+        {
+          "key": "B",
+          "text": "Hô hấp nội"
+        },
+        {
+          "key": "C",
+          "text": "Thông khí phổi"
+        },
+        {
+          "key": "D",
+          "text": "Chuyên chở khí trong máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q2",
+      "ordinal": 2,
+      "prompt": "Tại màng phế nang mao mạch khí O2 có hệ số khuếch tán so với CO",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cao hơn CO 1,23 lần"
+        },
+        {
+          "key": "B",
+          "text": "Thấp hơn CO 1,23 lần"
+        },
+        {
+          "key": "C",
+          "text": "Cao hơn CO 1,5 lần"
+        },
+        {
+          "key": "D",
+          "text": "Thấp hơn CO 1,5 lần"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q3",
+      "ordinal": 3,
+      "prompt": "Giai đoạn 4 của quá trình sinh lý hô hấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hô hấp tế bào"
+        },
+        {
+          "key": "B",
+          "text": "Thông khí phổi"
+        },
+        {
+          "key": "C",
+          "text": "Trao đổi khí tại phổi"
+        },
+        {
+          "key": "D",
+          "text": "Chuyên chở khí trong máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q4",
+      "ordinal": 4,
+      "prompt": "Màng phế nang mao mạch còn được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Màng hô hấp"
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy mao mạch"
+        },
+        {
+          "key": "C",
+          "text": "Màng tế bào hồng cầu"
+        },
+        {
+          "key": "D",
+          "text": "Màng nền biểu mô"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q5",
+      "ordinal": 5,
+      "prompt": "Phế nang ở người có đặc điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng từ 700-800 triệu"
+        },
+        {
+          "key": "B",
+          "text": "Là loại tế bào có khả năng tự đổi mới được"
+        },
+        {
+          "key": "C",
+          "text": "Số lượng từ 500-600 triệu"
+        },
+        {
+          "key": "D",
+          "text": "Không liên quan đến tính chất của cấu trúc màng phế nang mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q6",
+      "ordinal": 6,
+      "prompt": "Cử động hô hấp nào của lồng ngực là động tác không cần năng lượng co cơ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thở ra bình thường"
+        },
+        {
+          "key": "B",
+          "text": "Hít vào bình thường"
+        },
+        {
+          "key": "C",
+          "text": "Hít vào gắng sức"
+        },
+        {
+          "key": "D",
+          "text": "Thở ra gắng sức"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q7",
+      "ordinal": 7,
+      "prompt": "Nhận định nào sau đây sai:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường dẫn khí được chia ra làm 3 phần: trên, giữa, dưới"
+        },
+        {
+          "key": "B",
+          "text": "Áp suất khoang màng phổi là áp suất âm"
+        },
+        {
+          "key": "C",
+          "text": "Surfactant do tế bào biểu mô phế nang type 2 tiết ra"
+        },
+        {
+          "key": "D",
+          "text": "Các mạch bạch huyết góp phần duy trì áp suất âm khoang màng phổi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q8",
+      "ordinal": 8,
+      "prompt": "Trong điều hòa thông khí phổi, vị trí của trung tâm hít vào nằm ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lưng hành não"
+        },
+        {
+          "key": "B",
+          "text": "Phần bụng trên hành não"
+        },
+        {
+          "key": "C",
+          "text": "Phần bụng hành não"
+        },
+        {
+          "key": "D",
+          "text": "Phần bụng dưới hành não"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q9",
+      "ordinal": 9,
+      "prompt": "Lớp nào sau đây không tạo nên màng phế nang mao mạch",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ trơn khí phế quản"
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy phế nang"
+        },
+        {
+          "key": "C",
+          "text": "Biểu mô phế nang"
+        },
+        {
+          "key": "D",
+          "text": "Nội mạc mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q10",
+      "ordinal": 10,
+      "prompt": "Các dạng chuyên chở khí O2 trong máu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dạng hòa tan và kết hợp Hb"
+        },
+        {
+          "key": "B",
+          "text": "Dạng không hòa tan"
+        },
+        {
+          "key": "C",
+          "text": "Dạng hòa tan và kết hợp với ion CO2"
+        },
+        {
+          "key": "D",
+          "text": "Chỉ có dạng kết hợp với Hb"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q11",
+      "ordinal": 11,
+      "prompt": "Quá trình trao đổi khí tại phổi diễn ra ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Màng phế nang-mao mạch"
+        },
+        {
+          "key": "B",
+          "text": "Phế nang và khí quyển"
+        },
+        {
+          "key": "C",
+          "text": "Mao mạch và khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Mạch máu và khí quyển"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q12",
+      "ordinal": 12,
+      "prompt": "Trung tâm điều chỉnh thở ở vị trí nào của hành não:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lưng phía trên của cầu não"
+        },
+        {
+          "key": "B",
+          "text": "Phần lưng hành não"
+        },
+        {
+          "key": "C",
+          "text": "Phần bụng bên hành não"
+        },
+        {
+          "key": "D",
+          "text": "Ở gần trung tâm hít vào"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q13",
+      "ordinal": 13,
+      "prompt": "Quá trình trao đổi khí tại phổi không diễn ra ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "key": "B",
+          "text": "Phế nang và khí quyển"
+        },
+        {
+          "key": "C",
+          "text": "Mao mạch và khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Mạch máu và khí quyển"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q14",
+      "ordinal": 14,
+      "prompt": "Quá trình chuyên chở khí chủ yếu diễn ra ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mạch máu"
+        },
+        {
+          "key": "B",
+          "text": "Phế nang"
+        },
+        {
+          "key": "C",
+          "text": "Khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Màng phế nang-mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q15",
+      "ordinal": 15,
+      "prompt": "Quá trình trao đổi khí ngoài phổi diễn ra giữa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phế nang và khí quyển"
+        },
+        {
+          "key": "B",
+          "text": "Mao mạch và khí quyển"
+        },
+        {
+          "key": "C",
+          "text": "Mạch máu và khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Màng phế nang-mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q16",
+      "ordinal": 16,
+      "prompt": "Trong điều hòa thông khí phổi, trung tâm nhận cảm hóa học nằm ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gần trung tâm hít vào khoảng 1mm về phía bụng hành não"
+        },
+        {
+          "key": "B",
+          "text": "Gần trung tâm hít vào khoảng 1μm về phía bụng hành não"
+        },
+        {
+          "key": "C",
+          "text": "Gần trung tâm hít vào khoảng 1cm về phía cầu não"
+        },
+        {
+          "key": "D",
+          "text": "Gần trung tâm thở ra khoảng 1mm về phía cầu não"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q17",
+      "ordinal": 17,
+      "prompt": "Trong điều hòa thông khí phổi, trung tâm thở ra nằm ở đâu ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần bụng bên hành não"
+        },
+        {
+          "key": "B",
+          "text": "Phần lưng hành não"
+        },
+        {
+          "key": "C",
+          "text": "Phần lưng cầu não"
+        },
+        {
+          "key": "D",
+          "text": "Phần bụng hành não"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q18",
+      "ordinal": 18,
+      "prompt": "Định nghĩa áp suất âm trong khoang nàng phổi ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất khí trong khoang màng phổi thấp hơn áp suất khí quyển"
+        },
+        {
+          "key": "B",
+          "text": "Áp suất trong khoang màng phổi cao hơn áp suất khí quyển"
+        },
+        {
+          "key": "C",
+          "text": "Áp suất trong khoang màng phổi bằng áp suất khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q19",
+      "ordinal": 19,
+      "prompt": "Vai trò của O2 trong điều hòa thông khí phổi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác dụng lên vùng cảm ứng hóa học ngoại biên"
+        },
+        {
+          "key": "B",
+          "text": "Tác dụng lên vùng cảm ứng hóa học trung ương và ngoại biên"
+        },
+        {
+          "key": "C",
+          "text": "Ở điều kiện bình thường rất quan trọng trong điều hòa"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q20",
+      "ordinal": 20,
+      "prompt": "Ở cử động hít vào gắng sức thì áp suất khoang màng phổi sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đạt giá trị âm nhất"
+        },
+        {
+          "key": "B",
+          "text": "Đạt giá trị cao nhất"
+        },
+        {
+          "key": "C",
+          "text": "Đạt giá trị dương nhất"
+        },
+        {
+          "key": "D",
+          "text": "Không còn giá trị áp suất âm"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q21",
+      "ordinal": 21,
+      "prompt": "Chọn câu đúng :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ở 1/3 đỉnh phổi sẽ xuất hiện khoảng chết"
+        },
+        {
+          "key": "B",
+          "text": "Khí vào phổi khi PKQ<PPN"
+        },
+        {
+          "key": "C",
+          "text": "Khí ra khỏi phổi khi PKQ>PPN"
+        },
+        {
+          "key": "D",
+          "text": "Ở 1/3 đỉnh phổi sẽ xuất hiện shunt máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q22",
+      "ordinal": 22,
+      "prompt": "Thành phần của chất hoạt diện surfactant không bao gồm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acetyl luline"
+        },
+        {
+          "key": "B",
+          "text": "Dipalmitol phosphatidyl cholin"
+        },
+        {
+          "key": "C",
+          "text": "Surfactant protein"
+        },
+        {
+          "key": "D",
+          "text": "Ca2+"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q23",
+      "ordinal": 23,
+      "prompt": "Tầm quan trọng của các yếu tố hóa học tham gia điều hòa hô hấp (sắp xếp theo thứ tự từ thấp đến cao):",
+      "options": [
+        {
+          "key": "A",
+          "text": "O2 < H+ < CO2"
+        },
+        {
+          "key": "B",
+          "text": "CO2 < H+ < O2"
+        },
+        {
+          "key": "C",
+          "text": "CO2< O2 < H+"
+        },
+        {
+          "key": "D",
+          "text": "H+< CO2 < O2"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q24",
+      "ordinal": 24,
+      "prompt": "Bình thường khả năng khuếch tán của O2 (DLO2) là bao nhiêu ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "21mL/phút/mmHg"
+        },
+        {
+          "key": "B",
+          "text": "22mL/phút/mmHg"
+        },
+        {
+          "key": "C",
+          "text": "23mL/phút/mmHg"
+        },
+        {
+          "key": "D",
+          "text": "24mL/phút/mmHg"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q25",
+      "ordinal": 25,
+      "prompt": "Đánh giá khả năng khuếch tán của O2 tại phổi, ta dùng cách đánh giá gián tiếp thông qua :",
+      "options": [
+        {
+          "key": "A",
+          "text": "CO"
+        },
+        {
+          "key": "B",
+          "text": "H2O"
+        },
+        {
+          "key": "C",
+          "text": "H2O2"
+        },
+        {
+          "key": "D",
+          "text": "N2"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q26",
+      "ordinal": 26,
+      "prompt": "Khí O2 có hệ số khuếch tán cao hơn CO :",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,23 lần"
+        },
+        {
+          "key": "B",
+          "text": "0,23 lần"
+        },
+        {
+          "key": "C",
+          "text": "2,23 lần"
+        },
+        {
+          "key": "D",
+          "text": "3,23 lần"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q27",
+      "ordinal": 27,
+      "prompt": "Chất sunfactant có đặc điểm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm sức căng bề mặt lớp dịch lót phế nang"
+        },
+        {
+          "key": "B",
+          "text": "Giảm sức căng bề mặt lớp dịch khí quản"
+        },
+        {
+          "key": "C",
+          "text": "Tăng sức căng bề mặt lớp dịch lót màng phổi"
+        },
+        {
+          "key": "D",
+          "text": "Tăng sức căng bề mặt lớp dịch khí quản"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q28",
+      "ordinal": 28,
+      "prompt": "Cơ Reissessen có đặc điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dễ co thắt dẫn đến khó thở"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ phụ thuộc vào thần kinh giao cảm"
+        },
+        {
+          "key": "C",
+          "text": "Có ở tiểu phế quản và khí quản"
+        },
+        {
+          "key": "D",
+          "text": "Không phụ thuộc vào thần kinh phó giao cảm"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q29",
+      "ordinal": 29,
+      "prompt": "Yếu tố làm giảm tích tụ dịch phù trong bệnh lý phù phổi cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chất Surfactant"
+        },
+        {
+          "key": "B",
+          "text": "Cơ Reissessen"
+        },
+        {
+          "key": "C",
+          "text": "Cơ hoành"
+        },
+        {
+          "key": "D",
+          "text": "Chất Renin Angiotensin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q30",
+      "ordinal": 30,
+      "prompt": "Yếu tố góp phần ổn định phế nang là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chất Surfactant"
+        },
+        {
+          "key": "B",
+          "text": "Chất Renin Angiotensin"
+        },
+        {
+          "key": "C",
+          "text": "Cơ Reissessen"
+        },
+        {
+          "key": "D",
+          "text": "Cơ hoành"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q31",
+      "ordinal": 31,
+      "prompt": "Các cơ chính yếu tham gia vào động tác hít vào bình thường là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ hoành và cơ liên sườn ngoài"
+        },
+        {
+          "key": "B",
+          "text": "Cơ hoành và cơ ngực lớn"
+        },
+        {
+          "key": "C",
+          "text": "Cơ liên sườn ngoài và cơ ngực lớn"
+        },
+        {
+          "key": "D",
+          "text": "Cơ ngực lớn và cơ thẳng bụng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q32",
+      "ordinal": 32,
+      "prompt": "Động tác hít vào gắng sức có đặc điểm sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có sự tham gia của cơ ức đòn chủm"
+        },
+        {
+          "key": "B",
+          "text": "Không phụ thuộc cơ hoành"
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi kích thước lồng ngực chủ yếu theo chiều ngang"
+        },
+        {
+          "key": "D",
+          "text": "Không thay đổi kích thước lồng ngực"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q33",
+      "ordinal": 33,
+      "prompt": "Trong cơ chế thể dịch điều hòa hô hấp, CO2 tác dụng lên vùng cảm ứng hóa học :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung ương và ngoại biên"
+        },
+        {
+          "key": "B",
+          "text": "Trung ương"
+        },
+        {
+          "key": "C",
+          "text": "Ngoại biên"
+        },
+        {
+          "key": "D",
+          "text": "Không có tác dụng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q34",
+      "ordinal": 34,
+      "prompt": "Khi vận động DLO2 có giá trị là bao nhiêu ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "65 mmL/phút/mmHg"
+        },
+        {
+          "key": "B",
+          "text": "56 mmL/phút/mmHg"
+        },
+        {
+          "key": "C",
+          "text": "75 mmL/phút/mmHg"
+        },
+        {
+          "key": "D",
+          "text": "21 mmL/phút/mmHg"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q35",
+      "ordinal": 35,
+      "prompt": "Dạng chuyên chở CO2 trong máu nào chiếm tỉ lệ lớn nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "HCO3-"
+        },
+        {
+          "key": "B",
+          "text": "Carbamin"
+        },
+        {
+          "key": "C",
+          "text": "Hòa tan"
+        },
+        {
+          "key": "D",
+          "text": "Tự do"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q36",
+      "ordinal": 36,
+      "prompt": "Surfactant có nguồn gốc từ đâu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dịch lót phế nang"
+        },
+        {
+          "key": "B",
+          "text": "Màng đáy phế nang"
+        },
+        {
+          "key": "C",
+          "text": "Gian bào (Khoảng kẽ)"
+        },
+        {
+          "key": "D",
+          "text": "Huyết tương"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q37",
+      "ordinal": 37,
+      "prompt": "Hai cơ đóng vai trò quan trọng trong thở ra gắng sức",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ thành bụng trước, cơ liên sườn trong"
+        },
+        {
+          "key": "B",
+          "text": "Gian sườn ngoài, cơ ức đòn chũm"
+        },
+        {
+          "key": "C",
+          "text": "Cơ ngang bụng, cơ liên sườn ngoài"
+        },
+        {
+          "key": "D",
+          "text": "Cơ liên sườn ngoài, cơ liên sườn trong"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q38",
+      "ordinal": 38,
+      "prompt": "Yếu tố nào làm đường cong Barcroff lệch phải:",
+      "options": [
+        {
+          "key": "A",
+          "text": "[ CO2 ] tăng, pH giảm"
+        },
+        {
+          "key": "B",
+          "text": "[ CO2 ] giảm, pH tăng"
+        },
+        {
+          "key": "C",
+          "text": "nhiệt độ giảm"
+        },
+        {
+          "key": "D",
+          "text": "[ O2 ] giảm"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q39",
+      "ordinal": 39,
+      "prompt": "Áp suất trong khoang màng phổi âm nhất vào lúc:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hít vào bình thường."
+        },
+        {
+          "key": "B",
+          "text": "Hít vào gắng sức."
+        },
+        {
+          "key": "C",
+          "text": "Thở ra bình thường."
+        },
+        {
+          "key": "D",
+          "text": "Thở ra gắng sức."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q40",
+      "ordinal": 40,
+      "prompt": "Cơ hoành tham gia vào cử động hô hấp nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hít vào bình thường"
+        },
+        {
+          "key": "B",
+          "text": "Thở ra bình thường"
+        },
+        {
+          "key": "C",
+          "text": "Hít vào gắng sức"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q41",
+      "ordinal": 41,
+      "prompt": "Vai trò cơ hoành trong hô hấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là cơ hô hấp chính"
+        },
+        {
+          "key": "B",
+          "text": "Hạ thấp nhất khi thực hiện cử động thở ra gắng sức"
+        },
+        {
+          "key": "C",
+          "text": "Nâng cao nhất khi thực hiện cử động hít vào hết sức"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q42",
+      "ordinal": 42,
+      "prompt": "Đường dẫn khí KHÔNG có chức năng sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm đường dẫn và điều hoà lưu lượng khí ra vào phổi."
+        },
+        {
+          "key": "B",
+          "text": "Làm ẩm khí vào phổi."
+        },
+        {
+          "key": "C",
+          "text": "Làm ấm khí vào phổi."
+        },
+        {
+          "key": "D",
+          "text": "Có thể phân biệt khí O2 và CO2."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q43",
+      "ordinal": 43,
+      "prompt": "Đặc điểm của cơ hô hấp phụ là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ tham gia hoạt động gắng sức"
+        },
+        {
+          "key": "B",
+          "text": "Tham gia vào hoạt động hít vào bình thường"
+        },
+        {
+          "key": "C",
+          "text": "Tham gia vào tất cả các cử động hô hấp"
+        },
+        {
+          "key": "D",
+          "text": "Tham gia vào các hoạt động gắng sức"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q44",
+      "ordinal": 44,
+      "prompt": "Trong điều hòa thông khí phổi, trung tâm nào không tham gia duy trì nhịp thở cơ bản:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung tâm thở ra"
+        },
+        {
+          "key": "B",
+          "text": "Trung tâm hít vào"
+        },
+        {
+          "key": "C",
+          "text": "Trung tâm điều chỉnh thở"
+        },
+        {
+          "key": "D",
+          "text": "Trung tâm nhận cảm hóa học"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q45",
+      "ordinal": 45,
+      "prompt": "Trung tâm điều chỉnh thở có tác dụng trong điều hòa hoạt động hô hấp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo và duy trì nhịp thở cơ bản."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ hoạt động khi thở ra gắng sức."
+        },
+        {
+          "key": "C",
+          "text": "Tác dụng giống trung tâm thở ra."
+        },
+        {
+          "key": "D",
+          "text": "Gây tăng hô hấp khi cần."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q46",
+      "ordinal": 46,
+      "prompt": "Trong quá trình thanh lọc khí thì những vật thể có kích thước 5µm sẽ vào đến được :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khí phế quản."
+        },
+        {
+          "key": "B",
+          "text": "Phế nang."
+        },
+        {
+          "key": "C",
+          "text": "Màng phế nang mao mạch."
+        },
+        {
+          "key": "D",
+          "text": "Các mô xung quanh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q47",
+      "ordinal": 47,
+      "prompt": "Vai trò của H+ trong điều hòa hoạt động hô hấp là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác dụng lên vùng cảm ứng hoá học trung ương và ngoại biên."
+        },
+        {
+          "key": "B",
+          "text": "H+ giảm làm tăng thông khí phế nang."
+        },
+        {
+          "key": "C",
+          "text": "H+ tăng làm giảm thông khí phế nang."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q48",
+      "ordinal": 48,
+      "prompt": "Đặc điểm sinh lý liên quan đến cơ chế khó thở ở bệnh nhân hen phế quản là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự kích thích của thần kinh giao cảm"
+        },
+        {
+          "key": "B",
+          "text": "Sự co thắt của cơ Reissessen"
+        },
+        {
+          "key": "C",
+          "text": "Lưu lượng khí giảm chủ yếu ở thì hít vào"
+        },
+        {
+          "key": "D",
+          "text": "Sự dãn nở của phế nang"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q49",
+      "ordinal": 49,
+      "prompt": "Trung tâm điều chỉnh thở ở vị trí nào của hành não:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lưng hành não"
+        },
+        {
+          "key": "B",
+          "text": "Phần bụng bên hành não"
+        },
+        {
+          "key": "C",
+          "text": "Phần lưng phía trên của cầu não"
+        },
+        {
+          "key": "D",
+          "text": "Ở gần trung tâm hít vào"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q50",
+      "ordinal": 50,
+      "prompt": "Vai trò của CO2 trong điều hòa hoạt động hô hấp là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác dụng lên vùng cảm ứng hoá học trung ương và ngoại biên."
+        },
+        {
+          "key": "B",
+          "text": "Ở nồng độ thấp không ảnh hưởng đến hô hấp."
+        },
+        {
+          "key": "C",
+          "text": "Nồng độ thấp gây kích thích và duy trì hô hấp."
+        },
+        {
+          "key": "D",
+          "text": "Khi CO2 là giảm thông khí phế nang."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q51",
+      "ordinal": 51,
+      "prompt": "Áp suất âm của khoang màng phổi có đặc điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là áp suất tồn tại tại các phế nang."
+        },
+        {
+          "key": "B",
+          "text": "Luôn luôn cao hơn áp suất khí quyển."
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ nhất ở thì hít vào gắng sức."
+        },
+        {
+          "key": "D",
+          "text": "Được tạo ra do phổi có xu hướng co rút về rốn phổi."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q52",
+      "ordinal": 52,
+      "prompt": "CHỌN CÂU SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường dẫn khí bao gồm đường hô hấp trên và đường hô hấp dưới."
+        },
+        {
+          "key": "B",
+          "text": "Đường dẫn khí có chức năng trao đổi khí và thanh lọc khí bào vệ cơ thể."
+        },
+        {
+          "key": "C",
+          "text": "Đường dẫn khí ở người có khoảng 23 cấp."
+        },
+        {
+          "key": "D",
+          "text": "Từ cấp thứ 12 trở đi thì đường dẫn khí có thêm vai trò trao đổi khí."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q53",
+      "ordinal": 53,
+      "prompt": "Trong điều hòa thông khí phổi, khi [H+] tăng sẽ làm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "pH giảm, tăng thông khí phế nang"
+        },
+        {
+          "key": "B",
+          "text": "pH tăng, giảm thông khí phế nang"
+        },
+        {
+          "key": "C",
+          "text": "pH giảm, giảm thông khí phế nang"
+        },
+        {
+          "key": "D",
+          "text": "pH tăng, tăng thông khí phế nang"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q54",
+      "ordinal": 54,
+      "prompt": "Trong điều hòa thông khí phổi, vị trí của trung tâm hít vào nằm ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lưng hành não"
+        },
+        {
+          "key": "B",
+          "text": "Phần bụng trên hành não"
+        },
+        {
+          "key": "C",
+          "text": "Phần bụng hành não"
+        },
+        {
+          "key": "D",
+          "text": "Phần bụng dưới hành não"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q55",
+      "ordinal": 55,
+      "prompt": "Trong điều hòa thông khí phổi, khi [H+] tăng sẽ làm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "pH giảm, tăng thông khí phế nang"
+        },
+        {
+          "key": "B",
+          "text": "pH tăng, giảm thông khí phế nang"
+        },
+        {
+          "key": "C",
+          "text": "pH giảm, giảm thông khí phế nang"
+        },
+        {
+          "key": "D",
+          "text": "pH tăng, tăng thông khí phế nang"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q56",
+      "ordinal": 56,
+      "prompt": "Ở cử động hít vào gắng sức thì áp suất khoang màng phổi sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đạt giá trị cao nhất"
+        },
+        {
+          "key": "B",
+          "text": "Đạt giá trị âm nhất"
+        },
+        {
+          "key": "C",
+          "text": "Đạt giá trị dương nhất"
+        },
+        {
+          "key": "D",
+          "text": "Không còn giá trị áp suất âm"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q57",
+      "ordinal": 57,
+      "prompt": "Thành phần của chất hoạt diện surfactant không bao gồm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dipalmitol phosphatidyl cholin"
+        },
+        {
+          "key": "B",
+          "text": "Acetyl luline"
+        },
+        {
+          "key": "C",
+          "text": "Surfactant protein"
+        },
+        {
+          "key": "D",
+          "text": "Ca2+"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q58",
+      "ordinal": 58,
+      "prompt": "Yếu tố làm giảm tích tụ dịch phù trong bệnh lý phù phổi cấp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ Reissessen"
+        },
+        {
+          "key": "B",
+          "text": "Cơ hoành"
+        },
+        {
+          "key": "C",
+          "text": "Chất Surfactant"
+        },
+        {
+          "key": "D",
+          "text": "Chất Renin Angiotensin"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q59",
+      "ordinal": 59,
+      "prompt": "Giai đoạn trao đổi khí ngoài phổi có đặc điểm sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là quá trình trao đổi khí giữa phế nang và khí quyển"
+        },
+        {
+          "key": "B",
+          "text": "Khí di chuyển từ nơi có thể tích cao đến nơi có thể tích thấp"
+        },
+        {
+          "key": "C",
+          "text": "Trong thì hít vào thì áp suất phế nang lớn hơn áp suất khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Trong thì thở ra thì áp suất phế nang lớn hơn áp suất mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q60",
+      "ordinal": 60,
+      "prompt": "Áp suất âm trong khoang màng phổi có đặc điểm :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là áp suất trong khoang màng phổi."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất khí quyển luôn luôn âm hơn áp suất này."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất âm màng phổi âm nhất lúc thở ra gắng sức."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q61",
+      "ordinal": 61,
+      "prompt": "Trong cử động hít vào bình thường, chủ yếu thay đổi kích thước lồng ngực theo chiều:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trên dưới và chiều ngang"
+        },
+        {
+          "key": "B",
+          "text": "Chiều ngang và chiều trước sau"
+        },
+        {
+          "key": "C",
+          "text": "Chiều trên dưới và chiều trước sau"
+        },
+        {
+          "key": "D",
+          "text": "Chiều trên dưới, chiều ngang và chiều trước sau."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q62",
+      "ordinal": 62,
+      "prompt": "Giai đoạn thông khí phổi còn gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giai đoạn trao đổi khí tại phổi"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn trao đổi khí ngoài phổi"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn vận chuyển khí trong máu"
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn hô hấp tế bào"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q63",
+      "ordinal": 63,
+      "prompt": "Đặc điểm áp suất âm màng phổi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất này xuất hiện trong phế nang"
+        },
+        {
+          "key": "B",
+          "text": "Áp suất này luôn luôn lớn hơn khí quyển"
+        },
+        {
+          "key": "C",
+          "text": "Áp suất này thay đổi trong bệnh lý tràn dịch màng phổi"
+        },
+        {
+          "key": "D",
+          "text": "Áp suất này không ảnh hưởng đến áp suất phế nang."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q64",
+      "ordinal": 64,
+      "prompt": "Điều hòa hoạt động hô hấp thông qua các trung tâm điều hòa sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung tâm hít vào, trung tâm thở ra, trung tâm lý hóa và trung tâm nhận cảm hóa học."
+        },
+        {
+          "key": "B",
+          "text": "Trung tâm ức chế, trung tâm thở ra, trung tâm điều chỉnh thở và trung tâm nhận cảm hóa học."
+        },
+        {
+          "key": "C",
+          "text": "Trung tâm hít vào, trung tâm hưng phấn, trung tâm điều chỉnh thở và trung tâm nhận cảm hóa học."
+        },
+        {
+          "key": "D",
+          "text": "Trung tâm hít vào, trung tâm thở ra, trung tâm điều chỉnh thở và trung tâm nhận cảm hóa học."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q65",
+      "ordinal": 65,
+      "prompt": "Vai trò chính của chất surfactant là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ảnh hưởng lên sự ổn định của phế nang"
+        },
+        {
+          "key": "B",
+          "text": "Ảnh hưởng lên sự trao đổi khí (hòa tan khí)"
+        },
+        {
+          "key": "C",
+          "text": "Giảm sức căng bề mặt của lớp dịch lót phế nang 2-14 lần"
+        },
+        {
+          "key": "D",
+          "text": "Ảnh hưởng lên việc ngăn sự tích tụ dịch phù trong phế nang"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q66",
+      "ordinal": 66,
+      "prompt": "Chọn câu sai: Quá trình trao đổi khí tại phổi có đặc điểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi di chuyển từ nơi có áp suất thấp đến nơi có áp suất cao"
+        },
+        {
+          "key": "B",
+          "text": "Là quá trình trao đổi khí giữa phế nang và khí trong mao mạch"
+        },
+        {
+          "key": "C",
+          "text": "Muốn đem khí từ khí quyển vào phế nang"
+        },
+        {
+          "key": "D",
+          "text": "Muốn đưa khí từ phế nang ra ngoài khí quyển"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q67",
+      "ordinal": 67,
+      "prompt": "Áp suất âm màng phổi có đặc điểm nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là áp suất ở khoang màng phổi"
+        },
+        {
+          "key": "B",
+          "text": "Không ảnh hưởng đến sự giãn nở phế nang"
+        },
+        {
+          "key": "C",
+          "text": "Không nhất thiết phải nhỏ hơn áp suất khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Có giá trị âm nhất khi thở ra gắng sức"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q68",
+      "ordinal": 68,
+      "prompt": "Sự xứng hợp giữa hô hấp và tuần hoàn có đặc điểm sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giúp quá trình trao đổi khí đạt được tốt nhất."
+        },
+        {
+          "key": "B",
+          "text": "Làm giảm sức căng bề mặt lớp dịch lót phế nang."
+        },
+        {
+          "key": "C",
+          "text": "Trong vận động VA/Q sẽ đạt giá trị thấp nhất."
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ VA/Q tốt nhất là 1,8."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q69",
+      "ordinal": 69,
+      "prompt": "Vận tốc khuếch tán (VKT) tại màng phế nang mao mạch tỉ lệ nghịch với :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khuynh áp khí 2 bên màng"
+        },
+        {
+          "key": "B",
+          "text": "Diện tích màng trao đổi"
+        },
+        {
+          "key": "C",
+          "text": "Chiều dày màng trao đổi"
+        },
+        {
+          "key": "D",
+          "text": "Độ hòa tan của khí trong nước"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q70",
+      "ordinal": 70,
+      "prompt": "Yếu tố nào ảnh hưởng lên ái lực của Hb đối với O2, chọn câu sai:",
+      "options": [
+        {
+          "key": "A",
+          "text": "CO2 tăng, pH giảm"
+        },
+        {
+          "key": "B",
+          "text": "Giảm ái lực, đường cong Barcroft lệch phải"
+        },
+        {
+          "key": "C",
+          "text": "Tăng ái lực, đường cong Barcsoft lệch trái"
+        },
+        {
+          "key": "D",
+          "text": "CO2 giảm, pH tăng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q71",
+      "ordinal": 71,
+      "prompt": "Dạng chuyên chở CO2 trong máu nào chiếm tỉ lệ lớn nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbamin"
+        },
+        {
+          "key": "B",
+          "text": "Hòa tan"
+        },
+        {
+          "key": "C",
+          "text": "Tự do"
+        },
+        {
+          "key": "D",
+          "text": "HCO3-"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q72",
+      "ordinal": 72,
+      "prompt": "Trao đổi khí tại phổi là quá trình trao đổi khí giữa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khí quyển và phổi"
+        },
+        {
+          "key": "B",
+          "text": "Phổi và phế nang"
+        },
+        {
+          "key": "C",
+          "text": "Phế nang và mạch máu"
+        },
+        {
+          "key": "D",
+          "text": "Khí quyển và mạch máu"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q73",
+      "ordinal": 73,
+      "prompt": "Cơ chế giúp quá trình trao đổi khí tại phổi xảy ra là do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự khuếch tán chủ động từ nơi có áp suất cao đến nơi có áp suất thấp."
+        },
+        {
+          "key": "B",
+          "text": "Sự khuếch tán thụ động từ nơi có áp suất cao đến nơi có áp suất thấp."
+        },
+        {
+          "key": "C",
+          "text": "Sự khuếch tán chủ động từ nơi có áp suất thấp đến nơi có áp suất cao."
+        },
+        {
+          "key": "D",
+          "text": "Sự khuếch tán thụ động từ nơi có áp suất thấp đến nơi có áp suất cao."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "ho-hap-q74",
+      "ordinal": 74,
+      "prompt": "Các thông số đánh giá khả năng chứa đựng của phổi, chọn câu sai:",
+      "options": [
+        {
+          "key": "A",
+          "text": "IC, VC, FRC"
+        },
+        {
+          "key": "B",
+          "text": "IRV, ERV, TLC"
+        },
+        {
+          "key": "C",
+          "text": "FRC, ERV, FEV1"
+        },
+        {
+          "key": "D",
+          "text": "IC, VC, ERV"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q75",
+      "ordinal": 75,
+      "prompt": "Trong hô hấp ký, chỉ số IC là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dung tích cặn chức năng"
+        },
+        {
+          "key": "B",
+          "text": "Dung tích sống"
+        },
+        {
+          "key": "C",
+          "text": "Dung tích hít vào"
+        },
+        {
+          "key": "D",
+          "text": "Dung tích toàn phổi"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q76",
+      "ordinal": 76,
+      "prompt": "Các thông số đánh giá khả năng chứa đựng của phổi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích, trọng lượng"
+        },
+        {
+          "key": "B",
+          "text": "Dung tích , dung lượng"
+        },
+        {
+          "key": "C",
+          "text": "Trọng lượng, dung tích"
+        },
+        {
+          "key": "D",
+          "text": "Dung tích, thể tích"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q77",
+      "ordinal": 77,
+      "prompt": "Đánh giá khả năng khuếch tán khí qua màng phế nang mao mạch thực tế lâm sàng chủ yếu dựa vào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "DLCO"
+        },
+        {
+          "key": "B",
+          "text": "DLO2"
+        },
+        {
+          "key": "C",
+          "text": "DLCO2"
+        },
+        {
+          "key": "D",
+          "text": "DLNO"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q78",
+      "ordinal": 78,
+      "prompt": "Thông số được sử dụng để đánh giá tình trạng thông thoáng của đường dẫn khí",
+      "options": [
+        {
+          "key": "A",
+          "text": "TV"
+        },
+        {
+          "key": "B",
+          "text": "VC"
+        },
+        {
+          "key": "C",
+          "text": "TLC"
+        },
+        {
+          "key": "D",
+          "text": "FEV1"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q79",
+      "ordinal": 79,
+      "prompt": "Trị số bình thường của DLO2:",
+      "options": [
+        {
+          "key": "A",
+          "text": "21 mL/phút/mmHg"
+        },
+        {
+          "key": "B",
+          "text": "31 mL/phút/mmHg"
+        },
+        {
+          "key": "C",
+          "text": "41 mL/phút/mmHg"
+        },
+        {
+          "key": "D",
+          "text": "51 mL/phút/mmHg"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q80",
+      "ordinal": 80,
+      "prompt": "Thăm dò chức năng giúp đánh giá giai đoạn 2 của quá trình sinh lý hô hấp là :",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đo hô hấp ký"
+        },
+        {
+          "key": "B",
+          "text": "Đo IOS"
+        },
+        {
+          "key": "C",
+          "text": "Đo DLO2"
+        },
+        {
+          "key": "D",
+          "text": "Đo Khí máu động mạch"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "ho-hap-q81",
+      "ordinal": 81,
+      "prompt": "Ý nghĩa nhóm thông số lưu lượng trong hô hấp ký:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đánh giá mức độ thông thoáng đường dẫn khí"
+        },
+        {
+          "key": "B",
+          "text": "Đánh giá tình trạng rối loạn thông khí hạn chế của phổi"
+        },
+        {
+          "key": "C",
+          "text": "Đánh giá tình trạng lưu lượng RV"
+        },
+        {
+          "key": "D",
+          "text": "Đánh giá khả năng khuếch tán khí tại phổi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q82",
+      "ordinal": 82,
+      "prompt": "Giai đoạn trao đổi khí ngoài phổi có đặc điểm sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là quá trình trao đổi khí giữa phế nang và khí quyển"
+        },
+        {
+          "key": "B",
+          "text": "Khí di chuyển từ nơi có thể tích cao đến nơi có thể tích thấp"
+        },
+        {
+          "key": "C",
+          "text": "Trong thì hít vào thì áp suất phế nang lớn hơn áp suất khí quyển"
+        },
+        {
+          "key": "D",
+          "text": "Trong thì thở ra thì áp suất phế nang lớn hơn áp suất mao mạch"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "ho-hap-q83",
+      "ordinal": 83,
+      "prompt": "Dạng chuyên chở CO2 trong máu nào chiếm tỉ lệ lớn nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbamin"
+        },
+        {
+          "key": "B",
+          "text": "Hòa tan"
+        },
+        {
+          "key": "C",
+          "text": "Tự do"
+        },
+        {
+          "key": "D",
+          "text": "HCO3-"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "ho-hap-q84",
+      "ordinal": 84,
+      "prompt": "Tại màng phế nang mao mạch khả năng khuếch tán của O2 so với CO2 là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cao hơn 20 lần"
+        },
+        {
+          "key": "B",
+          "text": "Thấp hơn 20 lần"
+        },
+        {
+          "key": "C",
+          "text": "Cao hơn 10 lần"
+        },
+        {
+          "key": "D",
+          "text": "Thấp hơn 10 lần"
+        }
+      ],
+      "correctKey": "B"
+    }
+  ]
+}

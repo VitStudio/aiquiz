@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Data Builder Dashboard</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: Inter, Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    h1 { margin: 0 0 16px; font-size: 24px; }
+    .panel { background: #111827; border: 1px solid #334155; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+    .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    button { background: #2563eb; border: none; color: #fff; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+    button.secondary { background: #334155; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .muted { color: #94a3b8; font-size: 13px; }
+    #log { background: #020617; border: 1px solid #334155; border-radius: 8px; padding: 10px; min-height: 150px; white-space: pre-wrap; font-family: Consolas, monospace; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid #334155; padding: 8px; text-align: left; }
+    .ok { color: #4ade80; }
+    .warn { color: #fbbf24; }
+    .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: #1e293b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Build Quiz Data Dashboard</h1>
+
+    <div class="panel">
+      <div class="row">
+        <input id="md-files" type="file" accept=".md" multiple>
+        <button id="build-btn">Build JSON</button>
+        <button id="download-manifest" class="secondary" disabled>Tải manifest.json</button>
+        <button id="download-all" class="secondary" disabled>Tải tất cả chapter JSON</button>
+      </div>
+      <p class="muted">Chọn các file markdown trong thư mục <code>data/</code> rồi bấm Build.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Log</h3>
+      <div id="log"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Kết quả chapter</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Chapter</th>
+            <th>Source</th>
+            <th>Expected</th>
+            <th>Actual</th>
+            <th>Status</th>
+            <th>Download</th>
+          </tr>
+        </thead>
+        <tbody id="result-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const CHAPTERS = [
+      { id: "ho-hap", title: "HO HAP", count: 84, aliases: ["hohap", "ho-hap", "ho_hap"] },
+      { id: "mach-mau", title: "MACH MAU", count: 52, aliases: ["machmau", "mach-mau", "mach_mau"] },
+      { id: "mau", title: "MAU", count: 50, aliases: ["mau"] },
+      { id: "sinh-san", title: "SINH SAN", count: 145, aliases: ["sinhsan", "sinh-san", "sinh_san"] },
+      { id: "tiet-nieu", title: "TIET NIEU", count: 199, aliases: ["tietnieu", "tiet-nieu", "tiet_nieu"] },
+      { id: "tieu-hoa", title: "TIEU HOA", count: 76, aliases: ["tieuhoa", "tieu-hoa", "tieu_hoa"] },
+      { id: "tim", title: "TIM", count: 487, aliases: ["tim"] }
+    ];
+
+    const state = { chapterJsonById: {}, manifest: null };
+    const mdInput = document.getElementById("md-files");
+    const buildBtn = document.getElementById("build-btn");
+    const logEl = document.getElementById("log");
+    const resultBody = document.getElementById("result-body");
+    const downloadManifestBtn = document.getElementById("download-manifest");
+    const downloadAllBtn = document.getElementById("download-all");
+
+    function log(message) {
+      logEl.textContent += `${message}\n`;
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    function normalizeVietnamese(text) {
+      return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D");
+    }
+
+    function normalizeForMatch(text) {
+      return normalizeVietnamese(text).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    }
+
+    function cleanText(text) {
+      return text.replace(/\*\*/g, "").replace(/^[\s>*-]+/, "").replace(/\s+/g, " ").trim();
+    }
+
+    function parseOptionLine(rawLine) {
+      const line = cleanText(rawLine);
+      const match = line.match(/^([A-Z])[\.\)\:\-]\s*(.+)$/i);
+      if (!match) return null;
+      return { key: match[1].toUpperCase(), text: cleanText(match[2]), isBold: /\*\*/.test(rawLine) };
+    }
+
+    function parseQuestionHeader(rawLine) {
+      const line = cleanText(rawLine);
+      const normalized = normalizeForMatch(line);
+      const match = normalized.match(/^cau(?: hoi)? (\d+)\s*[:.)-]?\s*(.*)$/i);
+      if (!match) return null;
+      const ordinal = Number(match[1]);
+      const promptRegex = new RegExp(`^\\s*\\**\\s*c[âa]u(?:\\s*h[oỏ]i)?\\s*${ordinal}\\s*[:.)-]?\\s*`, "i");
+      const prompt = cleanText(line.replace(promptRegex, ""));
+      return { ordinal, prompt: prompt || line };
+    }
+
+    function finalizeQuestion(question, warnings, chapterId) {
+      if (!question) return null;
+      if (question.options.length !== 4) {
+        warnings.push(`[${chapterId}] Cau ${question.ordinal}: khong du 4 lua chon (co ${question.options.length}).`);
+      }
+      if (!question.correctKey) {
+        warnings.push(`[${chapterId}] Cau ${question.ordinal}: khong xac dinh duoc dap an dung.`);
+      }
+      return {
+        id: `${chapterId}-q${question.ordinal}`,
+        ordinal: question.ordinal,
+        prompt: question.prompt,
+        options: question.options.map((opt) => ({ key: opt.key, text: opt.text })),
+        correctKey: question.correctKey || null
+      };
+    }
+
+    function parseMarkdownChapter(content, chapter) {
+      const warnings = [];
+      const lines = content.split(/\r?\n/);
+      const questions = [];
+      let currentQuestion = null;
+
+      for (const lineRaw of lines) {
+        const rawLine = lineRaw.replace(/\u00a0/g, " ");
+        if (!rawLine.trim()) continue;
+        const header = parseQuestionHeader(rawLine);
+        if (header) {
+          const finalized = finalizeQuestion(currentQuestion, warnings, chapter.id);
+          if (finalized) questions.push(finalized);
+          currentQuestion = { ordinal: header.ordinal, prompt: header.prompt, options: [], correctKey: null };
+          continue;
+        }
+        if (!currentQuestion) continue;
+        const option = parseOptionLine(rawLine);
+        if (!option) continue;
+        const idx = currentQuestion.options.findIndex((x) => x.key === option.key);
+        if (idx === -1) currentQuestion.options.push(option);
+        else if (!currentQuestion.options[idx].text && option.text) currentQuestion.options[idx] = option;
+        if (option.isBold && !currentQuestion.correctKey) currentQuestion.correctKey = option.key;
+      }
+
+      const finalized = finalizeQuestion(currentQuestion, warnings, chapter.id);
+      if (finalized) questions.push(finalized);
+      return { questions, warnings };
+    }
+
+    function resolveChapterSource(chapter, mdMap) {
+      const aliases = chapter.aliases.map((a) => normalizeForMatch(a));
+      const names = Array.from(mdMap.keys());
+      for (const name of names) {
+        const normalized = normalizeForMatch(name.replace(/\.md$/i, ""));
+        if (aliases.includes(normalized)) return name;
+      }
+      for (const name of names) {
+        const normalized = normalizeForMatch(name.replace(/\.md$/i, ""));
+        if (aliases.some((a) => normalized.includes(a))) return name;
+      }
+      return null;
+    }
+
+    function downloadJson(filename, data) {
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function renderTable(chapters) {
+      resultBody.innerHTML = chapters.map((c) => {
+        const status = c.available ? (c.actualCount === c.expectedCount ? "OK" : "WARN") : "MISSING";
+        const statusClass = status === "OK" ? "ok" : "warn";
+        return `<tr>
+          <td>${c.id}</td>
+          <td>${c.source || "-"}</td>
+          <td>${c.expectedCount}</td>
+          <td>${c.actualCount}</td>
+          <td><span class="badge ${statusClass}">${status}</span></td>
+          <td>${c.available ? `<button class="secondary" data-download="${c.id}">JSON</button>` : "-"}</td>
+        </tr>`;
+      }).join("");
+      resultBody.querySelectorAll("button[data-download]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const chapterId = btn.dataset.download;
+          const json = state.chapterJsonById[chapterId];
+          if (json) downloadJson(`${chapterId}.json`, json);
+        });
+      });
+    }
+
+    async function readSelectedMdFiles() {
+      const files = Array.from(mdInput.files || []).filter((f) => f.name.toLowerCase().endsWith(".md"));
+      const mdMap = new Map();
+      for (const file of files) {
+        const text = await file.text();
+        mdMap.set(file.name, text);
+      }
+      return mdMap;
+    }
+
+    buildBtn.addEventListener("click", async () => {
+      logEl.textContent = "";
+      resultBody.innerHTML = "";
+      state.chapterJsonById = {};
+      state.manifest = null;
+      downloadManifestBtn.disabled = true;
+      downloadAllBtn.disabled = true;
+
+      const mdMap = await readSelectedMdFiles();
+      if (mdMap.size === 0) {
+        log("Chua co file .md nao duoc chon.");
+        return;
+      }
+
+      const warnings = [];
+      const chapters = [];
+      log(`Dang build tu ${mdMap.size} file markdown...`);
+
+      for (const chapter of CHAPTERS) {
+        const sourceName = resolveChapterSource(chapter, mdMap);
+        const meta = {
+          id: chapter.id,
+          title: chapter.title,
+          expectedCount: chapter.count,
+          source: sourceName ? `data/${sourceName}` : null,
+          data: `data/generated/${chapter.id}.json`,
+          available: false,
+          actualCount: 0
+        };
+        if (!sourceName) {
+          warnings.push(`[${chapter.id}] Khong tim thay file markdown tuong ung.`);
+          chapters.push(meta);
+          continue;
+        }
+        const parsed = parseMarkdownChapter(mdMap.get(sourceName), chapter);
+        warnings.push(...parsed.warnings);
+        const chapterJson = {
+          chapterId: chapter.id,
+          chapterTitle: chapter.title,
+          expectedCount: chapter.count,
+          actualCount: parsed.questions.length,
+          questions: parsed.questions
+        };
+        state.chapterJsonById[chapter.id] = chapterJson;
+        meta.available = true;
+        meta.actualCount = parsed.questions.length;
+        chapters.push(meta);
+        log(`[${chapter.id}] parsed ${parsed.questions.length} cau.`);
+      }
+
+      state.manifest = { generatedAt: new Date().toISOString(), chapters, warnings };
+      renderTable(chapters);
+      warnings.forEach((w) => log(`WARN: ${w}`));
+      if (warnings.length === 0) log("Build xong, khong co canh bao.");
+      downloadManifestBtn.disabled = false;
+      downloadAllBtn.disabled = false;
+    });
+
+    downloadManifestBtn.addEventListener("click", () => {
+      if (state.manifest) downloadJson("manifest.json", state.manifest);
+    });
+
+    downloadAllBtn.addEventListener("click", () => {
+      Object.entries(state.chapterJsonById).forEach(([chapterId, json]) => {
+        downloadJson(`${chapterId}.json`, json);
+      });
+      if (state.manifest) downloadJson("manifest.json", state.manifest);
+    });
+  </script>
+</body>
+</html>

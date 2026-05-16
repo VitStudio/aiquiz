@@ -1,0 +1,1208 @@
+{
+  "chapterId": "tim-part-1-3",
+  "chapterTitle": "Tim phần 1 (201-250)",
+  "expectedCount": 50,
+  "actualCount": 50,
+  "questions": [
+    {
+      "id": "tim-q201",
+      "ordinal": 201,
+      "prompt": "Sự khử cực của tâm nhĩ và tâm thất sẽ xảy ra gần như đồng thời nếu xung động từ nhĩ xuống thất không đi qua",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các bó liên nút."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Nhánh phải và trái."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q202",
+      "ordinal": 202,
+      "prompt": "Lượng máu ứ đọng trong tâm thất sau giai đoạn tâm thất thu sẽ tăng lên khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lực co cơ tim hoặc tăng sức cản bên ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Tăng lực cơ tim hoặc giảm sức cản bên ngoài."
+        },
+        {
+          "key": "C",
+          "text": "Giảm lực co cơ tim hoặc giảm sức cản bên ngoài."
+        },
+        {
+          "key": "D",
+          "text": "Giảm lực co cơ tim hoặc tăng sức cản bên ngoài."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q203",
+      "ordinal": 203,
+      "prompt": "Lượng máu ứ đọng trong tâm thất sau giai đoạn tâm thất thu sẽ giảm khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lực co cơ tim hoặc tăng sức cản bên ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Tăng lực cơ tim hoặc giảm sức cản bên ngoài."
+        },
+        {
+          "key": "C",
+          "text": "Giảm lực co cơ tim hoặc giảm sức cản bên ngoài."
+        },
+        {
+          "key": "D",
+          "text": "Giảm lực co cơ tim hoặc tăng sức cản bên ngoài."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q204",
+      "ordinal": 204,
+      "prompt": "Trong suy tim, lượng máu ứ đọng lại trong tâm thất sau giai đoạn tâm thất thu thường trên",
+      "options": [
+        {
+          "key": "A",
+          "text": "20mL."
+        },
+        {
+          "key": "B",
+          "text": "30mL."
+        },
+        {
+          "key": "C",
+          "text": "40mL."
+        },
+        {
+          "key": "D",
+          "text": "50mL."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q205",
+      "ordinal": 205,
+      "prompt": "Giai đoạn tâm thất trương kéo dài",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhỏ hơn giai đoạn tâm trương toàn bộ."
+        },
+        {
+          "key": "B",
+          "text": "Tương đương giai đoạn tâm trương toàn bộ."
+        },
+        {
+          "key": "C",
+          "text": "Từ thời kỳ đổ đầy thất đến hết tâm nhĩ thu."
+        },
+        {
+          "key": "D",
+          "text": "Bằng thời kỳ tâm trương toàn bộ + tâm nhĩ thu."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q206",
+      "ordinal": 206,
+      "prompt": "Giai đoạn tâm trương toàn bộ kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,1 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,3 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,4 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,8 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q207",
+      "ordinal": 207,
+      "prompt": "Trong chu chuyển tim, con số 0,4 giây gợi ý đến giai đoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất thu."
+        },
+        {
+          "key": "C",
+          "text": "Tống máu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q208",
+      "ordinal": 208,
+      "prompt": "Giai đoạn tâm trương toàn bộ có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gồm 3 thời kỳ, mỗi thời kỳ có 2 thì."
+        },
+        {
+          "key": "B",
+          "text": "Gồm 3 thời kỳ, thời kỳ đầu có 2 thì."
+        },
+        {
+          "key": "C",
+          "text": "Gồm 2 thời kỳ, thời kỳ đầu có 2 thì."
+        },
+        {
+          "key": "D",
+          "text": "Gồm 2 thời kỳ, thời kỳ sau có 2 thì."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q209",
+      "ordinal": 209,
+      "prompt": "Khi so sánh giai đoạn tâm thất thu và tâm trương toàn bộ có thể rút ra nhận xét sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gần giống nhau về tiến trình nhưng ngược nhau về kết quả ở từng bước."
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn tâm thất thu kéo dài hơn giai đoạn tâm trương toàn bộ."
+        },
+        {
+          "key": "C",
+          "text": "Đều mở đầu bằng sự thay đổi lượng máu từ từ và kết thúc là đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Lượng máu trong tâm thất đầu thì tâm thất thu bằng lượng máu cuối thì tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q210",
+      "ordinal": 210,
+      "prompt": "Trong suốt một chu chuyển tim, tâm thất trở thành một buồng kín",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 lần."
+        },
+        {
+          "key": "B",
+          "text": "2 lần."
+        },
+        {
+          "key": "C",
+          "text": "3 lần."
+        },
+        {
+          "key": "D",
+          "text": "4 lần."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q211",
+      "ordinal": 211,
+      "prompt": "Trong chu chuyển tim, khi tâm thất trở thành một buồng kín thì trong buồng đó",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích máu và áp suất không thay đổi."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích máu và áp suất đều thay đổi."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích máu thay đổi, áp suất không thay đổi."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích máu không thay đổi, áp suất thay đổi."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q212",
+      "ordinal": 212,
+      "prompt": "Đường dẫn truyền chính thức từ nhĩ xuống thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q213",
+      "ordinal": 213,
+      "prompt": "Chọn phát biểu đúng về giai đoạn tâm thất trương",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời gian tâm thất trương kéo dài hơn tâm nhĩ trương."
+        },
+        {
+          "key": "B",
+          "text": "Khi tâm thất bắt đầu giãn thì tâm nhĩ cũng bắt đầu co."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu về thất thụ động nhiều hơn chủ động."
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn tâm thất trương bằng giai đoạn tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q214",
+      "ordinal": 214,
+      "prompt": "Tâm thất ở thời kỳ dãn đẳng tích",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất tăng, lượng máu không đổi."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất giảm, lượng máu không đổi."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất không đổi, lượng máu tăng."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất không đổi, lượng máu giảm."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q215",
+      "ordinal": 215,
+      "prompt": "Lượng máu trong tâm thất ở thời kỳ dãn đẳng tích khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "30mL."
+        },
+        {
+          "key": "B",
+          "text": "50mL."
+        },
+        {
+          "key": "C",
+          "text": "70mL."
+        },
+        {
+          "key": "D",
+          "text": "90mL."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q216",
+      "ordinal": 216,
+      "prompt": "Van nhĩ-thất bắt đầu mở vào đầu thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "B",
+          "text": "Đổ đầy thất."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "D",
+          "text": "Tăng áp."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q217",
+      "ordinal": 217,
+      "prompt": "Lượng máu được hút từ tâm nhĩ xuống tâm thất chiếm khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "30% lượng máu về thất."
+        },
+        {
+          "key": "B",
+          "text": "50% lượng máu về thất."
+        },
+        {
+          "key": "C",
+          "text": "70% lượng máu về thất."
+        },
+        {
+          "key": "D",
+          "text": "90% lượng máu về thất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q218",
+      "ordinal": 218,
+      "prompt": "Máu từ nhĩ xuống thất chủ yếu trong thời kỳ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tống máu."
+        },
+        {
+          "key": "C",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q219",
+      "ordinal": 219,
+      "prompt": "Thời kỳ tâm trương toàn bộ được kết thúc bởi hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tống máu nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất tâm nhĩ và tâm thất bằng nhau."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thất bắt đầu co."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q220",
+      "ordinal": 220,
+      "prompt": "70% lượng máu từ nhĩ xuống thất xảy ra ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thời kỳ tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Thời kỳ đổ đầy thất."
+        },
+        {
+          "key": "C",
+          "text": "Thì đổ đầy thất nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Thì đổ đầy thất chậm."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q221",
+      "ordinal": 221,
+      "prompt": "Diễn tiến của giai đoạn tâm trương toàn bộ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dãn đẳng tích  đổ đầy thất nhanh  đổ đầy thất chậm."
+        },
+        {
+          "key": "B",
+          "text": "Dãn đẳng tích  đổ đầy thất chậm  đổ đầy thất nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Đổ đầy thất nhanh  đổ đầy thất chậm  dãn đẳng tích."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất chậm  đổ đầy thất nhanh  dãn đẳng tích."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q222",
+      "ordinal": 222,
+      "prompt": "Từ “toàn bộ” trong “tâm trương toàn bộ” có nghĩa",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn bộ máu từ tâm nhĩ được đưa xuống tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Áp suất trong tâm thất thay đổi đến biên độ tối đa."
+        },
+        {
+          "key": "C",
+          "text": "Khả năng chứa máu của tâm thất đạt cực đại."
+        },
+        {
+          "key": "D",
+          "text": "Tâm nhĩ và tâm thất cùng dãn ra."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q223",
+      "ordinal": 223,
+      "prompt": "Đặc điểm cấu tạo cơ tâm nhĩ cho thấy",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng dãn tốt hơn co, hoạt động như bình chứa."
+        },
+        {
+          "key": "B",
+          "text": "Khả năng dãn tốt hơn co, hoạt động như cái bơm."
+        },
+        {
+          "key": "C",
+          "text": "Khả năng co tốt hơn dãn, hoạt động như bình chứa."
+        },
+        {
+          "key": "D",
+          "text": "Khả năng co tốt hơn dãn, hoạt động như cái bơm."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q224",
+      "ordinal": 224,
+      "prompt": "Vị trí và kích thước của bó His được mô tả như sau",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó ngắn ở phần trên vách liên thất và lệch về bên trái."
+        },
+        {
+          "key": "B",
+          "text": "Bó ngắn ở phần trên vách liên thất và lệch về bên phải."
+        },
+        {
+          "key": "C",
+          "text": "Bó dài đến giữa vách liên thất và lệch về bên trái."
+        },
+        {
+          "key": "D",
+          "text": "Bó dài hết chiều dài vách liên thất và lệch về bên phải."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q225",
+      "ordinal": 225,
+      "prompt": "Về phương diện lâm sàng, chu kỳ hoạt động tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có 3 giai đoạn\\: tâm nhĩ thu, tâm thất thu, tâm trương toàn bộ."
+        },
+        {
+          "key": "B",
+          "text": "Tâm nhĩ thu được ghép vào tâm thất thu và gọi chung là tâm thu."
+        },
+        {
+          "key": "C",
+          "text": "Diễn tiến thành 2 pha theo hoạt động co và dãn của tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Thời gian rút ngắn hơn so với chu chuyển tim trong sinh lý."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q226",
+      "ordinal": 226,
+      "prompt": "Về phương diện lâm sàng, thời gian của giai đoạn tâm thu và tâm trương lần lượt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,3 giây và 0,4 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,3 giây và 0,5 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,4 giây và 0,4 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,5 giây và 0,3 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q227",
+      "ordinal": 227,
+      "prompt": "Thể tích cuối tâm trương là lượng máu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ tâm nhĩ xuống tâm thất cuối thì tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất sẽ bóp ra động mạch trong một chu kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Tồn đọng lại trong tâm thất sau khi co bóp."
+        },
+        {
+          "key": "D",
+          "text": "Chứa đựng tối đa trong tâm thất trước khi co."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q228",
+      "ordinal": 228,
+      "prompt": "Chọn phát biểu sai về thể tích nhát bóp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Còn gọi là thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Nhỏ hơn thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu tim bơm vào động mạch trong 1 phút."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng 70-90mL, trung bình là 80mL."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q229",
+      "ordinal": 229,
+      "prompt": "Cung lượng tim là thể tích máu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tim đẩy vào động mạch trong 1 phút."
+        },
+        {
+          "key": "B",
+          "text": "Tim bơm ra trong 1 lần co bóp."
+        },
+        {
+          "key": "C",
+          "text": "Đi qua tim trong 1 chu chuyển tim."
+        },
+        {
+          "key": "D",
+          "text": "Tối đa chứa đựng được trong tâm thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q230",
+      "ordinal": 230,
+      "prompt": "Công thức tính cung lượng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích cuối tâm trương x tần số tim trong 1 phút."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích nhát bóp x tần số tim trong 1 phút."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích cuối tâm trương x độ dài chu kỳ tim."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích nhát bóp x chênh lệch áp suất tâm thu và tâm trương."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q231",
+      "ordinal": 231,
+      "prompt": "Cho thể tích cuối tâm trương là 150mL, lượng máu còn lại trong tâm thất sau khi co bóp là 50mL, tần số tim là 65 lần/phút. Tính cung lượng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "3250mL/phút."
+        },
+        {
+          "key": "B",
+          "text": "6500mL/phút. (150-50=100mLx65)"
+        },
+        {
+          "key": "C",
+          "text": "9750mL/phút."
+        },
+        {
+          "key": "D",
+          "text": "13000mL/phút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q232",
+      "ordinal": 232,
+      "prompt": "Thể tích nhát bóp bằng 2/3 thể tích cuối tâm trương, lượng máu còn lại trong tâm thất sau khi co bóp là 30mL, tần số tim là 70 lần/phút. Tính cung lượng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "1400mL/phút."
+        },
+        {
+          "key": "B",
+          "text": "2100mL/phút."
+        },
+        {
+          "key": "C",
+          "text": "4200mL/phút."
+        },
+        {
+          "key": "D",
+          "text": "6300mL/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q233",
+      "ordinal": 233,
+      "prompt": "Ở một người, mỗi chu kỳ hoạt động của tim dài 1 giây, thể tích nhát bóp là 70mL. Tính cung lượng tim của người đó",
+      "options": [
+        {
+          "key": "A",
+          "text": "4,2 lít/phút."
+        },
+        {
+          "key": "B",
+          "text": "4,9 lít/phút."
+        },
+        {
+          "key": "C",
+          "text": "5,6 lít/phút."
+        },
+        {
+          "key": "D",
+          "text": "6,3 lít/phút."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q234",
+      "ordinal": 234,
+      "prompt": "Ở một người, thể tích tâm thu là 70mL, tần số tim là 75 lần/phút, cứ 100mL máu thì vận chuyển được 20mL oxy. Lượng oxy mà tim người đó bơm ra được trong 1 phút là",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,05 lít."
+        },
+        {
+          "key": "B",
+          "text": "1,40 lít."
+        },
+        {
+          "key": "C",
+          "text": "3,80 lít."
+        },
+        {
+          "key": "D",
+          "text": "5,25 lít."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q235",
+      "ordinal": 235,
+      "prompt": "Đường dẫn truyền xung động chạy dưới nội tâm mạc xuống phía bên phải vách liên thất khoảng 1cm. Đây là mô tả đặc điểm của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q236",
+      "ordinal": 236,
+      "prompt": "Với các số liệu về thể tích nhát bóp và tần số tim có thể tính được",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung lượng tim."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tim."
+        },
+        {
+          "key": "C",
+          "text": "Công của tim."
+        },
+        {
+          "key": "D",
+          "text": "Phân suất phụt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q237",
+      "ordinal": 237,
+      "prompt": "Các điều kiện sau làm cung lượng tim tăng, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lo lắng, kích thích."
+        },
+        {
+          "key": "B",
+          "text": "Ăn, vận động, có thai."
+        },
+        {
+          "key": "C",
+          "text": "Nhiệt độ môi trường cao."
+        },
+        {
+          "key": "D",
+          "text": "Chuyển tư thế từ nằm sang đứng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q238",
+      "ordinal": 238,
+      "prompt": "Cung lượng tim sẽ giảm khi tần số tim quá nhanh trên",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "120 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "140 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "160 lần/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q239",
+      "ordinal": 239,
+      "prompt": "Chọn phát biểu sai về các yếu tố ảnh hưởng đến cung lượng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng 30% khi ăn, 70% khi vận động."
+        },
+        {
+          "key": "B",
+          "text": "Giảm khi ngủ và thay đổi tư thế.(không thay đổi khi ngủ)"
+        },
+        {
+          "key": "C",
+          "text": "Giảm trong các bệnh lý suy tim và van tim."
+        },
+        {
+          "key": "D",
+          "text": "Có thể tăng đến 100% khi bị kích thích."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q240",
+      "ordinal": 240,
+      "prompt": "Chỉ số tim được xác lập để",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính cung lượng tim khi không đo được thể tích nhát bóp."
+        },
+        {
+          "key": "B",
+          "text": "Ước lượng tổng thời gian của một chu kỳ hoạt động tim."
+        },
+        {
+          "key": "C",
+          "text": "Đánh giá công làm việc thật sự của tim (công ngoài)."
+        },
+        {
+          "key": "D",
+          "text": "So sánh cung lượng tim của những người khác nhau."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q241",
+      "ordinal": 241,
+      "prompt": "Công thức tính chỉ số tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung lượng tim (CO) chia diện tích da cơ thể (S)."
+        },
+        {
+          "key": "B",
+          "text": "Hiệu áp suất (P) nhân thể tích nhát bóp (SV)."
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ giữa thể tích nhát bóp (SV) với thể tích cuối tâm trương (EDV)."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích nhát bóp (SV) nhân tần số tim (f)."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q242",
+      "ordinal": 242,
+      "prompt": "Chỉ số tim bình thường là",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,5 lít/m2/phút."
+        },
+        {
+          "key": "B",
+          "text": "3,2 lít/m2/phút."
+        },
+        {
+          "key": "C",
+          "text": "4,3 lít/m2/phút."
+        },
+        {
+          "key": "D",
+          "text": "5,6 lít/m2/phút."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q243",
+      "ordinal": 243,
+      "prompt": "Cung lượng tim là tích số của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ số tim và diện tích da cơ thể."
+        },
+        {
+          "key": "B",
+          "text": "Hiệu áp suất tâm thu-tâm trương và công ngoài của một lần tâm thu."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích cuối tâm trương và tần số tim."
+        },
+        {
+          "key": "D",
+          "text": "Công của tim và phân suất phụt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q244",
+      "ordinal": 244,
+      "prompt": "Cung lượng tim là thương số của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ số tim và diện tích da cơ thể."
+        },
+        {
+          "key": "B",
+          "text": "Công ngoài trong 1 phút của tim và hiệu áp suất tâm thu-tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích nhát bóp và thể tích cuối tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích nhát bóp và tần số tim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q245",
+      "ordinal": 245,
+      "prompt": "Chọn phát biểu sai về công của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là tổng năng lượng tim sử dụng trong 1 phút dưới 2 dạng."
+        },
+        {
+          "key": "B",
+          "text": "Công thể tích-áp suất là công động học của dòng máu. (là công ngoài)"
+        },
+        {
+          "key": "C",
+          "text": "Công ngoài dùng để chuyển máu từ chế độ áp suất thấp đến cao."
+        },
+        {
+          "key": "D",
+          "text": "Động năng của dòng máu bình thường chỉ chiếm 1% công của tim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q246",
+      "ordinal": 246,
+      "prompt": "Hệ thống dẫn truyền trong tâm thất trái",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một nhánh chính không chia phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "B",
+          "text": "Một nhánh chính chia 2 phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "C",
+          "text": "Một nhánh chính chia 3 phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "D",
+          "text": "Hai nhánh chính từ bó His sau đó tạo mạng lưới."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q247",
+      "ordinal": 247,
+      "prompt": "Chọn phát biểu đúng về công của tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công thể tích-áp suất chiếm phần nhỏ tổng số công của tim."
+        },
+        {
+          "key": "B",
+          "text": "Công ngoài là năng lượng tiêu hao cho hoạt động co bóp của tim."
+        },
+        {
+          "key": "C",
+          "text": "Công động học dòng máu có công thức W=P x CO."
+        },
+        {
+          "key": "D",
+          "text": "Trong hẹp van động mạch, công của tim sẽ giảm có thể đến 50%."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q248",
+      "ordinal": 248,
+      "prompt": "Thương số của công ngoài trong một phút và công ngoài của một lần tâm thu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tần số tim."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tim."
+        },
+        {
+          "key": "C",
+          "text": "Thời gian một chu chuyển tim."
+        },
+        {
+          "key": "D",
+          "text": "Phân suất phụt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q249",
+      "ordinal": 249,
+      "prompt": "Trong tổng số công do thất thực hiện, công động học của dòng máu bình thường chiếm khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "1%."
+        },
+        {
+          "key": "B",
+          "text": "3%."
+        },
+        {
+          "key": "C",
+          "text": "5%."
+        },
+        {
+          "key": "D",
+          "text": "7%."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q250",
+      "ordinal": 250,
+      "prompt": "Cho các phát biểu về công động học của dòng máu (1) Chính là động năng của dòng máu; (2) Bình thường rất nhỏ nên có thể không cần tính đến; (3) Công thức tính là mv2/2. Đơn vị: khối lượng là gam và vận tốc là cm/giây; Số phát biểu đúng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "D"
+    }
+  ]
+}

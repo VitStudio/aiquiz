@@ -1,0 +1,8 @@
+{
+  "name": "pdf-quiz-builder-api",
+  "version": "1.0.0",
+  "description": "Vercel serverless functions for PDF quiz builder",
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}

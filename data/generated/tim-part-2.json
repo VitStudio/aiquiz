@@ -1,0 +1,5984 @@
+{
+  "chapterId": "tim-part-2",
+  "chapterTitle": "Tim phần 2",
+  "expectedCount": 249,
+  "actualCount": 249,
+  "questions": [
+    {
+      "id": "tim-q1",
+      "ordinal": 1,
+      "prompt": "Trong hẹp van động mạch, tim rất dễ “kiệt sức” do tiêu thụ năng lượng Tăng cao để thực hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích cuối tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tim."
+        },
+        {
+          "key": "C",
+          "text": "Công động học dòng máu."
+        },
+        {
+          "key": "D",
+          "text": "Tiếng tim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q2",
+      "ordinal": 2,
+      "prompt": "Chọn câu đúng nhất. Các tiếng tim có thể nghe được trong điện kiện sinh lý",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1, T2."
+        },
+        {
+          "key": "B",
+          "text": "T1, T2, T3."
+        },
+        {
+          "key": "C",
+          "text": "T1, T2, T4."
+        },
+        {
+          "key": "D",
+          "text": "T1, T2, T3, T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q3",
+      "ordinal": 3,
+      "prompt": "Hai tiếng tim chắc chắn nghe được trong điều kiện sinh lý",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1 và T2."
+        },
+        {
+          "key": "B",
+          "text": "T1 và T3."
+        },
+        {
+          "key": "C",
+          "text": "T2 và T3."
+        },
+        {
+          "key": "D",
+          "text": "T3 và T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q4",
+      "ordinal": 4,
+      "prompt": "Hai tiếng tim rất khó nghe trong điều kiện sinh lý",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1 và T4."
+        },
+        {
+          "key": "B",
+          "text": "T2 và T3."
+        },
+        {
+          "key": "C",
+          "text": "T2 và T4."
+        },
+        {
+          "key": "D",
+          "text": "T3 và T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q5",
+      "ordinal": 5,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T1",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào tâm thất trong thời kỳ đầu tâm trương. (T3)"
+        },
+        {
+          "key": "D",
+          "text": "Máu va vào tâm thất trong thời kỳ cuối tâm trương. (T4)"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q6",
+      "ordinal": 6,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T2",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào tâm thất trong thời kỳ đầu tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "Máu va vào tâm thất trong thời kỳ cuối tâm trương."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q7",
+      "ordinal": 7,
+      "prompt": "Hệ thống dẫn truyền trong tâm thất phải",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một nhánh chính không chia phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "B",
+          "text": "Một nhánh chính chia 2 phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "C",
+          "text": "Một nhánh chính chia 3 phân nhánh sau đó tạo mạng lưới."
+        },
+        {
+          "key": "D",
+          "text": "Hai nhánh chính từ bó His sau đó tạo mạng lưới."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q8",
+      "ordinal": 8,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào tâm thất trong thời kỳ đầu tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "Máu va vào tâm thất trong thời kỳ cuối tâm trương."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q9",
+      "ordinal": 9,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T4",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào tâm thất trong thời kỳ đầu tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "Máu va vào tâm thất trong thời kỳ cuối tâm trương."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q10",
+      "ordinal": 10,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T1 và T2",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng các van tim."
+        },
+        {
+          "key": "B",
+          "text": "Mở các van tim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào thành tim."
+        },
+        {
+          "key": "D",
+          "text": "Máu phụt qua các lỗ van."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q11",
+      "ordinal": 11,
+      "prompt": "Cơ chế chủ yếu tạo ra tiếng tim T3 và T4",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng các van tim."
+        },
+        {
+          "key": "B",
+          "text": "Mở các van tim."
+        },
+        {
+          "key": "C",
+          "text": "Máu va vào thành tim."
+        },
+        {
+          "key": "D",
+          "text": "Máu phụt qua các lỗ van."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q12",
+      "ordinal": 12,
+      "prompt": "Sự kết hợp nào sau đây là cơ chế tạo ra tiếng tim T1:(1) Đóng van nhĩthất + mở van tổ chim; (2) Đóng van tổ chim + mở van nhĩ-thất; (3) Co cơ tâm nhĩ + máu va vào thành tâm thất; (4) Co cơ tâm thất + máu va vào thành động mạch",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1) và (3)."
+        },
+        {
+          "key": "B",
+          "text": "(1) và (4)."
+        },
+        {
+          "key": "C",
+          "text": "(2) và (3)."
+        },
+        {
+          "key": "D",
+          "text": "(2) và (4)."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q13",
+      "ordinal": 13,
+      "prompt": "Sự kết hợp nào sau đây là cơ chế tạo ra tiếng tim T2",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất + mở van tổ chim."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim + mở van nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Co cơ tâm nhĩ + máu va vào thành tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Co cơ tâm thất + máu va vào thành động mạch."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q14",
+      "ordinal": 14,
+      "prompt": "Sự kết hợp nào sau đây là cơ chế tạo ra tiếng tim T4",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng van nhĩ-thất + mở van tổ chim."
+        },
+        {
+          "key": "B",
+          "text": "Đóng van tổ chim + mở van nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Co cơ tâm nhĩ + máu va vào thành tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Co cơ tâm thất + máu va vào thành động mạch."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q15",
+      "ordinal": 15,
+      "prompt": "Tiếng tim nghe mở đầu giai đoạn tâm thu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q16",
+      "ordinal": 16,
+      "prompt": "Tiếng tim nghe kết thúc giai đoạn tâm thu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q17",
+      "ordinal": 17,
+      "prompt": "Tiếng tim nghe mở đầu giai đoạn tâm trương là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q18",
+      "ordinal": 18,
+      "prompt": "Kích thước của phân nhánh đường dẫn truyền xung động thất trái cho thấy",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không dễ gây tổn thương cho cả hai nhánh."
+        },
+        {
+          "key": "B",
+          "text": "Tổn thương dễ xảy ra ở phân nhánh trái trước hơn trái sau."
+        },
+        {
+          "key": "C",
+          "text": "Tổn thương dễ xảy ra ở phân nhánh trái sau hơn trái trước."
+        },
+        {
+          "key": "D",
+          "text": "Tổn thương xảy ra ở hai phân nhánh với tần xuất như nhau."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q19",
+      "ordinal": 19,
+      "prompt": "Tiếng tim nghe kết thúc giai đoạn tâm trương là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q20",
+      "ordinal": 20,
+      "prompt": "Giai đoạn tâm thu trên lâm sàng được xác định là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng giữa tiếng tim T1 và T2."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng giữa tiếng tim T2 và T1."
+        },
+        {
+          "key": "C",
+          "text": "Khoảng giữa tiếng tim T1 và T4."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng giữa tiếng tim T4 và T1."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q21",
+      "ordinal": 21,
+      "prompt": "Giai đoạn tâm trương trên lâm sàng được xác định là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng giữa tiếng tim T1 và T2."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng giữa tiếng tim T2 và T1."
+        },
+        {
+          "key": "C",
+          "text": "Khoảng giữa tiếng tim T2 và T4."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng giữa tiếng tim T2 và T3."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q22",
+      "ordinal": 22,
+      "prompt": "Tiếng tim nghe được của thì tâm thu trên lâm sàng",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q23",
+      "ordinal": 23,
+      "prompt": "Các tiếng tim nghe được của thì tâm trương trên lâm sàng, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q24",
+      "ordinal": 24,
+      "prompt": "Tiếng T3 được nghe chủ yếu ở thời điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "B",
+          "text": "Đầy thất nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Đầy thất chậm."
+        },
+        {
+          "key": "D",
+          "text": "Tâm nhĩ thu."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q25",
+      "ordinal": 25,
+      "prompt": "Tiếng T4 được nghe chủ yếu ở thời điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dãn đẳng tích."
+        },
+        {
+          "key": "B",
+          "text": "Đầy thất nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Đầy thất chậm."
+        },
+        {
+          "key": "D",
+          "text": "Tâm nhĩ thu."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q26",
+      "ordinal": 26,
+      "prompt": "Ngay khi đóng van nhĩ-thất có thể nghe được tiếng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q27",
+      "ordinal": 27,
+      "prompt": "Ngay khi đóng van tổ chim có thể nghe được tiếng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q28",
+      "ordinal": 28,
+      "prompt": "Thời kỳ đổ đầy thất có thể nghe được tiếng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q29",
+      "ordinal": 29,
+      "prompt": "Chặng cuối cùng của hệ thống dẫn truyền chính thức trong tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Mạng Purkinje."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Bó Mahaim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q30",
+      "ordinal": 30,
+      "prompt": "Giai đoạn tâm nhĩ thu có thể nghe được tiếng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q31",
+      "ordinal": 31,
+      "prompt": "Tiếng tim có thể nghe được ở khoảng gần giữa của giai đoạn tâm trương trên lâm sàng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q32",
+      "ordinal": 32,
+      "prompt": "Trong khoảng 0,1 giây cuối cùng của giai đoạn tâm trương trên lâm sàng có thể nghe được tiếng tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q33",
+      "ordinal": 33,
+      "prompt": "Tiếng tim T1 được mô tả",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trầm và dài, rõ ở mỏm tim."
+        },
+        {
+          "key": "B",
+          "text": "Trầm và dài, rõ ở đáy tim."
+        },
+        {
+          "key": "C",
+          "text": "Thanh và ngắn, rõ ở mỏm tim."
+        },
+        {
+          "key": "D",
+          "text": "Thanh và ngắn, rõ ở đáy tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q34",
+      "ordinal": 34,
+      "prompt": "Tiếng tim T2 được mô tả",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trầm và dài, rõ ở mỏm tim."
+        },
+        {
+          "key": "B",
+          "text": "Trầm và dài, rõ ở đáy tim."
+        },
+        {
+          "key": "C",
+          "text": "Thanh và ngắn, rõ ở mỏm tim."
+        },
+        {
+          "key": "D",
+          "text": "Thanh và ngắn, rõ ở đáy tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q35",
+      "ordinal": 35,
+      "prompt": "Tiếng T3 và T4",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trầm và dài, rõ ở mỏm tim."
+        },
+        {
+          "key": "B",
+          "text": "Thanh và ngắn, rõ ở đáy tim."
+        },
+        {
+          "key": "C",
+          "text": "Rất khó nghe, chủ yếu ở mỏm tim."
+        },
+        {
+          "key": "D",
+          "text": "Rất khó nghe, chủ yếu ở đáy tim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q36",
+      "ordinal": 36,
+      "prompt": "Nhận định sau là sai khi so sánh giữa tiếng tim T3 và T4",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đều do máu va vào thành tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Đều nghe được trong giai đoạn tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "T4 nghe sau T3 trong giai đoạn tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "T4 nghe dễ hơn T3 do lượng máu xuống thất nhiều hơn."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q37",
+      "ordinal": 37,
+      "prompt": "Tiếng tim nghe trầm và dài, rõ ở mỏm tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q38",
+      "ordinal": 38,
+      "prompt": "Tiếng tim nghe thanh và ngắn, rõ ở đáy tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q39",
+      "ordinal": 39,
+      "prompt": "Tiếng tim sinh lý rất khó nghe ở thời kỳ đầu tâm trương là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q40",
+      "ordinal": 40,
+      "prompt": "Mạng Purkinje dẫn truyền xung động trong cơ tâm thất theo hướng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ nội tâm mạc ra ngoại tâm mạc."
+        },
+        {
+          "key": "B",
+          "text": "Từ ngoại tâm mạc vào nội tâm mạc."
+        },
+        {
+          "key": "C",
+          "text": "Từ giữa khối cơ ra hai hướng nội và ngoại tâm mạc."
+        },
+        {
+          "key": "D",
+          "text": "Từ thất trái sang thất phải."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q41",
+      "ordinal": 41,
+      "prompt": "Tiếng tim sinh lý rất khó nghe ở cuối thời kỳ tâm trương là",
+      "options": [
+        {
+          "key": "A",
+          "text": "T1."
+        },
+        {
+          "key": "B",
+          "text": "T2."
+        },
+        {
+          "key": "C",
+          "text": "T3."
+        },
+        {
+          "key": "D",
+          "text": "T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q42",
+      "ordinal": 42,
+      "prompt": "Ống nghe tim có cấu tạo phần chuông và phần màng, phần chuông có độ khuếch đại tốt hơn phần màng, do đó khi khám tim nên sử dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần màng để nghe tiếng T1 và T2, phần chuông để nghe tiếng T3 và T4."
+        },
+        {
+          "key": "B",
+          "text": "Phần chuông để nghe tiếng T1 và T2, phần màng để nghe tiếng T3 và T4."
+        },
+        {
+          "key": "C",
+          "text": "Phần màng để nghe 4 tiếng tim sinh lý, phần chuông để nghe tiếng bệnh lý."
+        },
+        {
+          "key": "D",
+          "text": "Phần chuông để nghe cả 4 tiếng tim sinh lý và các tiếng bệnh lý."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q43",
+      "ordinal": 43,
+      "prompt": "Tư thế nằm nghiêng trái sẽ giúp mỏm tim áp sát vào lồng ngực làm tăng\\nkhả năng truyền âm từ các rung động thành tâm thất ra ống nghe với mục đích",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân biệt tiếng tim T1 và T2."
+        },
+        {
+          "key": "B",
+          "text": "Xác định âm do đóng hay mở van."
+        },
+        {
+          "key": "C",
+          "text": "Nghe được các âm do máu phun vào động mạch."
+        },
+        {
+          "key": "D",
+          "text": "Làm rõ hơn tiếng tim T3 và T4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q44",
+      "ordinal": 44,
+      "prompt": "Tiếng clac mở van 2 lá do van bị xơ sẽ nghe được",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngay trước tiếng T1."
+        },
+        {
+          "key": "B",
+          "text": "Ngay sau tiếng T1."
+        },
+        {
+          "key": "C",
+          "text": "Ngay trước tiếng T2."
+        },
+        {
+          "key": "D",
+          "text": "Ngay sau tiếng T2."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q45",
+      "ordinal": 45,
+      "prompt": "Tiền tải liên quan đến, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ dãn của tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu về tim."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q46",
+      "ordinal": 46,
+      "prompt": "Hậu tải liên quan đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ dãn của tâm thất."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu về tim."
+        },
+        {
+          "key": "D",
+          "text": "Áp suất động mạch."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q47",
+      "ordinal": 47,
+      "prompt": "Tiền tải sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ thuận với thể tích cuối tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ nghịch với thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ thuận áp suất động mạch."
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ nghịch áp suất động mạch."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q48",
+      "ordinal": 48,
+      "prompt": "Phân suất phụt là tỷ lệ giữa",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích nhát bóp với thể tích cuối tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích nhát bóp với thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích cuối tâm thu với thể tích cuối tâm trương."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích đầu tâm trương với thể tích đầu tâm thu."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q49",
+      "ordinal": 49,
+      "prompt": "Tỷ lệ giữa thể tích tâm thu và thể tích cuối tâm trương là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung lượng tim."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tim."
+        },
+        {
+          "key": "C",
+          "text": "Công của tim."
+        },
+        {
+          "key": "D",
+          "text": "Phân suất phụt."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q50",
+      "ordinal": 50,
+      "prompt": "Để đánh giá sức co bóp của tâm thất trên lâm sàng người ta thường dùng chỉ số",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích nhát bóp."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích cuối tâm thu."
+        },
+        {
+          "key": "C",
+          "text": "Tiền tải."
+        },
+        {
+          "key": "D",
+          "text": "Phân suất phụt."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q51",
+      "ordinal": 51,
+      "prompt": "Thời gian dẫn truyền xung động qua mạng Purkinje phản ánh được",
+      "options": [
+        {
+          "key": "A",
+          "text": "Độ rộng của buồng thất."
+        },
+        {
+          "key": "B",
+          "text": "Độ dày của khối cơ thất."
+        },
+        {
+          "key": "C",
+          "text": "Độ dài giữa hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Độ cong của vách liên thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q52",
+      "ordinal": 52,
+      "prompt": "Cung lượng tim sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ thuận với thể tích cuối tâm trương và phân suất phụt."
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ nghịch với thể tích cuối tâm trương và phân suất phụt."
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ thuận với thể tích cuối tâm trương và tỷ lệ nghịch với phân suất phụt."
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ nghịch với thể tích cuối tâm trương và tỷ lệ thuận với phân suất phụt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q53",
+      "ordinal": 53,
+      "prompt": "Cho thể tích cuối tâm trương là 140mL, phân suất phụt là 55%. Thể tích nhát bóp là",
+      "options": [
+        {
+          "key": "A",
+          "text": "63mL."
+        },
+        {
+          "key": "B",
+          "text": "67mL."
+        },
+        {
+          "key": "C",
+          "text": "73mL."
+        },
+        {
+          "key": "D",
+          "text": "77mL."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q54",
+      "ordinal": 54,
+      "prompt": "Cho thể tích cuối tâm trương là 150mL, phân suất phụt là 60%, tần số Tim là 60 lần/phút. Cung lượng tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "3,6 lít/phút."
+        },
+        {
+          "key": "B",
+          "text": "4,8 lít/phút."
+        },
+        {
+          "key": "C",
+          "text": "5,4 lít/phút."
+        },
+        {
+          "key": "D",
+          "text": "6,2 lít/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q55",
+      "ordinal": 55,
+      "prompt": "Cho cung lượng tim là 4,9 lít/phút, tần số tim là 70 lần/phút, thể tích cuối tâm trương là 160mL. Phân suất phụt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "43,75%."
+        },
+        {
+          "key": "B",
+          "text": "45,25%."
+        },
+        {
+          "key": "C",
+          "text": "47,75%."
+        },
+        {
+          "key": "D",
+          "text": "49,25%."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q56",
+      "ordinal": 56,
+      "prompt": "Chọn phát biểu sai về điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là đồ thị điện thế màng của từng loại tế bào cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Là một thăm dò chức năng tim có thể ghi gián tiếp ngoài da."
+        },
+        {
+          "key": "C",
+          "text": "Giúp xác định được chủ nhịp, tần số, trục điện tim và tư thế tim."
+        },
+        {
+          "key": "D",
+          "text": "Giúp chẩn đoán một số bệnh lý tim, rối loạn ion và tác dụng của thuốc."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q57",
+      "ordinal": 57,
+      "prompt": "Ý nghĩa của sóng P trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực 2 tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực 2 tâm nhĩ."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực 2 tâm thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q58",
+      "ordinal": 58,
+      "prompt": "Trên điện tâm đồ, sóng khử cực 2 tâm nhĩ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "QRS."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q59",
+      "ordinal": 59,
+      "prompt": "Sóng P trên điện tâm đồ tương ứng với chu kỳ hoạt động tim ở giai đoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất thu."
+        },
+        {
+          "key": "C",
+          "text": "Tâm trương toàn bộ."
+        },
+        {
+          "key": "D",
+          "text": "Đổ đầy thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q60",
+      "ordinal": 60,
+      "prompt": "Giai đoạn tâm nhĩ thu được thể hiện trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "C",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng QT."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q61",
+      "ordinal": 61,
+      "prompt": "Trên điện tâm đồ hình dạng bình thường của sóng P được mô tả là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn, đôi khi có móc, hai pha."
+        },
+        {
+          "key": "B",
+          "text": "Nhọn, hẹp."
+        },
+        {
+          "key": "C",
+          "text": "Tù đầu, rộng, không cân xứng."
+        },
+        {
+          "key": "D",
+          "text": "Dẹt."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q62",
+      "ordinal": 62,
+      "prompt": "Hệ thống dẫn truyền phụ trong tim bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó Bachman, bó Wenckebach, bó Thorel."
+        },
+        {
+          "key": "B",
+          "text": "Bó His và mạng Purkinje."
+        },
+        {
+          "key": "C",
+          "text": "Nhánh phải, nhánh trái và phân nhánh trái trước, trái sau."
+        },
+        {
+          "key": "D",
+          "text": "Cầu Kent, bó James, bó Mahaim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q63",
+      "ordinal": 63,
+      "prompt": "Trên điện tâm đồ, sóng được mô tả tròn, đôi khi có móc, hai pha là sóng",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "R."
+        },
+        {
+          "key": "C",
+          "text": "S."
+        },
+        {
+          "key": "D",
+          "text": "T."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q64",
+      "ordinal": 64,
+      "prompt": "Thời gian bình thường của sóng P trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,06-0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,08-0,11 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,12-0,20 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,35-0,40 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q65",
+      "ordinal": 65,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,08-0,11 giây gợi ý đến thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực hai tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thu điện học."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q66",
+      "ordinal": 66,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,08-0,11 giây gợi ý đến thời gian của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "C",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q67",
+      "ordinal": 67,
+      "prompt": "Biên độ bình thường của sóng P trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "≤1mm."
+        },
+        {
+          "key": "B",
+          "text": "≤2mm."
+        },
+        {
+          "key": "C",
+          "text": "≤3mm."
+        },
+        {
+          "key": "D",
+          "text": "≤4mm"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q68",
+      "ordinal": 68,
+      "prompt": "Mô tả sóng P trên điện tâm đồ sau cho thấy bất thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P có móc, thời gian 0,08 giây, biên độ 1,5mm."
+        },
+        {
+          "key": "B",
+          "text": "Sóng P tròn đều, thời gian 0,10 giây, biên độ 2,0mm."
+        },
+        {
+          "key": "C",
+          "text": "Sóng P có múi, thời gian 0,14 giây, biên độ 1,0mm."
+        },
+        {
+          "key": "D",
+          "text": "Sóng P tròn, thời gian 0,11 giây, biên độ 0,5mm."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q69",
+      "ordinal": 69,
+      "prompt": "Mô tả sóng P trên điện tâm đồ sau cho thấy bất thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P có móc, thời gian 0,08 giây, biên độ 1,5mm."
+        },
+        {
+          "key": "B",
+          "text": "Sóng P tròn, thời gian 0,10 giây, biên độ 2,0mm."
+        },
+        {
+          "key": "C",
+          "text": "Sóng P có múi, thời gian 0,11 giây, biên độ 1,0mm."
+        },
+        {
+          "key": "D",
+          "text": "Sóng P nhọn, thời gian 0,08 giây, biên độ 3,5mm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q70",
+      "ordinal": 70,
+      "prompt": "Ý nghĩa của khoảng PR trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực 2 tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thu điện học."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q71",
+      "ordinal": 71,
+      "prompt": "Trên điện tâm đồ, thời gian dẫn truyền xung động từ nhĩ xuống thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "B",
+          "text": "Đoạn PR."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng QT."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q72",
+      "ordinal": 72,
+      "prompt": "Thời gian bình thường của khoảng PR trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,06-0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,08-0,11 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,12-0,20 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,35-0,40 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q73",
+      "ordinal": 73,
+      "prompt": "Cầu Kent, bó James, bó Mahaim là hệ thống dẫn truyền",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình thường của tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Chính thức của tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tạo nghẽn tắc sinh lý."
+        },
+        {
+          "key": "D",
+          "text": "Nối tắt xung động giữa các vùng tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q74",
+      "ordinal": 74,
+      "prompt": "Thời gian bình thường trung bình của khoảng PR trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,14 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,18 giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q75",
+      "ordinal": 75,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,12-0,20 giây gợi ý đến thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực hai tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thu điện học."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q76",
+      "ordinal": 76,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,12-0,20 giây gợi ý đến thời gian của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "C",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q77",
+      "ordinal": 77,
+      "prompt": "Trên điện tâm đồ, khoảng PR được xác định",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ đầu sóng P đến đầu sóng R."
+        },
+        {
+          "key": "B",
+          "text": "Từ đầu sóng P đến cuối sóng R."
+        },
+        {
+          "key": "C",
+          "text": "Từ cuối sóng P đến đầu sóng R."
+        },
+        {
+          "key": "D",
+          "text": "Từ cuối sóng P đến cuối sóng R."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q78",
+      "ordinal": 78,
+      "prompt": "Khoảng PR đi qua sóng",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "Q."
+        },
+        {
+          "key": "C",
+          "text": "R."
+        },
+        {
+          "key": "D",
+          "text": "P và R."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q79",
+      "ordinal": 79,
+      "prompt": "Khoảng PR còn có tên gọi",
+      "options": [
+        {
+          "key": "A",
+          "text": "PQ."
+        },
+        {
+          "key": "B",
+          "text": "QRS."
+        },
+        {
+          "key": "C",
+          "text": "ST."
+        },
+        {
+          "key": "D",
+          "text": "QT."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q80",
+      "ordinal": 80,
+      "prompt": "Trên điện tâm đồ, tiêu chuẩn chẩn đoán hội chứng kích thích sớm tâm thất khi khoảng PR dưới",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,14 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,16 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q81",
+      "ordinal": 81,
+      "prompt": "Trên điện tâm đồ, được xem là chậm dẫn truyền nhĩ xuống thất khi thời gian khoảng PR trên",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,14 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,18 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,20 giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q82",
+      "ordinal": 82,
+      "prompt": "Trên điện tâm đồ, đoạn PR",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tương ứng thời gian xung động nghỉ lại ở nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Được xác định từ đầu sóng P đến đầu phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Bình thường có thời gian thay đổi từ 0,12 đến 0,20 giây."
+        },
+        {
+          "key": "D",
+          "text": "Là thời gian dẫn truyền xung động từ nhĩ đến thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q83",
+      "ordinal": 83,
+      "prompt": "Trên điện tâm đồ không thấy đoạn PR, phức bộ QRS đứng sát vào sóng P cho thấy xung động",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có đi qua nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Đi theo đường dẫn truyền phụ."
+        },
+        {
+          "key": "C",
+          "text": "Không khử cực tâm nhĩ."
+        },
+        {
+          "key": "D",
+          "text": "Không khử cực tâm thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q84",
+      "ordinal": 84,
+      "prompt": "Tính chất của tâm thất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành mỏng, chế độ áp suất thấp."
+        },
+        {
+          "key": "B",
+          "text": "Thành mỏng, chế độ áp suất cao."
+        },
+        {
+          "key": "C",
+          "text": "Thành dày, chế độ áp suất thấp."
+        },
+        {
+          "key": "D",
+          "text": "Thành dày, chế độ áp suất cao."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q85",
+      "ordinal": 85,
+      "prompt": "Các đường dẫn truyền phụ trong tim bình thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không hoạt động."
+        },
+        {
+          "key": "B",
+          "text": "Hỗ trợ đường dẫn truyền chính thức lan truyền xung nhanh hơn."
+        },
+        {
+          "key": "C",
+          "text": "Hạn chế xung động dẫn truyền qua nút nhĩ-thất quá nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Khử cực một số vùng đặc biệt mà đường chính thức không phân bố đến."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q86",
+      "ordinal": 86,
+      "prompt": "Ý nghĩa của phức bộ QRS trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực 2 tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực 2 tâm nhĩ."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực 2 tâm thất."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q87",
+      "ordinal": 87,
+      "prompt": "Trên điện tâm đồ, sóng khử cực 2 tâm thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "QRS."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q88",
+      "ordinal": 88,
+      "prompt": "Trên điện tâm đồ hình dạng bình thường của phức bộ QRS được mô tả\\nlà",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn, đôi khi có móc, hai pha."
+        },
+        {
+          "key": "B",
+          "text": "Nhọn, hẹp."
+        },
+        {
+          "key": "C",
+          "text": "Tù đầu, rộng, không cân xứng."
+        },
+        {
+          "key": "D",
+          "text": "Dẹt."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q89",
+      "ordinal": 89,
+      "prompt": "Trên điện tâm đồ, sóng được mô tả nhọn, hẹp, biên độ thay đổi tùy\\nchuyển đạo là sóng",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "R."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q90",
+      "ordinal": 90,
+      "prompt": "Thời gian bình thường của phức bộ QRS trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,06-0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,08-0,11 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,12-0,20 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,35-0,40 giây."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q91",
+      "ordinal": 91,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,06-0,10 giây gợi ý đến thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực hai tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thu điện học."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q92",
+      "ordinal": 92,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,06-0,10 giây gợi ý đến thời gian của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng P."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "C",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q93",
+      "ordinal": 93,
+      "prompt": "Trên điện tâm đồ, quá trình điện học sau được thể hiện dưới dạng phức bộ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực 2 tâm nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực 2 tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực hai tâm thất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q94",
+      "ordinal": 94,
+      "prompt": "Phức bộ QRS trên điện tâm đồ tương ứng với đồ thị điện thế màng tế bào cơ tâm thất ở pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh"
+        },
+        {
+          "key": "B",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Phân cực."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q95",
+      "ordinal": 95,
+      "prompt": "Mô tả sau cho thấy QRS trên điện tâm đồ là bất thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình dạng nhọn, hẹp, thời gian 0,08 giây."
+        },
+        {
+          "key": "B",
+          "text": "Sóng R cao, rộng, có móc thời gian 0,14 giây."
+        },
+        {
+          "key": "C",
+          "text": "Không có sóng Q, sóng R nhọn, thời gian 0,07 giây."
+        },
+        {
+          "key": "D",
+          "text": "Sóng R và S đầu nhọn, thời gian 0,1 giây."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q96",
+      "ordinal": 96,
+      "prompt": "Đường dẫn truyền xung động từ các vùng của phần dưới cơ tâm nhĩ trực tiếp xuống phần trên cơ tâm thất. Đây là mô tả đặc điểm của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q97",
+      "ordinal": 97,
+      "prompt": "Trên điện tâm đồ, J là điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt đầu phức bộ QRS."
+        },
+        {
+          "key": "B",
+          "text": "Kết thúc phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Bắt đầu sóng T."
+        },
+        {
+          "key": "D",
+          "text": "Kết thúc sóng T."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q98",
+      "ordinal": 98,
+      "prompt": "Trên điện tâm đồ, J là điểm bắt đầu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đoạn PR"
+        },
+        {
+          "key": "B",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Bắt đầu sóng T."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q99",
+      "ordinal": 99,
+      "prompt": "Trên điện tâm đồ, điểm J bình thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nằm trên đường đẳng điện hoặc hơi chênh về cùng phía với sóng T."
+        },
+        {
+          "key": "B",
+          "text": "Chênh xuống dưới đường đẳng điện hơn 1mm."
+        },
+        {
+          "key": "C",
+          "text": "Chênh lên quá 1mm so với đoạn PR trước đó."
+        },
+        {
+          "key": "D",
+          "text": "Nằm cách điểm cuối phức bộ QRS khoảng 120 mili giây."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q100",
+      "ordinal": 100,
+      "prompt": "Trên điện tâm đồ, đoạn ST được xác định",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ đầu phức bộ QRS đến đầu sóng T."
+        },
+        {
+          "key": "B",
+          "text": "Từ đầu phức bộ QRS đến cuối sóng T."
+        },
+        {
+          "key": "C",
+          "text": "Từ cuối phức bộ QRS đến đầu sóng T."
+        },
+        {
+          "key": "D",
+          "text": "Từ cuối phức bộ QRS đến cuối sóng T."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q101",
+      "ordinal": 101,
+      "prompt": "Trên điện tâm đồ, đoạn ST kéo dài khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,08 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,10 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,14 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q102",
+      "ordinal": 102,
+      "prompt": "Trên điện tâm đồ, đoạn ST bình thường được mô tả",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mềm mại, đẳng điện, tiếp xúc sóng T tạo góc."
+        },
+        {
+          "key": "B",
+          "text": "Mềm mại, đẳng điện, tiếp xúc sóng T không tạo góc."
+        },
+        {
+          "key": "C",
+          "text": "Mềm mại, chênh cao, tiếp xúc sóng T tạo góc."
+        },
+        {
+          "key": "D",
+          "text": "Cứng, đẳng điện, tiếp xúc sóng T không tạo góc."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q103",
+      "ordinal": 103,
+      "prompt": "Trên điện tâm đồ, đoạn được mô tả mềm mại, không tạo góc với sóng tiếp theo là đoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "PR."
+        },
+        {
+          "key": "B",
+          "text": "ST."
+        },
+        {
+          "key": "C",
+          "text": "TU."
+        },
+        {
+          "key": "D",
+          "text": "TP."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q104",
+      "ordinal": 104,
+      "prompt": "Trên điện tâm đồ phần nằm giữa khử cực 2 tâm thất và tái cực 2 tâm thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đoạn PR."
+        },
+        {
+          "key": "B",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Khoảng QT."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q105",
+      "ordinal": 105,
+      "prompt": "Đoạn ST trên điện tâm đồ tương ứng với đồ thị điện thế màng tế bào cơ Tâm thất ở pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Phân cực."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q106",
+      "ordinal": 106,
+      "prompt": "Pha bình nguyên của đồ thị điện thế màng tế bào cơ tâm thất tương ứng với điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng PQ."
+        },
+        {
+          "key": "B",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q107",
+      "ordinal": 107,
+      "prompt": "Nếu xung động đi theo cầu Kent thì có thể dẫn truyền tắt không qua",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Bó His."
+        },
+        {
+          "key": "C",
+          "text": "Nhánh phải và nhánh trái."
+        },
+        {
+          "key": "D",
+          "text": "Phân nhánh trái trước và trái sau."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q108",
+      "ordinal": 108,
+      "prompt": "Đoạn ST trên điện tâm đồ tương ứng với chu kỳ hoạt động tim ở giai\\nđoạn",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm nhĩ thu."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất thu."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ thu và tâm thất thu."
+        },
+        {
+          "key": "D",
+          "text": "Tâm trương toàn bộ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q109",
+      "ordinal": 109,
+      "prompt": "Giai đoạn tâm thất co mạnh nhất tương ứng trên điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng PR."
+        },
+        {
+          "key": "B",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q110",
+      "ordinal": 110,
+      "prompt": "Các mô tả sau cho thấy đoạn ST trên điện tâm đồ bất thường, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mềm mại, đẳng điện, tiếp xúc sóng T không tạo góc."
+        },
+        {
+          "key": "B",
+          "text": "Cứng, chênh xuống và nằm ngang, tạo góc với sóng T."
+        },
+        {
+          "key": "C",
+          "text": "Chênh lên cao thành vòm lẫn vào sóng T."
+        },
+        {
+          "key": "D",
+          "text": "Cong xuống hình đáy chén dưới đường đẳng điện."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q111",
+      "ordinal": 111,
+      "prompt": "Ý nghĩa của sóng T trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực 2 tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực 2 tâm nhĩ."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực 2 tâm thất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q112",
+      "ordinal": 112,
+      "prompt": "Trên điện tâm đồ, sóng tái cực 2 tâm thất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "QRS."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q113",
+      "ordinal": 113,
+      "prompt": "Trên điện tâm đồ hình dạng bình thường của sóng T được mô tả là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn, đôi khi có móc, hai pha."
+        },
+        {
+          "key": "B",
+          "text": "Nhọn, hẹp."
+        },
+        {
+          "key": "C",
+          "text": "Tù đầu, rộng, không cân xứng."
+        },
+        {
+          "key": "D",
+          "text": "Dẹt."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q114",
+      "ordinal": 114,
+      "prompt": "Trên điện tâm đồ, sóng T bình thường có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sườn lên và sườn xuống đều dốc."
+        },
+        {
+          "key": "B",
+          "text": "Sườn lên và sườn xuống đều thoai thoải."
+        },
+        {
+          "key": "C",
+          "text": "Sườn lên dốc và sườn xuống thoai thoải."
+        },
+        {
+          "key": "D",
+          "text": "Sườn lên thoai thoải và sườn xuống dốc."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q115",
+      "ordinal": 115,
+      "prompt": "Trên điện tâm đồ, sóng được mô tả đầu tù, rộng, chiều lên thoai thoải, chiều xuống dốc là sóng",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "R."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q116",
+      "ordinal": 116,
+      "prompt": "Thời gian bình thường của sóng T trên điện tâm đồ khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,10 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,12 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,18 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,20 giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q117",
+      "ordinal": 117,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,20 giây gợi ý đến thời gian sóng",
+      "options": [
+        {
+          "key": "A",
+          "text": "P."
+        },
+        {
+          "key": "B",
+          "text": "QRS."
+        },
+        {
+          "key": "C",
+          "text": "T."
+        },
+        {
+          "key": "D",
+          "text": "U."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q118",
+      "ordinal": 118,
+      "prompt": "Đường dẫn truyền xung động sau có cả ở bên tim phải và bên tim trái",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Phân nhánh trái"
+        },
+        {
+          "key": "C",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "D",
+          "text": "Bó James."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q119",
+      "ordinal": 119,
+      "prompt": "Trên điện tâm đồ, trị số bình thường 0,20 giây gợi ý đến thời gian của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực 2 tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực 2 tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực 2 tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thu điện học."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q120",
+      "ordinal": 120,
+      "prompt": "Biên độ bình thường của sóng T trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỷ lệ thuận với QRS."
+        },
+        {
+          "key": "B",
+          "text": "Tỷ lệ nghịch với QRS."
+        },
+        {
+          "key": "C",
+          "text": "Tỷ lệ thuận với sóng P."
+        },
+        {
+          "key": "D",
+          "text": "Tỷ lệ nghịch với sóng P."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q121",
+      "ordinal": 121,
+      "prompt": "Sóng T trên điện tâm đồ tương ứng với đồ thị điện thế màng tế bào cơ tâm thất ở pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Phân cực."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q122",
+      "ordinal": 122,
+      "prompt": "Pha tái cực nhanh của đồ thị điện thế màng tế bào cơ tâm thất tương ứng với điện tâm đồ là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng PQ."
+        },
+        {
+          "key": "B",
+          "text": "Phức bộ QRS."
+        },
+        {
+          "key": "C",
+          "text": "Đoạn ST."
+        },
+        {
+          "key": "D",
+          "text": "Sóng T."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q123",
+      "ordinal": 123,
+      "prompt": "Ý nghĩa khoảng QT trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dẫn truyền xung động nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực hai tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Thời gian tâm thu điện học."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q124",
+      "ordinal": 124,
+      "prompt": "Khoảng QT trên điện tâm đồ được xác định",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ đầu phức bộ QRS đến đầu sóng T."
+        },
+        {
+          "key": "B",
+          "text": "Từ đầu phức bộ QRS đến cuối sóng T."
+        },
+        {
+          "key": "C",
+          "text": "Từ cuối phức bộ QRS đến đầu sóng T."
+        },
+        {
+          "key": "D",
+          "text": "Từ cuối phức bộ QRS đến cuối sóng T."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q125",
+      "ordinal": 125,
+      "prompt": "Trên điện tâm đồ, khoảng QT có thời gian khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,12-0,20 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,18-0,35 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,20-0,40 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,35-0,40 giây."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q126",
+      "ordinal": 126,
+      "prompt": "Chọn phát biểu sai về khoảng QT",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thời gian thay đổi thùy thuộc vào tần số tim."
+        },
+        {
+          "key": "B",
+          "text": "Được xác định từ bắt đầu khử cực đến kết thúc tái cực hai tâm thất."
+        },
+        {
+          "key": "C",
+          "text": "Bao gồm cả phức bộ QRS, đoạn ST, sóng T và sóng U."
+        },
+        {
+          "key": "D",
+          "text": "Là thời gian tâm thu điện học."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q127",
+      "ordinal": 127,
+      "prompt": "Chọn phát biểu sai về sóng U trên điện tâm đồ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chưa rõ cơ chế phát sinh."
+        },
+        {
+          "key": "B",
+          "text": "Hình dạng dẹt."
+        },
+        {
+          "key": "C",
+          "text": "Ngược chiều với sóng T."
+        },
+        {
+          "key": "D",
+          "text": "Đứng giữa sóng T và sóng P."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q128",
+      "ordinal": 128,
+      "prompt": "Cơ chế tự điều hòa hoạt động tim thực hiện theo luật",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fick."
+        },
+        {
+          "key": "B",
+          "text": "Poiseuille-Hagen."
+        },
+        {
+          "key": "C",
+          "text": "Van’t Hof."
+        },
+        {
+          "key": "D",
+          "text": "Frank-Starling."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q129",
+      "ordinal": 129,
+      "prompt": "Nếu xung động từ nhĩ xuống thất qua cầu Kent sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tập trung được xung động tại nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Tạo điều kiện hình thành block sinh lý."
+        },
+        {
+          "key": "C",
+          "text": "Gây hội chứng kích thích sớm."
+        },
+        {
+          "key": "D",
+          "text": "Kết nối các đường dẫn truyền phụ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q130",
+      "ordinal": 130,
+      "prompt": "Luật Frank-Starling nói lên ảnh hưởng của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây X lên lực co cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Các ion lên tần số tim."
+        },
+        {
+          "key": "C",
+          "text": "Độ pH lên tần số tim."
+        },
+        {
+          "key": "D",
+          "text": "Lượng máu về tim lên lực co cơ tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q131",
+      "ordinal": 131,
+      "prompt": "Luật Frank-Starling nói lên",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ảnh hưởng của thần kinh tự chủ lên tim."
+        },
+        {
+          "key": "B",
+          "text": "Tác động của hormon lên tim."
+        },
+        {
+          "key": "C",
+          "text": "Vai trò của các ion, nhiệt độ đối với tim."
+        },
+        {
+          "key": "D",
+          "text": "Cơ chế tự điều hòa hoạt động của tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q132",
+      "ordinal": 132,
+      "prompt": "Luật Frank-Starling trong điều hòa tim được phát biểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lực co của cơ tim tỷ lệ thuận với tiền tải."
+        },
+        {
+          "key": "B",
+          "text": "Máu về tim càng nhiều, sợi cơ tim càng dãn."
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi tần số tim làm thay đổi lực phát sinh co cơ."
+        },
+        {
+          "key": "D",
+          "text": "Tiền tải tăng tỷ lệ thuận với hậu tải."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q133",
+      "ordinal": 133,
+      "prompt": "Luật Frank-Starling trong điều hòa tim có thể được hiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tần số tim thay đổi theo lực co cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích tâm thu thay đổi theo thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Cung lượng tim thay đổi theo thể tích nhát bóp."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động của tim thay đổi theo sự chi phối của thần kinh thực vật."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q134",
+      "ordinal": 134,
+      "prompt": "Mục đích của cơ chế tự điều hòa Frank-Starling là duy trì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thể tích nhát bóp."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích cuối tâm trương."
+        },
+        {
+          "key": "C",
+          "text": "Thể tích cuối tâm thu."
+        },
+        {
+          "key": "D",
+          "text": "Thể tích máu về tim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q135",
+      "ordinal": 135,
+      "prompt": "Khi sợi cơ tim dãn ra quá mức sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng lực co cơ tim do tăng tính đàn hồi."
+        },
+        {
+          "key": "B",
+          "text": "Giảm lực co cơ tim do tăng trương lực."
+        },
+        {
+          "key": "C",
+          "text": "Tăng lực co cơ tim do giảm tính đàn hồi."
+        },
+        {
+          "key": "D",
+          "text": "Giảm lực co cơ tim do giảm trương lực."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q136",
+      "ordinal": 136,
+      "prompt": "Cơ chế tự điều hòa của tim được thực hiện bởi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luật Frank-Starling và chỉ số tim."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ số tim và tần số tim."
+        },
+        {
+          "key": "C",
+          "text": "Tần số tim và luật Frank-Starling."
+        },
+        {
+          "key": "D",
+          "text": "Luật Frank-Starling, chỉ số tim và chỉ số tim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q137",
+      "ordinal": 137,
+      "prompt": "Các cơ chế tự điều hòa của tim phản ánh sự thay đổi lực co cơ tim theo",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lượng máu về tim và hoạt động thần kinh thực vật."
+        },
+        {
+          "key": "B",
+          "text": "Tần số tim và vai trò của các ion, nhiệt độ."
+        },
+        {
+          "key": "C",
+          "text": "Lượng máu về tim và tần số tim."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt động thần kinh thực vật và vai trò của các ion, nhiệt độ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q138",
+      "ordinal": 138,
+      "prompt": "Thay đổi tần số tim sẽ dẫn đến thay đổi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lực phát sinh co cơ."
+        },
+        {
+          "key": "B",
+          "text": "Tính chất sinh lý cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Cơ chế ion điện thế màng."
+        },
+        {
+          "key": "D",
+          "text": "Các phản xạ điều hòa tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q139",
+      "ordinal": 139,
+      "prompt": "Tần số tim giảm đột ngột sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm lực co cơ tim đột ngột."
+        },
+        {
+          "key": "B",
+          "text": "Giảm lực co cơ tim từ từ."
+        },
+        {
+          "key": "C",
+          "text": "Tăng lực co cơ tim đột ngột."
+        },
+        {
+          "key": "D",
+          "text": "Tăng lực co cơ tim từ từ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q140",
+      "ordinal": 140,
+      "prompt": "Nếu xung động đi qua cầu Kent sẽ rút ngắn thời gian dẫn truyền từ nhĩ\\nxuống thất khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,03 giây."
+        },
+        {
+          "key": "B",
+          "text": "0,05 giây."
+        },
+        {
+          "key": "C",
+          "text": "0,07 giây."
+        },
+        {
+          "key": "D",
+          "text": "0,09 giây."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q141",
+      "ordinal": 141,
+      "prompt": "Khi tần số tim giảm đột ngột sẽ làm tăng lực co cơ tim do kéo dài thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực và bình nguyên."
+        },
+        {
+          "key": "B",
+          "text": "Phân cực và tái cực."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực và tái cực."
+        },
+        {
+          "key": "D",
+          "text": "Phân cực và bình nguyên."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q142",
+      "ordinal": 142,
+      "prompt": ":Tần số tim giảm có thể dẫn đến ở pha bình nguyên",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng nồng độ Ca++vào bào tương tế bào cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Giảm nồng độ Ca++vào bào tương tế bào cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Tăng nồng độ Na+ ra ngoài tế bào cơ tim."
+        },
+        {
+          "key": "D",
+          "text": "Giảm nồng độ Na+ ra ngoài tế bào cơ tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q143",
+      "ordinal": 143,
+      "prompt": "Thần kinh giao cảm chi phối tim có trung tâm nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hành não."
+        },
+        {
+          "key": "B",
+          "text": "Toàn bộ đoạn tủy cổ"
+        },
+        {
+          "key": "C",
+          "text": "Tủy cổ cuối đến ngực trên."
+        },
+        {
+          "key": "D",
+          "text": "Toàn bộ đoạn tủy ngực."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q144",
+      "ordinal": 144,
+      "prompt": "Thần kinh giao cảm chi phối cho tim có trung tâm nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân bó đơn độc của hành não."
+        },
+        {
+          "key": "B",
+          "text": "Sừng trước chất xám đoạn tủy cổ."
+        },
+        {
+          "key": "C",
+          "text": "Sừng bên chất xám đoạn tủy cổ cuối đến ngực trên."
+        },
+        {
+          "key": "D",
+          "text": "Sừng sau chất xám đoạn tủy ngực."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q145",
+      "ordinal": 145,
+      "prompt": "Hạch giao cảm chi phối cho tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạch dưới hàm và hạch dưới đòn."
+        },
+        {
+          "key": "B",
+          "text": "Hạch cổ trên và hạch cổ giữa."
+        },
+        {
+          "key": "C",
+          "text": "Hạch cổ dưới và hạch sao."
+        },
+        {
+          "key": "D",
+          "text": "Các hạch ngực và hạch tạng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q146",
+      "ordinal": 146,
+      "prompt": "Thần kinh giao cảm phải phân phối đến tim chủ yếu cho",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang và cơ nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ và cơ thất."
+        },
+        {
+          "key": "C",
+          "text": "Nút xoang và nút nhĩ-thất."
+        },
+        {
+          "key": "D",
+          "text": "Bó His, nhánh phải và nhánh trái."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q147",
+      "ordinal": 147,
+      "prompt": "Thần kinh giao cảm trái chi phối cho các phần sau của tim, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q148",
+      "ordinal": 148,
+      "prompt": "Thần kinh giao cảm chi phối cho tim thông qua hóa chất trung gian là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Catecholamin."
+        },
+        {
+          "key": "B",
+          "text": "Epinephrin."
+        },
+        {
+          "key": "C",
+          "text": "Norepinephrin."
+        },
+        {
+          "key": "D",
+          "text": "Acetylcholin."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q149",
+      "ordinal": 149,
+      "prompt": "Nếu xung động không đi theo đường bình thường mà đi qua cầu Kent thì thời gian dẫn truyền sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngắn lại."
+        },
+        {
+          "key": "B",
+          "text": "Dài ra."
+        },
+        {
+          "key": "C",
+          "text": "Ngắn lại hoặc dài ra tùy cầu Kent bên phải hoặc bên trái."
+        },
+        {
+          "key": "D",
+          "text": "Không thay đổi."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q150",
+      "ordinal": 150,
+      "prompt": "Cơ chế tác dụng của thần kinh giao cảm trên tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt hóa adenylcyclase làm tăng AMPc."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt hóa phospholipase C làm tăng IP3."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt hóa protein kinase C làm tăng calmodulin."
+        },
+        {
+          "key": "D",
+          "text": "Hoạt hóa guanyl cyclase làm tăng GMPc."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q151",
+      "ordinal": 151,
+      "prompt": "Kích thích thần kinh giao cảm chi phối tim sẽ dẫn đến hoạt hóa",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Kênh K+."
+        },
+        {
+          "key": "C",
+          "text": "Kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Bơm Ca++."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q152",
+      "ordinal": 152,
+      "prompt": "Kích thích thần kinh giao cảm chi phối tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng dòng Na+ nhập bào thông qua receptor 1."
+        },
+        {
+          "key": "B",
+          "text": "Tăng dòng Ca++ nhập bào thông qua receptor 1."
+        },
+        {
+          "key": "C",
+          "text": "Tăng dòng Na+ xuất bào thông qua receptor M2."
+        },
+        {
+          "key": "D",
+          "text": "Tăng dòng Ca++ xuất bào thông qua receptor M1."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q153",
+      "ordinal": 153,
+      "prompt": "Kích thích thần kinh giao cảm chi phối tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt hóa adenyl cyclase dẫn đến kích hoạt các kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế adenyl cyclase dẫn đến bất hoạt bơm Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt hóa guanyl cyclase dẫn đến kích hoạt các kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế guanyl cyclase dẫn đến bất hoạt bơm Ca++."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q154",
+      "ordinal": 154,
+      "prompt": "Kích thích thần kinh giao cảm trực tiếp chi phối tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng mạnh các hoạt động của tim."
+        },
+        {
+          "key": "B",
+          "text": "Tăng nhẹ các hoạt động của tim."
+        },
+        {
+          "key": "C",
+          "text": "Giảm mạnh các hoạt động của tim."
+        },
+        {
+          "key": "D",
+          "text": "Giảm nhẹ các hoạt động của tim"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q155",
+      "ordinal": 155,
+      "prompt": "Kích thích thần kinh giao cảm phải chi phối tim chủ yếu dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tần số tim."
+        },
+        {
+          "key": "B",
+          "text": "Tăng tốc độ dẫn truyền."
+        },
+        {
+          "key": "C",
+          "text": "Tăng trương lực cơ tim."
+        },
+        {
+          "key": "D",
+          "text": "Tăng lực co bóp tâm thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q156",
+      "ordinal": 156,
+      "prompt": "So với giao cảm phải, kích thích thần kinh giao cảm trái chủ yếu làm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tần số và dẫn truyền."
+        },
+        {
+          "key": "B",
+          "text": "Tăng tần số và trương lực."
+        },
+        {
+          "key": "C",
+          "text": "Tăng dẫn truyền và co bóp."
+        },
+        {
+          "key": "D",
+          "text": "Tăng dẫn truyền và trương lực."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q157",
+      "ordinal": 157,
+      "prompt": "Cho các phát biểu sau về tác dụng của thần kinh giao cảm trên tim:(1)\\Giao cảm phải chủ yếu làm tăng nhẹ tần số tim; (2) Giao cảm trái chủ yếu làm tăng tốc độ dẫn truyền xung động; (3) Giao cảm trái làm tăng co bóp tâm thất mạnh hơn giao cảm phải; Số phát biểu đúng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "3."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "1."
+        },
+        {
+          "key": "D",
+          "text": "0."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q158",
+      "ordinal": 158,
+      "prompt": "Trung tâm hệ phó giao cảm chi phối cho tim nằm tại",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu não."
+        },
+        {
+          "key": "B",
+          "text": "Hành não."
+        },
+        {
+          "key": "C",
+          "text": "Tủy cổ."
+        },
+        {
+          "key": "D",
+          "text": "Tủy ngực."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q159",
+      "ordinal": 159,
+      "prompt": "Trung tâm phó giao cảm của dây X chi phối tim nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân hoài nghi."
+        },
+        {
+          "key": "B",
+          "text": "Nhân bó đơn độc."
+        },
+        {
+          "key": "C",
+          "text": "Nhân lưng."
+        },
+        {
+          "key": "D",
+          "text": "Nhân tiền đình."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q160",
+      "ordinal": 160,
+      "prompt": "Đường dẫn truyền xung động là đoạn cuối của bó Thorel đi vòng qua nút nhĩ-thất rồi nối vào phần cuối của nút này. Đây là mô tả đặc điểm của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q161",
+      "ordinal": 161,
+      "prompt": "Hệ phó giao cảm đến chi phối cho tim có trung tâm là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân lưng phần vận động của dây X ở hành não."
+        },
+        {
+          "key": "B",
+          "text": "Nhân bó đơn độc phần cảm giác của dây X ở hành não."
+        },
+        {
+          "key": "C",
+          "text": "Nhân hoài nghi phần vận động của dây IX ở hành não."
+        },
+        {
+          "key": "D",
+          "text": "Nhân bó đơn độc phần cảm giác của dây IX ở hành não."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q162",
+      "ordinal": 162,
+      "prompt": "Hạch phó giao cảm chi phối cho tim nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cạnh động mạch cảnh chung."
+        },
+        {
+          "key": "B",
+          "text": "Trung thất."
+        },
+        {
+          "key": "C",
+          "text": "Ngoại tâm mạc hoặc trong thành cơ tim."
+        },
+        {
+          "key": "D",
+          "text": "Nội tâm mạc."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q163",
+      "ordinal": 163,
+      "prompt": "Hệ thần kinh tự chủ chi phối tim có đặc điểm, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sợi tiền hạch phó giao cảm rất dài so với sợi tiền hạch giao cảm."
+        },
+        {
+          "key": "B",
+          "text": "Hạch phó giao cảm nằm gần trung tâm hơn so với hạch giao cảm."
+        },
+        {
+          "key": "C",
+          "text": "Trung tâm phó giao cảm nằm ở hành não trong khi giao cảm nằm ở tủy sống."
+        },
+        {
+          "key": "D",
+          "text": "Bên phải chủ yếu chi phối nút xoang, cơ nhĩ; bên trái chi phối phần còn lại."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q164",
+      "ordinal": 164,
+      "prompt": "Hệ giao cảm và phó giao cảm chi phối tim giống nhau ở đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vị trí trung tâm."
+        },
+        {
+          "key": "B",
+          "text": "Độ dài, ngắn của sợi tiền hạch và hậu hạch."
+        },
+        {
+          "key": "C",
+          "text": "Vị trí của hạch."
+        },
+        {
+          "key": "D",
+          "text": "Phân bố tác dụng của phần bên phải và bên trái."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q165",
+      "ordinal": 165,
+      "prompt": "Dây X phải phân phối đến tim chủ yếu cho",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang và cơ nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ và cơ thất."
+        },
+        {
+          "key": "C",
+          "text": "Nút xoang và nút nhĩ-thất."
+        },
+        {
+          "key": "D",
+          "text": "Bó His, nhánh phải và nhánh trái."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q166",
+      "ordinal": 166,
+      "prompt": "Dây X trái chi phối cho các phần sau của tim, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Nút nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q167",
+      "ordinal": 167,
+      "prompt": "Thần kinh phó giao cảm chi phối cho tim thông qua hóa chất trung gian là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Catecholamin."
+        },
+        {
+          "key": "B",
+          "text": "Epinephrin."
+        },
+        {
+          "key": "C",
+          "text": "Norepinephrin."
+        },
+        {
+          "key": "D",
+          "text": "Acetylcholin."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q168",
+      "ordinal": 168,
+      "prompt": "Cơ chế tác dụng của thần kinh phó giao cảm trên tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt hóa adenyl cyclase làm tăng AMPc."
+        },
+        {
+          "key": "B",
+          "text": "Ức chếadenyl cyclase làm giảm AMPc."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt hóa guanyl cyclase làm tăng GMPc."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế guanyl cyclase làm giảm GMPc."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q169",
+      "ordinal": 169,
+      "prompt": "Bó James là đoạn cuối của bó",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bachman."
+        },
+        {
+          "key": "B",
+          "text": "Wenckeback."
+        },
+        {
+          "key": "C",
+          "text": "Thorel."
+        },
+        {
+          "key": "D",
+          "text": "His"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q170",
+      "ordinal": 170,
+      "prompt": "Kích thích thần kinh phó giao cảm chi phối tim sẽ dẫn đến ức chế",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Kênh K+."
+        },
+        {
+          "key": "C",
+          "text": "Kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Bơm Ca++."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q171",
+      "ordinal": 171,
+      "prompt": "Kích thích thần kinh phó giao cảm chi phối tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm dòng Na+ nhập bào thông qua receptor M1."
+        },
+        {
+          "key": "B",
+          "text": "Giảm dòng Ca++ nhập bào thông qua receptor M2."
+        },
+        {
+          "key": "C",
+          "text": "Giản dòng Na+ xuất bào thông qua receptor M2."
+        },
+        {
+          "key": "D",
+          "text": "Giảm dòng Ca++ xuất bào thông qua receptor M1."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q172",
+      "ordinal": 172,
+      "prompt": "Kích thích thần kinh phó giao cảm chi phối tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt hóa adenyl cyclase dẫn đến kích hoạt các kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế adenyl cyclase dẫn đến bất hoạt các kênh Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt hóa guanyl cyclase dẫn đến kích hoạt các kênh Ca++."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế guanyl cyclase dẫn đến bất hoạt bơm Ca++."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q173",
+      "ordinal": 173,
+      "prompt": "Kích thích thần kinh phó giao cảm chi phối cho tim sẽ dẫn đến 2 tác dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ức chế kênh Na+ và kênh Ca++."
+        },
+        {
+          "key": "B",
+          "text": "Ức chế bơm Ca++ và bơm Na+-K+-ATPase."
+        },
+        {
+          "key": "C",
+          "text": "Ức chế kênh Ca++ và sự phóng thích noradrenalin."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế kênh Na+ và sự phóng thích adrenalin."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q174",
+      "ordinal": 174,
+      "prompt": "Kích thích dây X chi phối cho tim sẽ dẫn đến",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm trương lực và giảm lực co."
+        },
+        {
+          "key": "B",
+          "text": "Giảm trương lực và tăng lực co."
+        },
+        {
+          "key": "C",
+          "text": "Tăng trương lực và giảm lực co."
+        },
+        {
+          "key": "D",
+          "text": "Tăng trương lực và tăng lực co."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q175",
+      "ordinal": 175,
+      "prompt": "Kích thích dây X phải chi phối cho tim sẽ dẫn đến sự thay đổi chủ yếu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm tần số tim."
+        },
+        {
+          "key": "B",
+          "text": "Giảm tốc độ dẫn truyền nhĩ-thất."
+        },
+        {
+          "key": "C",
+          "text": "Giảm trương lực cơ tim."
+        },
+        {
+          "key": "D",
+          "text": "Giảm lực co cơ tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q176",
+      "ordinal": 176,
+      "prompt": "Chọn phát biểu sai về phản xạ áp cảm thụ quan điều hòa tần số tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là phản xạ thường xuyên điều hòa tần số tim khi áp suất máu tăng."
+        },
+        {
+          "key": "B",
+          "text": "Các thụ thể áp suất nằm ở quai động mạch chủ và xoang động mạch cảnh."
+        },
+        {
+          "key": "C",
+          "text": "Nhánh cảm giác của dây IX và X dẫn truyền hướng tâm về nhân bó đơn độc."
+        },
+        {
+          "key": "D",
+          "text": "Ức chế phần vận động của dây X làm tim đập chậm và giảm lực co."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q177",
+      "ordinal": 177,
+      "prompt": "Các thụ thể áp suất tham gia điều hòa tần số tim nằm ở các vị trí sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gần ngoại tâm mạc thất trái."
+        },
+        {
+          "key": "B",
+          "text": "Gần nội tâm mạc thất trái."
+        },
+        {
+          "key": "C",
+          "text": "Quai động mạch chủ."
+        },
+        {
+          "key": "D",
+          "text": "Xoang động mạc cảnh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q178",
+      "ordinal": 178,
+      "prompt": "Dây thần kinh Cyon",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là nhánh vận động của dây IX."
+        },
+        {
+          "key": "B",
+          "text": "Là nhánh vận động của dây X."
+        },
+        {
+          "key": "C",
+          "text": "Là nhánh cảm giác của dây IX."
+        },
+        {
+          "key": "D",
+          "text": "Là nhánh cảm giác của dây X."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q179",
+      "ordinal": 179,
+      "prompt": "Dây thần kinh Hering\\:{",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là nhánh vận động của dây IX."
+        },
+        {
+          "key": "B",
+          "text": "Là nhánh vận động của dây X."
+        },
+        {
+          "key": "C",
+          "text": "Là nhánh cảm giác của dây IX."
+        },
+        {
+          "key": "D",
+          "text": "Là nhánh cảm giác của dây X."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q180",
+      "ordinal": 180,
+      "prompt": "Nếu xung động từ nhĩ xuống thất qua bó James sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thoát được việc tập trung tại nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Giúp xóa được toàn bộ block sinh lý."
+        },
+        {
+          "key": "C",
+          "text": "Gây hội chứng kích thích sớm."
+        },
+        {
+          "key": "D",
+          "text": "Kết nối các đường dẫn truyền phụ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q181",
+      "ordinal": 181,
+      "prompt": "Dây Cyon và Hering dẫn truyền xung động về đến hành não ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân thon."
+        },
+        {
+          "key": "B",
+          "text": "Nhân chêm."
+        },
+        {
+          "key": "C",
+          "text": "Nhân tiền đình."
+        },
+        {
+          "key": "D",
+          "text": "Nhân đơn độc."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q182",
+      "ordinal": 182,
+      "prompt": "Đường ly tâm của phản xạ áp cảm thụ quan",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân lưng và nhánh vận động của dây X."
+        },
+        {
+          "key": "B",
+          "text": "Nhân và nhánh vận động của dây IX."
+        },
+        {
+          "key": "C",
+          "text": "Nhân bó đơn độc theo dây Cyon."
+        },
+        {
+          "key": "D",
+          "text": "Nhân bó đơn độc theo dây Hering."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q183",
+      "ordinal": 183,
+      "prompt": "Khi áp suất máu tăng sẽ tạo phản xạ làm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm tần số tim, giảm lực co cơ tim."
+        },
+        {
+          "key": "B",
+          "text": "Giảm tần số tim, tăng lực co cơ tim."
+        },
+        {
+          "key": "C",
+          "text": "Tăng tần số tim, giảm lực co cơ tim."
+        },
+        {
+          "key": "D",
+          "text": "Tăng tần số tim, tăng lực co cơ tim."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q184",
+      "ordinal": 184,
+      "prompt": "Các thụ thể của phản xạ hóa cảm thụ quan điều hòa tần số tim nhận cảm nồng độ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Natri và clo."
+        },
+        {
+          "key": "B",
+          "text": "Canxi."
+        },
+        {
+          "key": "C",
+          "text": "Kali."
+        },
+        {
+          "key": "D",
+          "text": "O2 và CO2."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q185",
+      "ordinal": 185,
+      "prompt": "Cho các phát biểu sau về phản xạ hóa cảm thụ quan điều hòa tần số tim\\: (1) Các thụ thể hóa học nằm ở xoang động mạch cảnh và quai động mạch chủ; (2) Đường dẫn truyền hướng tâm là dây Cyon và Hering về hành não; (3) Ức chế phần vận động của dây X là tim đập nhanh; Số phát biểu đúng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q186",
+      "ordinal": 186,
+      "prompt": "Nhận định sau về các phản xạ thường xuyên điều hòa tần số tim là sai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phản xạ áp cảm thụ quan và phản xạ tim-tim đều bị kích thích bởi sức căng."
+        },
+        {
+          "key": "B",
+          "text": "Cung phản xạ áp cảm thụ quan và hóa cảm thụ quan về mặt giải phẫu gần giống nhau."
+        },
+        {
+          "key": "C",
+          "text": "Tác dụng của phản xạ hóa cảm thụ quan và tim-tim đều làm tim đập nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Dây X và dây IX tham gia vào cả 3 phản xạ áp cảm thụ quan, hóa cảm thụ quan và tim-tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q187",
+      "ordinal": 187,
+      "prompt": "Phản xạ Bainbridge khởi phát khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất máu tăng."
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ O2 giảm hoặc CO2 tăng."
+        },
+        {
+          "key": "C",
+          "text": "Máu về tâm nhĩ phải nhiều."
+        },
+        {
+          "key": "D",
+          "text": "Co kéo các tạng vùng thượng vị."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q188",
+      "ordinal": 188,
+      "prompt": "Tên gọi khác của phản xạ tim-tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Baroreceptor reflex."
+        },
+        {
+          "key": "B",
+          "text": "Chemoreceptor reflex."
+        },
+        {
+          "key": "C",
+          "text": "Bainbridge."
+        },
+        {
+          "key": "D",
+          "text": "Goltz."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q189",
+      "ordinal": 189,
+      "prompt": "Vùng Bainbridge trong điều hòa tần số tim nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quai động mạch chủ."
+        },
+        {
+          "key": "B",
+          "text": "Xoang động mạch cảnh."
+        },
+        {
+          "key": "C",
+          "text": "Tâm nhĩ phải."
+        },
+        {
+          "key": "D",
+          "text": "Tâm thất trái."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q190",
+      "ordinal": 190,
+      "prompt": "Vùng Bainbridge trong phản xạ tim-tim nằm ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quai động mạch chủ và xoang động mạch cảnh."
+        },
+        {
+          "key": "B",
+          "text": "Giữa tâm nhĩ phải và tâm nhĩ trái."
+        },
+        {
+          "key": "C",
+          "text": "Quanh hai tĩnh mạch đổ vào tâm nhĩ phải."
+        },
+        {
+          "key": "D",
+          "text": "Vùng nút nhĩ-thất giữa tâm nhĩ và tâm thất."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q191",
+      "ordinal": 191,
+      "prompt": "Đặc điểm cấu tạo cơ tâm thất cho thấy",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng dãn tốt hơn co, hoạt động như bình chứa."
+        },
+        {
+          "key": "B",
+          "text": "Khả năng dãn tốt hơn co, hoạt động như cái bơm."
+        },
+        {
+          "key": "C",
+          "text": "Khả năng co tốt hơn dãn, hoạt động như bình chứa."
+        },
+        {
+          "key": "D",
+          "text": "Khả năng co tốt hơn dãn, hoạt động như cái bơm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q192",
+      "ordinal": 192,
+      "prompt": "Nếu xung động đi qua bó James sẽ rút ngắn thời gian",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghỉ tại nút nhĩ-thất."
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền qua bó His."
+        },
+        {
+          "key": "C",
+          "text": "Hưng phấn của hai tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Khử cực từ nội ra ngoại tâm mạc."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q193",
+      "ordinal": 193,
+      "prompt": "Phản xạ bất thường điều hòa tần số tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phản xạ tim-tim."
+        },
+        {
+          "key": "B",
+          "text": "Phản xạ mắt-tim."
+        },
+        {
+          "key": "C",
+          "text": "Phản xạ áp cảm thụ quan."
+        },
+        {
+          "key": "D",
+          "text": "Phản xạ hóa cảm thụ quan."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q194",
+      "ordinal": 194,
+      "prompt": "Phản xạ bất thường điều hòa tần số tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phản xạ áp cảm thụ quan."
+        },
+        {
+          "key": "B",
+          "text": "Phản xạ hóa cảm thụ quan."
+        },
+        {
+          "key": "C",
+          "text": "Phản xạ Bainbridge."
+        },
+        {
+          "key": "D",
+          "text": "Phản xạ Goltz."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q195",
+      "ordinal": 195,
+      "prompt": "Các phản xạ bất thường điều hòa tần số tim có bản chất từ các kích thích",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hóa học."
+        },
+        {
+          "key": "B",
+          "text": "Cơ học."
+        },
+        {
+          "key": "C",
+          "text": "Tâm lý."
+        },
+        {
+          "key": "D",
+          "text": "Tự phát."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q196",
+      "ordinal": 196,
+      "prompt": "Các phản xạ bất thường điều hòa tần số timcó tác dụng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Làm cho tim đập nhanh và tăng huyết áp."
+        },
+        {
+          "key": "B",
+          "text": "Làm tim đập chậm hoặc ngừng đập."
+        },
+        {
+          "key": "C",
+          "text": "Giữ ổn định tần số tim ở mức bình thường."
+        },
+        {
+          "key": "D",
+          "text": "Điều chỉnh tần số tim về mức bình thường."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q197",
+      "ordinal": 197,
+      "prompt": "Nếu xung động không đi theo đường bình thường mà đi qua bó James thì thời gian dẫn truyền sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngắn lại."
+        },
+        {
+          "key": "B",
+          "text": "Dài ra."
+        },
+        {
+          "key": "C",
+          "text": "Ngắn lại hoặc dài ra tùy vị trí của bó James."
+        },
+        {
+          "key": "D",
+          "text": "Không thay đổi."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q198",
+      "ordinal": 198,
+      "prompt": "Đường dẫn truyền xung động nối tắt từ cơ tâm nhĩ, nút nhĩ-thất hoặc bó His đến các phần xa của mạng Purkinje hoặc cơ tâm thất. Đây là mô tả đặc điểm của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q199",
+      "ordinal": 199,
+      "prompt": "Đường dẫn truyền xung động nối tắt đến mạng Purkinje không qua nhánh phải và trái là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bó His."
+        },
+        {
+          "key": "B",
+          "text": "Cầu Kent."
+        },
+        {
+          "key": "C",
+          "text": "Bó James."
+        },
+        {
+          "key": "D",
+          "text": "Bó Mahaim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q200",
+      "ordinal": 200,
+      "prompt": "Nếu xung động đi theo bó Mahaim sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khởi phát hoạt động của cầu Kent."
+        },
+        {
+          "key": "B",
+          "text": "Kết nối dẫn truyền với bó James."
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi trình tự khử cực trong tâm thất."
+        },
+        {
+          "key": "D",
+          "text": "Đảo ngược hướng lan từ nội ra ngoại tâm mạc."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q201",
+      "ordinal": 201,
+      "prompt": "Số pha của điện thế màng tế bào cơ tim là",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q202",
+      "ordinal": 202,
+      "prompt": "Pha 0 trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghỉ (phân cực)."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực đến ngưỡng."
+        },
+        {
+          "key": "C",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q203",
+      "ordinal": 203,
+      "prompt": "Pha khử cực nhanh trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q204",
+      "ordinal": 204,
+      "prompt": "Pha 1 trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghỉ (phân cực)."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "D",
+          "text": "Bình nguyên."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q205",
+      "ordinal": 205,
+      "prompt": "Pha tái cực sớm trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q206",
+      "ordinal": 206,
+      "prompt": "So sánh độ dày và khả năng chịu áp lực của các thành cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tâm thất phải > tâm thất trái > tâm nhĩ."
+        },
+        {
+          "key": "B",
+          "text": "Tâm thất trái > tâm thất phải > tâm nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Tâm thất trái > tâm nhĩ > tâm thất phải."
+        },
+        {
+          "key": "D",
+          "text": "Tâm nhĩ > tâm thất trái > tâm thất phải."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q207",
+      "ordinal": 207,
+      "prompt": "Pha 2 trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q208",
+      "ordinal": 208,
+      "prompt": "Pha bình nguyên trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q209",
+      "ordinal": 209,
+      "prompt": "Pha 3 trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q210",
+      "ordinal": 210,
+      "prompt": "Pha tái cực nhanh trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q211",
+      "ordinal": 211,
+      "prompt": "Pha 4 trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghỉ (phân cực)."
+        },
+        {
+          "key": "B",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q212",
+      "ordinal": 212,
+      "prompt": "Pha nghỉ trong hoạt động điện học của màng tế bào cơ tim là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q213",
+      "ordinal": 213,
+      "prompt": "Về mặt điện học, tế bào cơ tim được chia ra",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào tạo nhịp, tế bào dẫn truyền và tế bào cơ nhĩ, cơ thất."
+        },
+        {
+          "key": "B",
+          "text": "Tế bào dưới nội tâm mạc và tế bào dưới ngoại tâm mạc."
+        },
+        {
+          "key": "C",
+          "text": "Tế bào khử cực, tế bào tái cực và tế bào nghỉ."
+        },
+        {
+          "key": "D",
+          "text": "Tế bào đáp ứng nhanh và tế bào đáp ứng chậm."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q214",
+      "ordinal": 214,
+      "prompt": "Cách phân chia tế bào cơ tim thành 2 loại đáp ứng nhanh và đáp ứng chậm dựa vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự cấp máu nuôi dưỡng."
+        },
+        {
+          "key": "B",
+          "text": "Đặc điểm mô học."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động điện học."
+        },
+        {
+          "key": "D",
+          "text": "Khả năng co dãn."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q215",
+      "ordinal": 215,
+      "prompt": "Loại cơ tim đáp ứng nhanh bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ nhĩ, cơ thất."
+        },
+        {
+          "key": "B",
+          "text": "Mô nút và dẫn truyền."
+        },
+        {
+          "key": "C",
+          "text": "Cơ nhĩ, cơ thất và mô nút."
+        },
+        {
+          "key": "D",
+          "text": "Cơ nhĩ, cơ thất và mô dẫn truyền."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q216",
+      "ordinal": 216,
+      "prompt": "Loại cơ tim đáp ứng chậm bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút."
+        },
+        {
+          "key": "B",
+          "text": "Mô nút và dẫn truyền."
+        },
+        {
+          "key": "C",
+          "text": "Mô nút và cơ nhĩ, cơ thất."
+        },
+        {
+          "key": "D",
+          "text": "Cơ nhĩ, cơ thất và mô dẫn truyền."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q217",
+      "ordinal": 217,
+      "prompt": "So với tâm thất trái, tâm thất phải có áp suất trung bình bằng khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/3"
+        },
+        {
+          "key": "B",
+          "text": "1/5."
+        },
+        {
+          "key": "C",
+          "text": "1/7."
+        },
+        {
+          "key": "D",
+          "text": "1/9."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q218",
+      "ordinal": 218,
+      "prompt": "So sánh mức độ điển hình của 5 pha trên đồ thị điện thế màng từng phần cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mô nút > cơ nhĩ > cơ thất."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ > cơ thất > mô nút."
+        },
+        {
+          "key": "C",
+          "text": "Cơ thất > cơ nhĩ> mô nút."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất >mô nút> cơ nhĩ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q219",
+      "ordinal": 219,
+      "prompt": "Pha bình nguyên của đồ thị điện thế màng phần cơ tim sau là điển hình nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Cơ nhĩ."
+        },
+        {
+          "key": "C",
+          "text": "Bó His."
+        },
+        {
+          "key": "D",
+          "text": "Cơ thất."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q220",
+      "ordinal": 220,
+      "prompt": "Trạng thái điện học sau trên đồ thị điện thế màng tế bào cơ tim loại đáp ứng nhanh bị tách thành 2 pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trạng thái nghỉ, phân cực."
+        },
+        {
+          "key": "B",
+          "text": "Tăng điện thế đến ngưỡng."
+        },
+        {
+          "key": "C",
+          "text": "Trạng thái kích thích, khử cực."
+        },
+        {
+          "key": "D",
+          "text": "Trạng thái hồi cực."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q221",
+      "ordinal": 221,
+      "prompt": "Pha 0 điện thế màng tế bào cơ tim loại đáp ứng nhanh là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q222",
+      "ordinal": 222,
+      "prompt": "Bình thường tế bào cơ tim loại đáp ứng nhanh bị kích thích gây khử cực bởi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xung động lan ra từ nút xoang."
+        },
+        {
+          "key": "B",
+          "text": "Noradrenalin từ thần kinh giao cảm."
+        },
+        {
+          "key": "C",
+          "text": "Acetylcholin từ thần kinh phó giao cảm."
+        },
+        {
+          "key": "D",
+          "text": "Khả năng tự hưng phấn."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q223",
+      "ordinal": 223,
+      "prompt": "Ngưỡng kích thích của tế bào cơ tim loại đáp ứng nhanh khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "90mV."
+        },
+        {
+          "key": "B",
+          "text": "70mV."
+        },
+        {
+          "key": "C",
+          "text": "65mV."
+        },
+        {
+          "key": "D",
+          "text": "40mV."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q224",
+      "ordinal": 224,
+      "prompt": "Cơ chế làm tăng điện thế màng cơ tim loại đáp ứng nhanh từ điện thế nghỉ lên điện thế ngưỡng là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở một số kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Mở hàng loạt kênh nhanh."
+        },
+        {
+          "key": "C",
+          "text": "Mở kênh K+, đóng kênh Na+."
+        },
+        {
+          "key": "D",
+          "text": "Mở một số kênh Ca++."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q225",
+      "ordinal": 225,
+      "prompt": "Cơ chế làm thay đổi điện thế màng cơ tim loại đáp ứng nhanh ở pha 0 là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở đột ngột hàng loạt kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Đóng kênh K+, mở kênh Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Khởi phát hoạt động bơm Na+-K+-ATPase."
+        },
+        {
+          "key": "D",
+          "text": "Mở các kênh Ca++ và kênh Na+."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q226",
+      "ordinal": 226,
+      "prompt": "Hiện tượng xảy ra trong pha 0 của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng kênh K+ và kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Đóng kênh K+ và mở kênh Na+."
+        },
+        {
+          "key": "C",
+          "text": "Mở kênh K+ và kênh Na+."
+        },
+        {
+          "key": "D",
+          "text": "Mở kênh K+ và đóng kênh Na+."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q227",
+      "ordinal": 227,
+      "prompt": "Kênh Na+ trong hoạt động điện của tế bào cơ tim loại đáp ứng nhanh có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là kênh nhanh, đóng mở theo điện thế, có hai cổng."
+        },
+        {
+          "key": "B",
+          "text": "Là kênh nhanh, đóng mở theo điện thế, có một cổng."
+        },
+        {
+          "key": "C",
+          "text": "Là kênh nhanh, đóng mở theo hóa học, có hai cổng."
+        },
+        {
+          "key": "D",
+          "text": "Là kênh chậm, đóng mở theo điện thế, có hai cổng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q228",
+      "ordinal": 228,
+      "prompt": "Trong giai đoạn đầu của thông liên thất (có lỗ thông trên vách liên thất giữa thất phải và thất trái), luồng máu sẽ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Di chuyển từ phải sang trái qua lỗ thông."
+        },
+        {
+          "key": "B",
+          "text": "Di chuyển từ trái sang phải qua lỗ thông."
+        },
+        {
+          "key": "C",
+          "text": "Di chuyển theo cả 2 chiều qua lỗ thông."
+        },
+        {
+          "key": "D",
+          "text": "Không di chuyển qua lỗ thông."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q229",
+      "ordinal": 229,
+      "prompt": "Hiện tượng mở kênh Na+ trong pha 0 điện thế màng tế bào cơ tim loại đáp ứng nhanh là biểu hiện điển hình cho các vấn đề sau, ngoại trừ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ chế feedback dương."
+        },
+        {
+          "key": "B",
+          "text": "Hiện tượng overshoot."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động kênh phụ thuộc điện thế."
+        },
+        {
+          "key": "D",
+          "text": "Qui luật tất cả hoặc không."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q230",
+      "ordinal": 230,
+      "prompt": "Chiều di chuyển của dòng Na+ trong pha 0 của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ ngoài vào trong tế bào theo gradient nồng độ và ngược gradient điện thế."
+        },
+        {
+          "key": "B",
+          "text": "Từ ngoài vào trong tế bào theo gradient nồng độ và gradient điện thế."
+        },
+        {
+          "key": "C",
+          "text": "Từ trong ra ngoài tế bào theo gradient nồng độ và ngược gradient điện thế."
+        },
+        {
+          "key": "D",
+          "text": "Từ trong ra ngoài tế bào theo gradient nồng độ và gradient điện thế."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q231",
+      "ordinal": 231,
+      "prompt": "Kết quả điện học của pha 0 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảo ngược điện thế và xảy ra hiện tượng quá đà."
+        },
+        {
+          "key": "B",
+          "text": "Đảo ngược điện thế nhưng không có overshoot."
+        },
+        {
+          "key": "C",
+          "text": "Không xảy ra đảo ngược điện thế và không có hiện tượng quá đà."
+        },
+        {
+          "key": "D",
+          "text": "Không xảy ra đảo ngược điện thế nhưng có overshoot."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q232",
+      "ordinal": 232,
+      "prompt": "Kết thúc pha 0 điện thế màng tế bào cơ tim loại đáp ứng nhanh có hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mất phân bố điện tích và mất phân bố ion Na+ như bình thường."
+        },
+        {
+          "key": "B",
+          "text": "Mất phân bố điện tích và mất phân bố ion K+ như bình thường."
+        },
+        {
+          "key": "C",
+          "text": "Mất phân bố điện tích và mất phân bố ion Ca++ như bình thường."
+        },
+        {
+          "key": "D",
+          "text": "Tái lập sự phân bố điện tích và các ion như bình thường."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q233",
+      "ordinal": 233,
+      "prompt": "Điện thế màng tế bào cơ tim loại đáp ứng nhanh đạt trị số cao nhất vào cuối pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q234",
+      "ordinal": 234,
+      "prompt": "Hiện tượng overshoot của tế bào cơ tim là hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào cơ tim co cực đại."
+        },
+        {
+          "key": "B",
+          "text": "Dòng Ca++vào tế bào nhiều nhất."
+        },
+        {
+          "key": "C",
+          "text": "Kích thích đạt đến giá trị ngưỡng."
+        },
+        {
+          "key": "D",
+          "text": "Điện thế màng vượt mức 0mV."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q235",
+      "ordinal": 235,
+      "prompt": "Trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh khi kết thúc pha 0 khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "10mV."
+        },
+        {
+          "key": "B",
+          "text": "20mV."
+        },
+        {
+          "key": "C",
+          "text": "30mV."
+        },
+        {
+          "key": "D",
+          "text": "40mV."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q236",
+      "ordinal": 236,
+      "prompt": "Điện thế màng tế bào cơ tim loại đáp ứng nhanh tăng trong pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q237",
+      "ordinal": 237,
+      "prompt": "Pha 1 điện thế màng tế bào cơ tim loại đáp ứng nhanh là pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử cực nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Tái cực sớm."
+        },
+        {
+          "key": "C",
+          "text": "Bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tái cực nhanh."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q238",
+      "ordinal": 238,
+      "prompt": "Cơ chế làm thay đổi điện thế màng cơ tim loại đáp ứng nhanh ở pha 1 là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mở đột ngột hàng loạt kênh Na+."
+        },
+        {
+          "key": "B",
+          "text": "Mở kênh K+, mở kênh Ca++."
+        },
+        {
+          "key": "C",
+          "text": "Khởi phát hoạt động bơm Na+-K+-ATPase."
+        },
+        {
+          "key": "D",
+          "text": "Mở các kênh K+ và giảm dần dòng Na+."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q239",
+      "ordinal": 239,
+      "prompt": "Tính chất co cơ của cơ tim",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có cơ chế phân tử giống cơ vân và tính tự chủ giống cơ trơn."
+        },
+        {
+          "key": "B",
+          "text": "Có cấu tạo vân sáng vân tối giống cơ vân và tính co bóp khỏe giống cơ trơn."
+        },
+        {
+          "key": "C",
+          "text": "Có khả năng hoạt động như một hợp bào giống cơ vân và cơ trơn."
+        },
+        {
+          "key": "D",
+          "text": "Có khả năng liên kết giữa tâm nhĩ và tâm thất qua các kênh connexon."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q240",
+      "ordinal": 240,
+      "prompt": "Kênh K+ trong hoạt động điện của tế bào cơ tim loại đáp ứng nhanh có đặc điểm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là kênh nhanh, đóng mở theo điện thế."
+        },
+        {
+          "key": "B",
+          "text": "Là kênh chậm, đóng mở theo hóa học."
+        },
+        {
+          "key": "C",
+          "text": "Là kênh hoạt động dài nhất, đóng mở theo hóa học."
+        },
+        {
+          "key": "D",
+          "text": "Là kênh hoạt động dài nhất, đóng mở theo điện thế."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tim-q241",
+      "ordinal": 241,
+      "prompt": "Chiều di chuyển của dòng K+ trong pha 1 của tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ ngoài vào trong tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "B",
+          "text": "Từ ngoài vào trong tế bào theo gradient điện thế."
+        },
+        {
+          "key": "C",
+          "text": "Từ trong ra ngoài tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "D",
+          "text": "Từ trong ra ngoài tế bào theo gradient điện thế."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q242",
+      "ordinal": 242,
+      "prompt": "Kết quả điện học của pha 1 tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đảo ngược điện thế và xảy ra hiện tượng quá đà."
+        },
+        {
+          "key": "B",
+          "text": "Điện thế màng hơi giảm so với điện thế nghỉ."
+        },
+        {
+          "key": "C",
+          "text": "Điện thế tái cực đạt đến mức khoảng 0mV."
+        },
+        {
+          "key": "D",
+          "text": "Điện thế màng hầu như không thay đổi."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tim-q243",
+      "ordinal": 243,
+      "prompt": "Trị số điện thế màng tế bào cơ tim loại đáp ứng nhanh khi kết thúc pha 1 khoảng",
+      "options": [
+        {
+          "key": "A",
+          "text": "0mV."
+        },
+        {
+          "key": "B",
+          "text": "10mV."
+        },
+        {
+          "key": "C",
+          "text": "20mV."
+        },
+        {
+          "key": "D",
+          "text": "30mV."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q244",
+      "ordinal": 244,
+      "prompt": "Từ cuối pha 0 đến kết thúc pha 1 điện thế màng tế bào cơ tim loại đáp ứng nhanh có hiện tượng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tái lập hoàn toàn phân bố điện tích."
+        },
+        {
+          "key": "B",
+          "text": "Tái lập một phần nhỏ phân bố điện tích."
+        },
+        {
+          "key": "C",
+          "text": "Duy trì sự phân bố điện tích theo kiểu bình nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Tân tái lập một phần điện tích."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q245",
+      "ordinal": 245,
+      "prompt": "Điện thế màng tế bào cơ tim loại đáp ứng nhanh giảm trong các pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "0 và 2."
+        },
+        {
+          "key": "B",
+          "text": "1 và 3."
+        },
+        {
+          "key": "C",
+          "text": "0 và 4."
+        },
+        {
+          "key": "D",
+          "text": "2 và 4."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q246",
+      "ordinal": 246,
+      "prompt": "Sau khi khử cực, điện thế màng tế bào cơ tim loại đáp ứng nhanh bắt đầu giảm ở pha",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "4."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tim-q247",
+      "ordinal": 247,
+      "prompt": "Pha ngắn nhất trong các pha của điện thế màng tế bào cơ tim loại đáp ứng nhanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "0."
+        },
+        {
+          "key": "B",
+          "text": "1."
+        },
+        {
+          "key": "C",
+          "text": "2."
+        },
+        {
+          "key": "D",
+          "text": "3."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q248",
+      "ordinal": 248,
+      "prompt": "Phần lớn kênh Na+ của tế bào cơ tim đáp ứng nhanh sẽ đóng lại vào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cuối pha 0."
+        },
+        {
+          "key": "B",
+          "text": "Cuối pha 1."
+        },
+        {
+          "key": "C",
+          "text": "Đầu pha 2."
+        },
+        {
+          "key": "D",
+          "text": "Đầu pha 3."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tim-q249",
+      "ordinal": 249,
+      "prompt": "Tính chất dòng Na+ trong pha 1 của tế bào cơ tim loại đáp ứng nhanh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngưng thấm hoàn toàn từ ngoài vào trong tế bào."
+        },
+        {
+          "key": "B",
+          "text": "Thấm chậm từ ngoài vào trong tế bào do gần đạt nồng độ bảo hòa."
+        },
+        {
+          "key": "C",
+          "text": "Thấm ồ ạt từ ngoài trong tế bào theo gradient nồng độ."
+        },
+        {
+          "key": "D",
+          "text": "Bơm từ trong ra ngoài tế bào để tái lập phân bố ion."
+        }
+      ],
+      "correctKey": "B"
+    }
+  ]
+}

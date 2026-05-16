@@ -1,0 +1,1832 @@
+{
+  "chapterId": "tieu-hoa",
+  "chapterTitle": "TIEU HOA",
+  "expectedCount": 76,
+  "actualCount": 76,
+  "questions": [
+    {
+      "id": "tieu-hoa-q1",
+      "ordinal": 1,
+      "prompt": "Tuyến nào sau đây KHÔNG phải là tuyến phụ thuộc của hệ tiêu hóa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thực quản"
+        },
+        {
+          "key": "B",
+          "text": "Nước bọt"
+        },
+        {
+          "key": "C",
+          "text": "Gan"
+        },
+        {
+          "key": "D",
+          "text": "Tụy"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q2",
+      "ordinal": 2,
+      "prompt": "Dịch tụy gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Men tiêu hóa cả protein, lipid và glucid"
+        },
+        {
+          "key": "B",
+          "text": "Tất cả men đều được bài tiết dưới dạng tiền men, trừ Trypsin"
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động trong môi trường axit"
+        },
+        {
+          "key": "D",
+          "text": "Các ống tuyến là nơi bài xuất men tiêu hóa"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q3",
+      "ordinal": 3,
+      "prompt": "Câu nào sau đây SAI khi nói về dịch mật",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được bài tiết từng đợt sau các bữa ăn"
+        },
+        {
+          "key": "B",
+          "text": "Được cô đặc trong túi mật"
+        },
+        {
+          "key": "C",
+          "text": "Có tác dụng nhũ tương hóa các hạt lipid nhờ muối mật"
+        },
+        {
+          "key": "D",
+          "text": "Tăng khả năng hấp thu lipid đồng thời với các vitamin tan trong dầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q4",
+      "ordinal": 4,
+      "prompt": "Màng hấp thu ở ruột non nhờ hệ thống nếp gấp tăng diện tích lên",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 lần"
+        },
+        {
+          "key": "B",
+          "text": "10 lần"
+        },
+        {
+          "key": "C",
+          "text": "20 lần"
+        },
+        {
+          "key": "D",
+          "text": "600 lần"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q5",
+      "ordinal": 5,
+      "prompt": "Hoạt động hấp thu diễn ra mạnh nhất ở",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ruột non"
+        },
+        {
+          "key": "B",
+          "text": "Thực quản"
+        },
+        {
+          "key": "C",
+          "text": "Dạ dày"
+        },
+        {
+          "key": "D",
+          "text": "Ruột già"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q6",
+      "ordinal": 6,
+      "prompt": "CHỌN CÂU SAI về quá trình hấp thu Canxi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hấp thu ở tá tràng và hồi tràng"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích bởi hormon GH và vitamin D3"
+        },
+        {
+          "key": "C",
+          "text": "Ức chế bởi Phosphat"
+        },
+        {
+          "key": "D",
+          "text": "Canxi được hấp thu khoảng 30-80% lượng ăn vào"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q7",
+      "ordinal": 7,
+      "prompt": "Quá trình hấp thu Sắt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sắt rất dễ hấp thu khi ở dưới dạng Ferrous (Fe2+)"
+        },
+        {
+          "key": "B",
+          "text": "Phần lớn được hấp thu ở ruột già"
+        },
+        {
+          "key": "C",
+          "text": "Được kích thích khi có sự hiện diện của caffein"
+        },
+        {
+          "key": "D",
+          "text": "Bị ức chế khi có acid ascobic"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q8",
+      "ordinal": 8,
+      "prompt": "Sóng dạ dày co thắt do đói xảy ra khi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường huyết giảm"
+        },
+        {
+          "key": "B",
+          "text": "Dạ dày trống"
+        },
+        {
+          "key": "C",
+          "text": "Có tín hiệu liên quan ăn uống"
+        },
+        {
+          "key": "D",
+          "text": "Kích thích dây thần kinh X"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q9",
+      "ordinal": 9,
+      "prompt": "Vitamin B12 được hấp thu ở hệ tiêu hóa được dự trữ ở cơ quan nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gan"
+        },
+        {
+          "key": "B",
+          "text": "Thận"
+        },
+        {
+          "key": "C",
+          "text": "Lách"
+        },
+        {
+          "key": "D",
+          "text": "Tụy"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q10",
+      "ordinal": 10,
+      "prompt": "Một người không nuốt được nước bọt lâu ngày sẽ mất một lượngnđáng kể",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kali và Bicarbonat"
+        },
+        {
+          "key": "B",
+          "text": "Natri và Kali"
+        },
+        {
+          "key": "C",
+          "text": "Natri"
+        },
+        {
+          "key": "D",
+          "text": "Phosphat"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q11",
+      "ordinal": 11,
+      "prompt": "Hấp thu lipid, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần lớn được hấp thu trực tiếp vào hệ tuần hoàn qua hệ tĩnh mạch cửa"
+        },
+        {
+          "key": "B",
+          "text": "Có hiệu quả nhờ tạo micelles với muối mật"
+        },
+        {
+          "key": "C",
+          "text": "Chủ yếu là monoglycerid, acid béo"
+        },
+        {
+          "key": "D",
+          "text": "80-90% ở dạng chylomicron"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q12",
+      "ordinal": 12,
+      "prompt": "Hoạt động chức năng chính của hệ tiêu hóa, NGOẠI TRỪ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhai và nuốt"
+        },
+        {
+          "key": "B",
+          "text": "Cơ học"
+        },
+        {
+          "key": "C",
+          "text": "Hóa học"
+        },
+        {
+          "key": "D",
+          "text": "Hấp thu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q13",
+      "ordinal": 13,
+      "prompt": "Chất KHÔNG có tác dụng ức chế hoạt động cơ học tại dạ dày",
+      "options": [
+        {
+          "key": "A",
+          "text": "Motilin"
+        },
+        {
+          "key": "B",
+          "text": "Cholecystokinin"
+        },
+        {
+          "key": "C",
+          "text": "Secretin"
+        },
+        {
+          "key": "D",
+          "text": "GIP"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q14",
+      "ordinal": 14,
+      "prompt": "Dây hướng tâm của cung phản xạ bài tiết nước bọt là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây V và dây thiệt hầu"
+        },
+        {
+          "key": "B",
+          "text": "Dây X"
+        },
+        {
+          "key": "C",
+          "text": "Dây thiệt hầu"
+        },
+        {
+          "key": "D",
+          "text": "Dây VII"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q15",
+      "ordinal": 15,
+      "prompt": "Giai đoạn nào trong hoạt động nuốt là có ý thức",
+      "options": [
+        {
+          "key": "A",
+          "text": "Miệng"
+        },
+        {
+          "key": "B",
+          "text": "Hầu"
+        },
+        {
+          "key": "C",
+          "text": "Thực quản"
+        },
+        {
+          "key": "D",
+          "text": "Hầu và thực quản"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q16",
+      "ordinal": 16,
+      "prompt": "Phát biểu nào sau đây về sóng điện căn bản (BER) là SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sóng điện thế màng tế bào cơ vân lúc nghỉ"
+        },
+        {
+          "key": "B",
+          "text": "Dao động trong khoảng -50 đến -60mV"
+        },
+        {
+          "key": "C",
+          "text": "Do bơm Na+-K+-ATPase"
+        },
+        {
+          "key": "D",
+          "text": "Điều khiển thời điểm điện thế động xuất hiện"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q17",
+      "ordinal": 17,
+      "prompt": "Nước bọt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có tác dụng diệt khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Amylase nước bọt phân giải tất cả tinh bột thành maltose"
+        },
+        {
+          "key": "C",
+          "text": "Chất nhầy làm tăng tác dụng của amylase nước bọt"
+        },
+        {
+          "key": "D",
+          "text": "Bài tiết virus HIV"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q18",
+      "ordinal": 18,
+      "prompt": "Nuốt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là một động tác vừa có ý thức vừa không có ý thức"
+        },
+        {
+          "key": "B",
+          "text": "Có tác dụng đẩy thức ăn từ thực quản vào dạ dày"
+        },
+        {
+          "key": "C",
+          "text": "Là động tác cơ học hoàn toàn thuộc về thực quản"
+        },
+        {
+          "key": "D",
+          "text": "Động tác nuốt luôn luôn bị rối loạn ở bệnh nhân hôn mê"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q19",
+      "ordinal": 19,
+      "prompt": "Bài tiết HCl ở dạ dày, câu nào sau đây SAI:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do tế bào cổ tuyến bài tiết"
+        },
+        {
+          "key": "B",
+          "text": "Có sử dụng CO2"
+        },
+        {
+          "key": "C",
+          "text": "Thông qua bơm proton"
+        },
+        {
+          "key": "D",
+          "text": "Được kích thích bởi Acetylcholin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q20",
+      "ordinal": 20,
+      "prompt": "Carboxypeptidase có tác dụng tiêu hóa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lipid"
+        },
+        {
+          "key": "B",
+          "text": "Carbonhydrat"
+        },
+        {
+          "key": "C",
+          "text": "Disaccharide"
+        },
+        {
+          "key": "D",
+          "text": "Dipeptid"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "tieu-hoa-q21",
+      "ordinal": 21,
+      "prompt": "Dịch vị có các enzym tiêu hóa là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pepsin, lipase"
+        },
+        {
+          "key": "B",
+          "text": "Lipase, lactase, sucrase"
+        },
+        {
+          "key": "C",
+          "text": "Pepsin, trypsin, lactase"
+        },
+        {
+          "key": "D",
+          "text": "Sucrase, pepsin, lipase"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q22",
+      "ordinal": 22,
+      "prompt": "Gastrin tăng tiết khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự căng của thành dạ dày do thức ăn"
+        },
+        {
+          "key": "B",
+          "text": "Acid trong lòng dạ dày tăng"
+        },
+        {
+          "key": "C",
+          "text": "Do tăng nồng độ secretin trong máu"
+        },
+        {
+          "key": "D",
+          "text": "Cắt dây thần kinh X"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q23",
+      "ordinal": 23,
+      "prompt": "Sóng nhọn được kích thích bởi các yếu tố sau NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thần kinh giao cảm (phó giao cảm)"
+        },
+        {
+          "key": "B",
+          "text": "Sức căng cơ học của thành ống tiêu hóa"
+        },
+        {
+          "key": "C",
+          "text": "Acetylcholin"
+        },
+        {
+          "key": "D",
+          "text": "Một số hormon tiêu hóa"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q24",
+      "ordinal": 24,
+      "prompt": "HCl và yếu tố nội tại được tiết ra từ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào viền"
+        },
+        {
+          "key": "B",
+          "text": "Tế bào cổ tuyến"
+        },
+        {
+          "key": "C",
+          "text": "Toàn bộ niêm mạc dạ dày"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào chính"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q25",
+      "ordinal": 25,
+      "prompt": "Tác dụng của các thành phần trong dịch vị:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chất nhầy có tác dụng bảo vệ niêm mạc dạ dày"
+        },
+        {
+          "key": "B",
+          "text": "Pepsin thủy phân protein thành acid amin"
+        },
+        {
+          "key": "C",
+          "text": "Amylase có tác dụng thủy phân tinh bột"
+        },
+        {
+          "key": "D",
+          "text": "HCl có tác dụng hoạt hóa pepsin và trypsin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q26",
+      "ordinal": 26,
+      "prompt": "Yếu tố bảo vệ niêm mạc dạ dày gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "HCO3và chất nhầy"
+        },
+        {
+          "key": "B",
+          "text": "Chất nhầy và yếu tố nội tại"
+        },
+        {
+          "key": "C",
+          "text": "HCO3và prostaglandin E2"
+        },
+        {
+          "key": "D",
+          "text": "Chất nhầy và prostaglandin E2"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q27",
+      "ordinal": 27,
+      "prompt": "Prostaglandin E2 là hormon của tế bào niêm mạc dạ dày có tácndụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tiết nhầy, ức chế bài tiết HCl và pepsin"
+        },
+        {
+          "key": "B",
+          "text": "Bảo vệ niêm mạc dạ dày"
+        },
+        {
+          "key": "C",
+          "text": "Ức chế bài tiết pepsin và tăng tiết nhầy"
+        },
+        {
+          "key": "D",
+          "text": "Giảm tiết nhầy và tăng tiết acid HCl"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q28",
+      "ordinal": 28,
+      "prompt": "Yếu tố nào sau đây KHÔNG tham gia điều hòa bài tiết dịch vị bằng đường thể dịch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây X"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Histamin"
+        },
+        {
+          "key": "D",
+          "text": "Prostaglandin E2"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q29",
+      "ordinal": 29,
+      "prompt": "Yếu tố nào sau đây đều có cùng tác dụng lên cơ chế bài tiết dịch vị, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prostaglandin E2"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Glucocorticoid"
+        },
+        {
+          "key": "D",
+          "text": "Histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q30",
+      "ordinal": 30,
+      "prompt": "Dịch tiêu hóa nào sau đây có pH kiềm nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dịch tụy"
+        },
+        {
+          "key": "B",
+          "text": "Dịch vị"
+        },
+        {
+          "key": "C",
+          "text": "Dịch mật"
+        },
+        {
+          "key": "D",
+          "text": "Dịch ruột non"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q31",
+      "ordinal": 31,
+      "prompt": "Dịch tiêu hóa nào sau đây có pH hơi acid:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nước bọt"
+        },
+        {
+          "key": "B",
+          "text": "Dịch tụy"
+        },
+        {
+          "key": "C",
+          "text": "Dịch vị"
+        },
+        {
+          "key": "D",
+          "text": "Dịch mật"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q32",
+      "ordinal": 32,
+      "prompt": "Dịch tiêu hóa nào sau đây có hệ enzym phong phú nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dịch tụy"
+        },
+        {
+          "key": "B",
+          "text": "Dịch vị"
+        },
+        {
+          "key": "C",
+          "text": "Dịch mật"
+        },
+        {
+          "key": "D",
+          "text": "Dịch ruột non"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q33",
+      "ordinal": 33,
+      "prompt": "Dịch tiêu hóa nào sau đây có hệ enzym tiêu hóa Glucid phong phú nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dịch ruột non"
+        },
+        {
+          "key": "B",
+          "text": "Nước bọt"
+        },
+        {
+          "key": "C",
+          "text": "Dịch tụy"
+        },
+        {
+          "key": "D",
+          "text": "Dịch vị"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q34",
+      "ordinal": 34,
+      "prompt": "Điều nào sau đây nói về nước bọt là SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "pH rất acid"
+        },
+        {
+          "key": "B",
+          "text": "Có yếu tố diệt khuẩn"
+        },
+        {
+          "key": "C",
+          "text": "Nơi đào thảo virus dại"
+        },
+        {
+          "key": "D",
+          "text": "Không có men tiêu hóa protein"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q35",
+      "ordinal": 35,
+      "prompt": "Enzym tiêu hóa Protid của dịch tụy là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chymotrypsin, carboxypeptidase, trypsin"
+        },
+        {
+          "key": "B",
+          "text": "Carboxypeptidase, pepsin, lactase"
+        },
+        {
+          "key": "C",
+          "text": "Pepsin, chymosin, trypsin"
+        },
+        {
+          "key": "D",
+          "text": "Chymotrypsin, procarboxypeptidase, pepsin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q36",
+      "ordinal": 36,
+      "prompt": "Trypsinogen có thể được hoạt hóa thành trypsin nhờ, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pepsin"
+        },
+        {
+          "key": "B",
+          "text": "Enteropeptidase"
+        },
+        {
+          "key": "C",
+          "text": "Trypsinogen"
+        },
+        {
+          "key": "D",
+          "text": "Trypsin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q37",
+      "ordinal": 37,
+      "prompt": "Enzym nào sau đây KHÔNG được bài tiết bởi tuyến tụy ngoại tiết:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aminopeptidase"
+        },
+        {
+          "key": "B",
+          "text": "Chymotrypsinogen"
+        },
+        {
+          "key": "C",
+          "text": "Amylase"
+        },
+        {
+          "key": "D",
+          "text": "Lipase"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q38",
+      "ordinal": 38,
+      "prompt": "Chất nào sau đây tham gia điều hòa bài tiết enzym tụy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acetylcholin"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Prostaglandin E2"
+        },
+        {
+          "key": "D",
+          "text": "Histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q39",
+      "ordinal": 39,
+      "prompt": "Yếu tố nào sau đây kích thích bài tiết dịch tụy kiềm nhưng loãng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Secretin"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Cholecystokinin"
+        },
+        {
+          "key": "D",
+          "text": "Histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q40",
+      "ordinal": 40,
+      "prompt": "Thành phần trong dịch mật có tác dụng nhũ tương hóa lipid là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Muối mật"
+        },
+        {
+          "key": "B",
+          "text": "Acid mật"
+        },
+        {
+          "key": "C",
+          "text": "Cholesterol"
+        },
+        {
+          "key": "D",
+          "text": "Sắc tố mật"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q41",
+      "ordinal": 41,
+      "prompt": "Quá trình bài tiết mật được điều hòa bởi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Secretin"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Cholecystokinin"
+        },
+        {
+          "key": "D",
+          "text": "Histamin"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tieu-hoa-q42",
+      "ordinal": 42,
+      "prompt": "Phần ống tiêu hóa hấp thu nhiều nước nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ruột non"
+        },
+        {
+          "key": "B",
+          "text": "Dạ dày"
+        },
+        {
+          "key": "C",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "D",
+          "text": "Ruột già"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q43",
+      "ordinal": 43,
+      "prompt": "Hấp thu nước ở ruột non theo cơ chế nào là chủ yếu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kéo theo chất hòa tan"
+        },
+        {
+          "key": "B",
+          "text": "Vận chuyển tích cực"
+        },
+        {
+          "key": "C",
+          "text": "Vận chuyển tích cực thứ cấp"
+        },
+        {
+          "key": "D",
+          "text": "Khuếch tán dễ dàng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q44",
+      "ordinal": 44,
+      "prompt": "Quá trình hấp thu ở ruột non xảy ra rất mạnh, vì những lý do sau đây, NGOẠI TRỪ",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào niêm mạc ruột non cho các chất khuếch tán qua dễ dàng"
+        },
+        {
+          "key": "B",
+          "text": "Dịch tiêu hóa ở ruột non rất phong phú"
+        },
+        {
+          "key": "C",
+          "text": "Ruột non dài, diện tiếp xúc rất lớn"
+        },
+        {
+          "key": "D",
+          "text": "Niêm mạc ruột non có nhiều nhung mao và vi nhung mao"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q45",
+      "ordinal": 45,
+      "prompt": "Tuyến đáy vị, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bài tiết HCl và pepsin"
+        },
+        {
+          "key": "B",
+          "text": "Phân bố khắp dạ dày, trừ bờ cong nhỏ"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào cổ tuyến bài tiết chất nhày"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào ưu bạc bài tiết Histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q46",
+      "ordinal": 46,
+      "prompt": "Hấp thu fructose ở ruột non theo cơ chế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khuếch tán dễ dàng"
+        },
+        {
+          "key": "B",
+          "text": "Vận chuyển tích cực"
+        },
+        {
+          "key": "C",
+          "text": "Vận chuyển tích cực thứ cấp"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào niêm mạc ruột non cho các chất khuếch tán qua dễ dàng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q47",
+      "ordinal": 47,
+      "prompt": "Hấp thu các ion ở ruột non:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fe2+ được hấp thu tích cực ở tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Cl- được hấp thu tích cực ở hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Ca2+ được hấp thu nhờ sự hỗ trợ của Na+"
+        },
+        {
+          "key": "D",
+          "text": "Acid chlohydric ức chế hấp thu sắt"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q48",
+      "ordinal": 48,
+      "prompt": "Hấp thu acid amin ở ruột non theo cơ chế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vận chuyển tích cực"
+        },
+        {
+          "key": "B",
+          "text": "Ẩm bào"
+        },
+        {
+          "key": "C",
+          "text": "Khuếch tán dễ dàng"
+        },
+        {
+          "key": "D",
+          "text": "Khuếch tán thụ động"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q49",
+      "ordinal": 49,
+      "prompt": "Khi thiếu vitamin D hoặc suy tuyến cận giáp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hấp thu Ca2+ giảm"
+        },
+        {
+          "key": "B",
+          "text": "Hấp thu lipid tăng"
+        },
+        {
+          "key": "C",
+          "text": "Hấp thu Ca2+ tăng"
+        },
+        {
+          "key": "D",
+          "text": "Hấp thu glucid tăng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q50",
+      "ordinal": 50,
+      "prompt": "Hấp thu nước ở ống tiêu hóa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glucose làm tăng hấp thu nước ở ruột non"
+        },
+        {
+          "key": "B",
+          "text": "Lượng nước được hấp thu chủ yếu là từ nguồn ăn uống"
+        },
+        {
+          "key": "C",
+          "text": "Hấp thu tăng lên nhờ muối mật"
+        },
+        {
+          "key": "D",
+          "text": "Hấp thu các vitamin kéo theo nước"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tieu-hoa-q51",
+      "ordinal": 51,
+      "prompt": "Pepsinogen chuyển thành pepsin nhờ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid HCl"
+        },
+        {
+          "key": "B",
+          "text": "Lipase"
+        },
+        {
+          "key": "C",
+          "text": "Pepsin"
+        },
+        {
+          "key": "D",
+          "text": "Protease"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q52",
+      "ordinal": 52,
+      "prompt": "Nơi nào sau đây vừa có chức năng của tuyến nội tiết và tuyếnnngoại tiết?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dạ dày"
+        },
+        {
+          "key": "B",
+          "text": "Gan"
+        },
+        {
+          "key": "C",
+          "text": "Brunner"
+        },
+        {
+          "key": "D",
+          "text": "Đại tràng"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "tieu-hoa-q53",
+      "ordinal": 53,
+      "prompt": "Tuyến Brunner nằm ở:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tá tràng"
+        },
+        {
+          "key": "B",
+          "text": "Hỗng tràng"
+        },
+        {
+          "key": "C",
+          "text": "Hồi tràng"
+        },
+        {
+          "key": "D",
+          "text": "Manh tràng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q54",
+      "ordinal": 54,
+      "prompt": "Chất nào sau đây được hấp thu với số lượng 25-35gr/ngày?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+"
+        },
+        {
+          "key": "B",
+          "text": "Cl-"
+        },
+        {
+          "key": "C",
+          "text": "Fe++"
+        },
+        {
+          "key": "D",
+          "text": "Ca++"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q55",
+      "ordinal": 55,
+      "prompt": "Lớp cơ trơn của ống tiêu hóa có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác dụng đàn hồi"
+        },
+        {
+          "key": "B",
+          "text": "Tác dụng đệm"
+        },
+        {
+          "key": "C",
+          "text": "Nuôi dưỡng toàn bộ hệ tiêu hóa"
+        },
+        {
+          "key": "D",
+          "text": "Ngăn cách với môi trường bên ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q56",
+      "ordinal": 56,
+      "prompt": "Cơ chế đưa thức ăn ra khỏi môn vị dựa vào yếu tố nào là SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng không tuyệt đối của cơ thắt môn vị"
+        },
+        {
+          "key": "B",
+          "text": "Sóng nhu động vùng hang vị"
+        },
+        {
+          "key": "C",
+          "text": "Tác dụng ức chế cơ thắt môn vị của Motilin"
+        },
+        {
+          "key": "D",
+          "text": "Tác dụng kích thích nhu động của Gastrin"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tieu-hoa-q57",
+      "ordinal": 57,
+      "prompt": "Lớp thanh mạc của ống tiêu hóa có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác dụng đệm"
+        },
+        {
+          "key": "B",
+          "text": "Tác dụng đàn hồi"
+        },
+        {
+          "key": "C",
+          "text": "Nuôi dưỡng toàn bộ hệ tiêu hóa"
+        },
+        {
+          "key": "D",
+          "text": "Ngăn cách với môi trường bên ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q58",
+      "ordinal": 58,
+      "prompt": "Lớp dưới niêm mạc của ống tiêu hóa có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nuôi dưỡng toàn bộ hệ tiêu hóa"
+        },
+        {
+          "key": "B",
+          "text": "Tác dụng đệm"
+        },
+        {
+          "key": "C",
+          "text": "Tác dụng đàn hồi"
+        },
+        {
+          "key": "D",
+          "text": "Ngăn cách với môi trường bên ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q59",
+      "ordinal": 59,
+      "prompt": "Đám rối thần kinh cơ ở lớp dưới niêm mạc của ống tiêu hóa có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phối hoạt động nhu động"
+        },
+        {
+          "key": "B",
+          "text": "Điều khiển hoạt động bài tiết HCl"
+        },
+        {
+          "key": "C",
+          "text": "Gây ra hoạt động tiêu hóa"
+        },
+        {
+          "key": "D",
+          "text": "Ngăn cách với môi trường bên ngoài"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q60",
+      "ordinal": 60,
+      "prompt": "Niêm mạc của ruột non có tác dụng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngăn cách với môi trường bên ngoài"
+        },
+        {
+          "key": "B",
+          "text": "Nuôi dưỡng toàn bộ hệ tiêu hóa"
+        },
+        {
+          "key": "C",
+          "text": "Tác dụng đệm"
+        },
+        {
+          "key": "D",
+          "text": "Tác dụng đàn hồi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q61",
+      "ordinal": 61,
+      "prompt": "Nơi nào sau đây bài tiết chất nhầy ở ruột già:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tế bào đài"
+        },
+        {
+          "key": "B",
+          "text": "Nang bài tiết"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào thanh dịch"
+        },
+        {
+          "key": "D",
+          "text": "Ống bài xuất"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q62",
+      "ordinal": 62,
+      "prompt": "Dịch tiêu hóa được bài xuất ở nơi nào sau đây của tuyến tụy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nang acini"
+        },
+        {
+          "key": "B",
+          "text": "Ống bài xuất"
+        },
+        {
+          "key": "C",
+          "text": "Ống Santorini"
+        },
+        {
+          "key": "D",
+          "text": "Bóng Valter"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q63",
+      "ordinal": 63,
+      "prompt": "Somatostatin có tác dụng nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ức chế sự bài tiết gastrin"
+        },
+        {
+          "key": "B",
+          "text": "Kích thích sự bài tiết HCl"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích sự bài tiết yếu tố nội tại"
+        },
+        {
+          "key": "D",
+          "text": "Ức chế hoạt động histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q64",
+      "ordinal": 64,
+      "prompt": "Đặc điểm nào sau đây là của cơ chế bài tiết HCl ở dạ dày:",
+      "options": [
+        {
+          "key": "A",
+          "text": "HCO3- khuếch tán ra khỏi tế bào vào dịch ngoại bào để trao đổi với Cl-"
+        },
+        {
+          "key": "B",
+          "text": "H+ được bài tiết chủ động vào tiểu quản để trao đổi với Na+"
+        },
+        {
+          "key": "C",
+          "text": "Nước đi qua lòng tiểu quản theo bậc thang áp suất keo"
+        },
+        {
+          "key": "D",
+          "text": "Sau khi bài tiết HCl ở dạ dày thì có sự toan hóa nước tiểu và máu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q65",
+      "ordinal": 65,
+      "prompt": "Điểm nào sau đây là của cơ chế bài tiết HCl ở dạ dày:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nước đi qua lòng tiểu quản theo bậc thang áp suất keo"
+        },
+        {
+          "key": "B",
+          "text": "Sau khi bài tiết HCl ở dạ dày thì có sự toan hóa máu"
+        },
+        {
+          "key": "C",
+          "text": "HCO3- khuếch tán ra khỏi tế bào vào dịch ngoại bào để trao đổi với Cl-"
+        },
+        {
+          "key": "D",
+          "text": "H+ được bài tiết chủ động vào tiểu quản để trao đổi với Na+"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "tieu-hoa-q66",
+      "ordinal": 66,
+      "prompt": "Đặc điểm của sự bài tiết gastrin:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự bài tiết gastrin do tác dụng trực tiếp của sản phẩm tiêu hóa protein lên tế bào G"
+        },
+        {
+          "key": "B",
+          "text": "Được bài tiết chủ yếu bởi các tế bào của tuyến môn vị"
+        },
+        {
+          "key": "C",
+          "text": "Bị ức chế bởi pH cao trong lòng dạ dày và bởi somatostatin"
+        },
+        {
+          "key": "D",
+          "text": "Bài tiết khi có sự giảm nồng độ histamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q67",
+      "ordinal": 67,
+      "prompt": "HCl được tạo ra từ giai đoạn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "02"
+        },
+        {
+          "key": "B",
+          "text": "01"
+        },
+        {
+          "key": "C",
+          "text": "03"
+        },
+        {
+          "key": "D",
+          "text": "04"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q68",
+      "ordinal": 68,
+      "prompt": "Hormon nào sau đây làm tăng nhu động của ruột non?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cholecystokinin"
+        },
+        {
+          "key": "B",
+          "text": "Gastrin"
+        },
+        {
+          "key": "C",
+          "text": "Glucagon"
+        },
+        {
+          "key": "D",
+          "text": "GIP"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q69",
+      "ordinal": 69,
+      "prompt": "Các vitamin được tạo thành do vi khuẩn ở ruột già, NGOẠI TRỪ",
+      "options": [
+        {
+          "key": "A",
+          "text": "D"
+        },
+        {
+          "key": "B",
+          "text": "B12"
+        },
+        {
+          "key": "C",
+          "text": "K"
+        },
+        {
+          "key": "D",
+          "text": "Thiamin"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q70",
+      "ordinal": 70,
+      "prompt": "Động tác đại tiện, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là hoạt động hoàn toàn tự động"
+        },
+        {
+          "key": "B",
+          "text": "Có sự phối hợp của cơ thắt trong và cơ thắt ngoài"
+        },
+        {
+          "key": "C",
+          "text": "Điểu khiển bởi phản xạ nội sinh và ngoại sinh"
+        },
+        {
+          "key": "D",
+          "text": "Có thể trì oãn được"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q71",
+      "ordinal": 71,
+      "prompt": "Hoạt động trung tiện, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là hoạt động không ý thức"
+        },
+        {
+          "key": "B",
+          "text": "Nguồn gốc do vi khuẩn lên men thức ăn chưa tiêu hóa"
+        },
+        {
+          "key": "C",
+          "text": "Trung bình 600ml/ngày"
+        },
+        {
+          "key": "D",
+          "text": "Mùi phân do các chất như N2, Hydrogen sulfur, …"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q72",
+      "ordinal": 72,
+      "prompt": "Phản xạ nội sinh trong động tác đại tiện, CHỌN CÂU SAI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng vai trò chủ yếu gây động tác đại tiện"
+        },
+        {
+          "key": "B",
+          "text": "Do tác động lên đám rối Auerbach"
+        },
+        {
+          "key": "C",
+          "text": "Làm ức chế cơ thắt trong của hậu môn"
+        },
+        {
+          "key": "D",
+          "text": "Xảy ra khi thành trực tràng bị căng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q73",
+      "ordinal": 73,
+      "prompt": "Phản xạ ngoại sinh trong động tác đại tiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi trực tràng bị kích thích"
+        },
+        {
+          "key": "B",
+          "text": "Dẫn truyền qua sợi giao cảm"
+        },
+        {
+          "key": "C",
+          "text": "Tác động lên cả cơ thắt trong và cơ thắt ngoài"
+        },
+        {
+          "key": "D",
+          "text": "Làm co cơ thành bụng gây tăng áp lực ổ bụng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q74",
+      "ordinal": 74,
+      "prompt": "Sóng nhu động của đại tràng tăng khi có thức ăn vào dạ dày gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phản xạ dạ dày – ruột già"
+        },
+        {
+          "key": "B",
+          "text": "Phản xạ thần kinh X"
+        },
+        {
+          "key": "C",
+          "text": "Phản xạ dạ dày"
+        },
+        {
+          "key": "D",
+          "text": "Phản xạ ruột già"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q75",
+      "ordinal": 75,
+      "prompt": "Pepsinogen được tiết ra nhiều nhất ở giai đoạn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giai đoạn tâm linh"
+        },
+        {
+          "key": "B",
+          "text": "Giai đoạn miệng"
+        },
+        {
+          "key": "C",
+          "text": "Giai đoạn thực quản"
+        },
+        {
+          "key": "D",
+          "text": "Giai đoạn tá tràng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "tieu-hoa-q76",
+      "ordinal": 76,
+      "prompt": "Yếu tố kích thích bài tiết HCl",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cafein"
+        },
+        {
+          "key": "B",
+          "text": "Prostaglandin E2"
+        },
+        {
+          "key": "C",
+          "text": "Somatostatin"
+        },
+        {
+          "key": "D",
+          "text": "pH dịch vị nhỏ hơn hoặc bằng 2"
+        }
+      ],
+      "correctKey": "A"
+    }
+  ]
+}

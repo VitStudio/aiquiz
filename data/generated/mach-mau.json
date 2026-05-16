@@ -1,0 +1,1256 @@
+{
+  "chapterId": "mach-mau",
+  "chapterTitle": "MACH MAU",
+  "expectedCount": 52,
+  "actualCount": 52,
+  "questions": [
+    {
+      "id": "mach-mau-q1",
+      "ordinal": 1,
+      "prompt": "Hệ thống mạch máu gồm: (1) động mạch, (2) mao mạch, (3) tĩnh mạch, (4) bạch mạch. Hệ thống mạch máu thực hiện các chức năng: (a) tạo động lực cho dòng máu, (b) chứa đựng máu, (c) trao đổi chất, (d) dẫn lưu các thành phần đặc biệt. Ghép cặp nào sau đây là đúng nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1a, 2b, 3c, 4d"
+        },
+        {
+          "key": "B",
+          "text": "1a, 2c, 3b, 4d"
+        },
+        {
+          "key": "C",
+          "text": "1b, 2c, 3d, 4a"
+        },
+        {
+          "key": "D",
+          "text": "1b, 2d, 3a, 4c"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q2",
+      "ordinal": 2,
+      "prompt": "Cho 2 nhận định sau: (I) Trong hệ mạch tổng thiết diện ở mao mạch là lớn nhất; (II) Khi lưu lượng máu không thay đổi thì vận tốc máu ở mao mạch thấp nhất trong hệ mạch.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q3",
+      "ordinal": 3,
+      "prompt": "Cho 2 nhận định sau: (I) Trong hệ mạch tổng thiết diện ở mao mạch là Nhỏ nhất; (II) Khi lưu lượng máu không thay đổi thì vận tốc máu ở mao mạch thấp nhất trong hệ mạch.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q4",
+      "ordinal": 4,
+      "prompt": "Cho 2 nhận định sau: (I) Trong hệ mạch tổng thiết diện ở mao mạch là lớn nhất; (II) Khi lưu lượng máu không thay đổi thì vận tốc máu ở mao mạch cao nhất trong hệ mạch.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q5",
+      "ordinal": 5,
+      "prompt": "Cho 2 nhận định sau: (I) Để máu chảy được thì lực đẩy máu phải thắng được sức cản máu của hệ mạch; (II) Để máu chảy theo 1 chiều thì áp suất đầu vào phải thắng áp suất đầu ra.",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) sai."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q6",
+      "ordinal": 6,
+      "prompt": "Áp suất đóng mạch là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp suất máu khi lực đẩy bằng lực cản máu chảy."
+        },
+        {
+          "key": "B",
+          "text": "Hiệu áp suất máu đầu vào và đầu ra có trị số bằng 0."
+        },
+        {
+          "key": "C",
+          "text": "Áp suất máu tương ứng lúc mạch xẹp."
+        },
+        {
+          "key": "D",
+          "text": "Hiện tượng tăng áp suất đầu ra lớn hơn đầu vào gây phù."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q7",
+      "ordinal": 7,
+      "prompt": "Trường hợp hệ mạch ghép nối tiếp thì sức cản toàn phần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bằng tổng sức cản từng phần."
+        },
+        {
+          "key": "B",
+          "text": "Bằng hiệu sức cản từng phần."
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn sức cản từng phần."
+        },
+        {
+          "key": "D",
+          "text": "Nhỏ hơn sức cản từng phần."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q8",
+      "ordinal": 8,
+      "prompt": "Trường hợp hệ mạch ghép song song thì sức cản toàn phần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bằng tổng sức cản từng phần."
+        },
+        {
+          "key": "B",
+          "text": "Bằng hiệu sức cản từng phần."
+        },
+        {
+          "key": "C",
+          "text": "Lớn hơn sức cản từng phần."
+        },
+        {
+          "key": "D",
+          "text": "Nhỏ hơn sức cản từng phần."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q9",
+      "ordinal": 9,
+      "prompt": "Các yếu tố ảnh hưởng lên sức cản của hệ mạch, chọn câu sai:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bệnh đa hồng cầu làm giảm sức cản."
+        },
+        {
+          "key": "B",
+          "text": "Co mạch làm tăng sức cản và ngược lại."
+        },
+        {
+          "key": "C",
+          "text": "Chiều dài mạch không ảnh hưởng lên sức cản."
+        },
+        {
+          "key": "D",
+          "text": "Tăng protein huyết tương làm tăng sức cản."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q10",
+      "ordinal": 10,
+      "prompt": "Tính đàn hồi của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng dãn ra trong thì tâm thu và thu lại trong thì tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi cơ trơn của lớp áo giữa."
+        },
+        {
+          "key": "C",
+          "text": "Giúp thay đổi thiết diện để điều hòa lưu lượng máu."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch nhỏ."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q11",
+      "ordinal": 11,
+      "prompt": "Tính đàn hồi của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng co nhỏ của thành động mạch làm hẹp lòng mạch."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi chun có trong thành mạch."
+        },
+        {
+          "key": "C",
+          "text": "Giúp thay đổi thiết diện để điều hòa lưu lượng máu."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch nhỏ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q12",
+      "ordinal": 12,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Thành động mạch dày, có nhiều cơ trơn và lá chun hơn thành tĩnh mạch”; (II) “Động mạch thích hợp với chức năng tạo động lực cho dòng máu hơn tĩnh mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q13",
+      "ordinal": 13,
+      "prompt": "Tính đàn hồi của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng co nhỏ của thành động mạch làm hẹp lòng mạch."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi cơ trơn của lớp áo giữa."
+        },
+        {
+          "key": "C",
+          "text": "Giúp máu chảy liên tục trong khi tim bơm máu từng đợt."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất chủ yếu của động mạch nhỏ."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q14",
+      "ordinal": 14,
+      "prompt": "Tính đàn hồi của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng co nhỏ của thành động mạch làm hẹp lòng mạch."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi cơ trơn của lớp áo giữa."
+        },
+        {
+          "key": "C",
+          "text": "Giúp thay đổi thiết diện để điều hòa lưu lượng máu."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch lớn."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q15",
+      "ordinal": 15,
+      "prompt": "Tính co thắt của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng co nhỏ của thành động mạch làm hẹp lòng mạch."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi chun có trong thành mạch."
+        },
+        {
+          "key": "C",
+          "text": "Giúp máu chảy liên tục trong khi tim bơm máu từng đợt."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch lớn."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q16",
+      "ordinal": 16,
+      "prompt": "Tính co thắt của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng dãn ra trong thì tâm thu và thu lại trong thì tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi cơ trơn có trong thành mạch."
+        },
+        {
+          "key": "C",
+          "text": "Giúp máu chảy liên tục trong khi tim bơm máu từng đợt."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch lớn."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q17",
+      "ordinal": 17,
+      "prompt": "Tính co thắt của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng dãn ra trong thì tâm thu và thu lại trong thì tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi chun có trong thành mạch."
+        },
+        {
+          "key": "C",
+          "text": "Giúp thay đổi thiết diện để điều hòa lưu lượng máu."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch lớn."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q18",
+      "ordinal": 18,
+      "prompt": "Tính co thắt của động mạch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là khả năng dãn ra trong thì tâm thu và thu lại trong thì tâm trương."
+        },
+        {
+          "key": "B",
+          "text": "Được thực hiện bởi các sợi chun có trong thành mạch."
+        },
+        {
+          "key": "C",
+          "text": "Giúp máu chảy liên tục trong khi tim bơm máu từng đợt."
+        },
+        {
+          "key": "D",
+          "text": "Là tính chất sinh lý chủ yếu của động mạch nhỏ."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q19",
+      "ordinal": 19,
+      "prompt": "Huyết áp tâm thu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ thuộc vào sức co bóp của cơ tim và thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Phụ thuộc vào trương lực của mạch máu (sức cản thành mạch)."
+        },
+        {
+          "key": "C",
+          "text": "Là trị số thể hiện khả năng lưu thông của máu trong lòng mạch."
+        },
+        {
+          "key": "D",
+          "text": "Là trị số thể hiện hiệu lực làm việc thật sự của tim đẩy máu qua hệ tuần hoàn."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q20",
+      "ordinal": 20,
+      "prompt": "Huyết áp tâm trương:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ thuộc vào sức co bóp của cơ tim và thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Phụ thuộc vào trương lực của mạch máu (sức cản thành mạch)."
+        },
+        {
+          "key": "C",
+          "text": "Là trị số thể hiện khả năng lưu thông của máu trong lòng mạch."
+        },
+        {
+          "key": "D",
+          "text": "Là trị số thể hiện hiệu lực làm việc thật sự của tim đẩy máu qua hệ tuần hoàn."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q21",
+      "ordinal": 21,
+      "prompt": "Huyết áp hiệu số:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ thuộc vào sức co bóp của cơ tim và thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Phụ thuộc vào trương lực của mạch máu (sức cản thành mạch)."
+        },
+        {
+          "key": "C",
+          "text": "Là trị số thể hiện khả năng lưu thông của máu trong lòng mạch."
+        },
+        {
+          "key": "D",
+          "text": "Là trị số thể hiện hiệu lực làm việc thật sự của tim đẩy máu qua hệ tuần hoàn."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q22",
+      "ordinal": 22,
+      "prompt": "Huyết áp trung bình:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phụ thuộc vào sức co bóp của cơ tim và thể tích tâm thu."
+        },
+        {
+          "key": "B",
+          "text": "Phụ thuộc vào trương lực của mạch máu (sức cản thành mạch)."
+        },
+        {
+          "key": "C",
+          "text": "Là trị số thể hiện khả năng lưu thông của máu trong lòng mạch."
+        },
+        {
+          "key": "D",
+          "text": "Là trị số thể hiện hiệu lực làm việc thật sự của tim đẩy máu qua hệ tuần hoàn."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q23",
+      "ordinal": 23,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Thành tĩnh mạch có ít cơ trơn và lá chun hơn thành động mạch”; (II) “Tĩnh mạch thích hợp với chức năng chứa máu hơn động mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q24",
+      "ordinal": 24,
+      "prompt": "Huyết áp hiệu số bình thường bằng khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "30-40mmHg."
+        },
+        {
+          "key": "B",
+          "text": "40-50mmHg."
+        },
+        {
+          "key": "C",
+          "text": "50-60mmHg."
+        },
+        {
+          "key": "D",
+          "text": "60-70mmHg."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q25",
+      "ordinal": 25,
+      "prompt": "Công thức tính huyết áp trung bình:",
+      "options": [
+        {
+          "key": "A",
+          "text": "(Huyết áp tâm thu + huyết áp tâm trương)/2."
+        },
+        {
+          "key": "B",
+          "text": "Huyết áp tâm thu – 1/3 hiệu áp."
+        },
+        {
+          "key": "C",
+          "text": "Huyết áp tâm trương + 1/3 hiệu áp."
+        },
+        {
+          "key": "D",
+          "text": "Hiệu áp + 1/3 huyết áp tâm trương."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q26",
+      "ordinal": 26,
+      "prompt": "Đo huyết áp bằng phương pháp trực tiếp thu được:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 sóng."
+        },
+        {
+          "key": "B",
+          "text": "2 sóng."
+        },
+        {
+          "key": "C",
+          "text": "3 sóng."
+        },
+        {
+          "key": "D",
+          "text": "4 sóng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q27",
+      "ordinal": 27,
+      "prompt": "Sóng cấp I trên đường ghi huyết áp trực tiếp thể hiện sự biến đổi huyết áp theo:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt động của tim."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động của hô hấp."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động của trung tâm vận mạch."
+        },
+        {
+          "key": "D",
+          "text": "Tình trạng của máu."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q28",
+      "ordinal": 28,
+      "prompt": "Sóng cấp II trên đường ghi huyết áp trực tiếp thể hiện sự biến đổi huyết áp theo:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt động của tim."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động của hô hấp."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động của trung tâm vận mạch."
+        },
+        {
+          "key": "D",
+          "text": "Tình trạng của máu."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q29",
+      "ordinal": 29,
+      "prompt": "Sóng cấp III trên đường ghi huyết áp trực tiếp thể hiện sự biến đổi huyết áp theo:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hoạt động của tim."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động của hô hấp."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động của trung tâm vận mạch."
+        },
+        {
+          "key": "D",
+          "text": "Tình trạng của máu."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q30",
+      "ordinal": 30,
+      "prompt": "Huyết áp sẽ giảm khi tần số tim trên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 lần/phút."
+        },
+        {
+          "key": "B",
+          "text": "120 lần/phút."
+        },
+        {
+          "key": "C",
+          "text": "140 lần/phút."
+        },
+        {
+          "key": "D",
+          "text": "160 lần/phút."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q31",
+      "ordinal": 31,
+      "prompt": "Các yếu tố sau làm tăng huyết áp, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tim co bóp mạnh."
+        },
+        {
+          "key": "B",
+          "text": "Độ nhớt của máu giảm."
+        },
+        {
+          "key": "C",
+          "text": "Mạch máu kém đàn hồi."
+        },
+        {
+          "key": "D",
+          "text": "Tuổi cao."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q32",
+      "ordinal": 32,
+      "prompt": "Thụ thể hệ adrenergic trên màng tế bào cơ trơn thành động mạch là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "alpha 1 ngoại trừ nhánh nhỏ đi vào cơ tim và động mạch cơ vân là beta 2."
+        },
+        {
+          "key": "B",
+          "text": "beta 1 ngoại trừ nhánh nhỏ đi vào cơ tim và động mạch cơ vân là alpha 2."
+        },
+        {
+          "key": "C",
+          "text": "alpha 2 ngoại trừ nhánh nhỏ đi vào cơ tim và động mạch cơ vân là beta 1."
+        },
+        {
+          "key": "D",
+          "text": "beta 2 ngoại trừ nhánh nhỏ đi vào cơ tim và động mạch cơ vân là alpha 1."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q33",
+      "ordinal": 33,
+      "prompt": "Trong phản xạ Bainbridge, bộ phận nhận cảm và bộ phận đáp ứng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quai động mạch chủ, xoang động mạch cảnh và nội não."
+        },
+        {
+          "key": "B",
+          "text": "Não và tim."
+        },
+        {
+          "key": "C",
+          "text": "Phổi và tim."
+        },
+        {
+          "key": "D",
+          "text": "Tim và tim."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q34",
+      "ordinal": 34,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Thành động mạch dày, có nhiều cơ trơn và lá chun hơn thành tĩnh mạch”; (II) “Động mạch thích hợp với chức năng chứa máu hơn tĩnh mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q35",
+      "ordinal": 35,
+      "prompt": "Nhóm các hoạt chất sinh học làm tăng huyết áp, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Norepinephrin và epinephrin."
+        },
+        {
+          "key": "B",
+          "text": "Angiotensin II và vasopressin."
+        },
+        {
+          "key": "C",
+          "text": "Endothelin và serotonin."
+        },
+        {
+          "key": "D",
+          "text": "Bradykinin và adenosin."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q36",
+      "ordinal": 36,
+      "prompt": "Hoạt chất sinh học làm giảm huyết áp, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nitric oxid."
+        },
+        {
+          "key": "B",
+          "text": "Histamin."
+        },
+        {
+          "key": "C",
+          "text": "Serotonin."
+        },
+        {
+          "key": "D",
+          "text": "Adenosin."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q37",
+      "ordinal": 37,
+      "prompt": "Các tính chất sau làm cho tĩnh mạch thích hợp với khả năng chứa đựng máu, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng nhiều."
+        },
+        {
+          "key": "B",
+          "text": "Thiết diện lớn."
+        },
+        {
+          "key": "C",
+          "text": "Có nhiều xoang."
+        },
+        {
+          "key": "D",
+          "text": "Có hệ thống van."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q38",
+      "ordinal": 38,
+      "prompt": "Nguyên nhân của tuần hoàn tĩnh mạch, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sức bơm của tim."
+        },
+        {
+          "key": "B",
+          "text": "Sức hút của tim và lồng ngực."
+        },
+        {
+          "key": "C",
+          "text": "Sức ép của cơ và động mạch."
+        },
+        {
+          "key": "D",
+          "text": "Sức đẩy của thành tĩnh mạch."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q39",
+      "ordinal": 39,
+      "prompt": "CVP là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hồi lưu tĩnh mạch."
+        },
+        {
+          "key": "B",
+          "text": "Áp lực tĩnh mạch trung tâm."
+        },
+        {
+          "key": "C",
+          "text": "Huyết áp tĩnh mạch trung bình."
+        },
+        {
+          "key": "D",
+          "text": "Hiệu áp tĩnh mạch."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q40",
+      "ordinal": 40,
+      "prompt": "Trên lâm sàng, CVP thường được đo với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Áp kế thủy ngân."
+        },
+        {
+          "key": "B",
+          "text": "Áp kế nước."
+        },
+        {
+          "key": "C",
+          "text": "Áp kế Ludwig."
+        },
+        {
+          "key": "D",
+          "text": "Áp kế đồng hồ."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q41",
+      "ordinal": 41,
+      "prompt": "Đặc điểm của mao mạch thật sự:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có cơ thắt tiền mao mạch, các tế bào nội mô dính vào nhau."
+        },
+        {
+          "key": "B",
+          "text": "Có cơ thắt tiền mao mạch, các tế bào nội mô không dính vào nhau."
+        },
+        {
+          "key": "C",
+          "text": "Không có cơ thắt tiền mao mạch, các tế bào nội mô dính vào nhau."
+        },
+        {
+          "key": "D",
+          "text": "Không có cơ thắt tiền mao mạch, các tế bào nội mô không dính vào nhau."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q42",
+      "ordinal": 42,
+      "prompt": "Đặc điểm của mao mạch dạng kênh ưu tiên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có cơ thắt tiền mao mạch, các tế bào nội mô dính vào nhau."
+        },
+        {
+          "key": "B",
+          "text": "Có cơ thắt tiền mao mạch, các tế bào nội mô không dính vào nhau."
+        },
+        {
+          "key": "C",
+          "text": "Không có cơ thắt tiền mao mạch, các tế bào nội mô dính vào nhau."
+        },
+        {
+          "key": "D",
+          "text": "Không có cơ thắt tiền mao mạch, các tế bào nội mô không dính vào nhau."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q43",
+      "ordinal": 43,
+      "prompt": "Chức năng chính của mao mạch dạng kênh ưu tiên:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trao đổi chất giữa máu và dịch kẽ."
+        },
+        {
+          "key": "B",
+          "text": "Miễn dịch."
+        },
+        {
+          "key": "C",
+          "text": "Tạo mạch."
+        },
+        {
+          "key": "D",
+          "text": "Đảm bảo sự thông suốt của hệ mạch."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q44",
+      "ordinal": 44,
+      "prompt": "Các yếu tố làm dãn cơ thắt tiền mao mạch, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nồng độ O2 trong dịch kẽ giảm."
+        },
+        {
+          "key": "B",
+          "text": "Nồng độ các chất chuyển hóa ở dịch kẽ tăng."
+        },
+        {
+          "key": "C",
+          "text": "Catecholamin."
+        },
+        {
+          "key": "D",
+          "text": "Nhiệt độ tại mô tăng."
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mach-mau-q45",
+      "ordinal": 45,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Thành động mạch mỏng, có nhiều mô liên kết hơn tĩnh mạch”; (II) “Động mạch thích hợp với chức năng tạo động lực cho dòng máu hơn tĩnh mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q46",
+      "ordinal": 46,
+      "prompt": "So với mao mạch thật sự, mao mạch bạch huyết có:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường kính lớn hơn, tế bào nội mô liên kết chặt chẽ hơn."
+        },
+        {
+          "key": "B",
+          "text": "Đường kính lớn hơn, tế bào nội mô liên kết thiếu chặt chẽ hơn."
+        },
+        {
+          "key": "C",
+          "text": "Đường kính nhỏ hơn, tế bào nội mô liên kết chặt chẽ hơn."
+        },
+        {
+          "key": "D",
+          "text": "Đường kính nhỏ hơn, tế bào nội mô liên kết thiếu chặt chẽ hơn."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q47",
+      "ordinal": 47,
+      "prompt": "Lượng dịch từ mô kẽ sẽ được hệ thống bạch mạch dẫn lưu khoảng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/10."
+        },
+        {
+          "key": "B",
+          "text": "2/10."
+        },
+        {
+          "key": "C",
+          "text": "3/10."
+        },
+        {
+          "key": "D",
+          "text": "4/10."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q48",
+      "ordinal": 48,
+      "prompt": "Mao mạch bạch huyết có các chức năng sau, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuần hoàn."
+        },
+        {
+          "key": "B",
+          "text": "Trao đổi chất."
+        },
+        {
+          "key": "C",
+          "text": "Dinh dưỡng."
+        },
+        {
+          "key": "D",
+          "text": "Miễn dịch."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q49",
+      "ordinal": 49,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Tĩnh mạch có thành mỏng, nhiều mô liên kết và lòng rộng hơn động mạch”; (II) “Tĩnh mạch thích hợp với chức năng chứa máu hơn động mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mach-mau-q50",
+      "ordinal": 50,
+      "prompt": "Cho 2 phát biểu sau về mạch máu: (I) “Thành tĩnh mạch có nhiều mô liên kết và lòng rộng hơn động mạch”; (II) “Tĩnh mạch không thích hợp với chức năng tạo động lực cho dòng máu như động mạch”",
+      "options": [
+        {
+          "key": "A",
+          "text": "(I) và (II) đúng, (I) và (II) có liên quan nhân quả."
+        },
+        {
+          "key": "B",
+          "text": "(I) và (II) đúng, (I) và (II) không liên quan nhân quả."
+        },
+        {
+          "key": "C",
+          "text": "(I) đúng và (II) sai."
+        },
+        {
+          "key": "D",
+          "text": "(I) sai và (II) đúng."
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mach-mau-q51",
+      "ordinal": 51,
+      "prompt": "Tuần hoàn bạch huyết gồm có:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Động mạch bạch huyết, mao mạch bạch huyết và tĩnh mạch bạch huyết."
+        },
+        {
+          "key": "B",
+          "text": "Động mạch bạch huyết và mao mạch bạch huyết."
+        },
+        {
+          "key": "C",
+          "text": "Động mạch bạch huyết và tĩnh mạch bạch huyết."
+        },
+        {
+          "key": "D",
+          "text": "Mao mạch bạch huyết và tĩnh mạch bạch huyết."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mach-mau-q52",
+      "ordinal": 52,
+      "prompt": "Lưu lượng máu tỷ lệ thuận với các yếu tố sau, ngoại trừ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cung lượng tim."
+        },
+        {
+          "key": "B",
+          "text": "Thể tích nhát bóp."
+        },
+        {
+          "key": "C",
+          "text": "Vận tốc dòng máu."
+        },
+        {
+          "key": "D",
+          "text": "Thiết diện mạch."
+        }
+      ],
+      "correctKey": "D"
+    }
+  ]
+}

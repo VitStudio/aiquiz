@@ -1,0 +1,848 @@
+{
+  "chapterId": "mau",
+  "chapterTitle": "MAU",
+  "expectedCount": 50,
+  "actualCount": 35,
+  "questions": [
+    {
+      "id": "mau-q1",
+      "ordinal": 1,
+      "prompt": "Phát biểu đúng về sự sinh ra kháng thể miễn dịch, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qua một quá trình miễn dịch rõ ràng"
+        },
+        {
+          "key": "B",
+          "text": "Không gây ngưng kết ở nhiệt độ lạnh và phòng thí nghiệm"
+        },
+        {
+          "key": "C",
+          "text": "Bản chất là IgG"
+        },
+        {
+          "key": "D",
+          "text": "Không qua nhau thai"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q2",
+      "ordinal": 2,
+      "prompt": "Trong trường hợp mắc bệnh lao, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q3",
+      "ordinal": 3,
+      "prompt": "Kháng thể tự nhiên là kháng thể được sinh ra.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qua một quá trình miễn dịch rõ ràng."
+        },
+        {
+          "key": "B",
+          "text": "Bản chất là IgG."
+        },
+        {
+          "key": "C",
+          "text": "Không gây ngưng kết ở nhiệt độ lạnh và phòng thí nghiệm."
+        },
+        {
+          "key": "D",
+          "text": "Không qua nhau thai."
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q4",
+      "ordinal": 4,
+      "prompt": "Số lượng bạch cầu ở người trưởng thành bình thường.",
+      "options": [
+        {
+          "key": "A",
+          "text": "4000–6000/mm³"
+        },
+        {
+          "key": "B",
+          "text": "6000–8000/mm³"
+        },
+        {
+          "key": "C",
+          "text": "8000–10000/mm³"
+        },
+        {
+          "key": "D",
+          "text": "4000–10000/mm³"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q5",
+      "ordinal": 5,
+      "prompt": "Công thức Arneth, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghiên cứu trên bạch cầu lymphocyte"
+        },
+        {
+          "key": "B",
+          "text": "Bạch cầu càng già, nhân càng chia nhiều múi"
+        },
+        {
+          "key": "C",
+          "text": "Giúp thăm dò tốc độ sinh sản của bạch cầu"
+        },
+        {
+          "key": "D",
+          "text": "Giúp thăm dò tốc độ phá hủy của bạch cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q6",
+      "ordinal": 6,
+      "prompt": "Đời sống bạch cầu, CHỌN CÂU ĐÚNG NHẤT.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thay đổi theo từng loại"
+        },
+        {
+          "key": "B",
+          "text": "Bạch cầu hạt có đời sống vài giờ"
+        },
+        {
+          "key": "C",
+          "text": "Bạch cầu mono phát triển thành đại thực bào, có đời sống vài ngày"
+        },
+        {
+          "key": "D",
+          "text": "Đời sống của bạch cầu lympho ngắn nhất"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q7",
+      "ordinal": 7,
+      "prompt": "Kháng thể miễn dịch là kháng thể được sinh ra, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qua một quá trình miễn dịch rõ ràng"
+        },
+        {
+          "key": "B",
+          "text": "Bản chất là IgG"
+        },
+        {
+          "key": "C",
+          "text": "Không qua nhau thai"
+        },
+        {
+          "key": "D",
+          "text": "Không gây ngưng kết ở nhiệt độ lạnh và trong phòng thí nghiệm"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mau-q8",
+      "ordinal": 8,
+      "prompt": "Bạch cầu hạt trung tính, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân chưa chia múi hoặc chia nhiều múi màu cam đậm"
+        },
+        {
+          "key": "B",
+          "text": "Bào tương có nhiều hạt rất nhỏ, mịn đều nhau"
+        },
+        {
+          "key": "C",
+          "text": "Bào tương bắt màu hồng tím"
+        },
+        {
+          "key": "D",
+          "text": "Bạch cầu càng già, càng nhiều múi"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q9",
+      "ordinal": 9,
+      "prompt": "Lympho B có khả năng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiết ra histamin và leukotrien"
+        },
+        {
+          "key": "B",
+          "text": "Biệt hóa thành tương bào sản xuất kháng thể"
+        },
+        {
+          "key": "C",
+          "text": "Khởi động quá trình miễn dịch"
+        },
+        {
+          "key": "D",
+          "text": "Đáp ứng miễn dịch tế bào"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q10",
+      "ordinal": 10,
+      "prompt": "Bạch cầu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phát sinh từ tế bào máu gốc đa năng trong tủy xương"
+        },
+        {
+          "key": "B",
+          "text": "Biệt hóa thành ba dòng. dòng tủy, dòng hạt và dòng lympho"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào tiền thân dòng lympho phát triển thành ba dòng. lympho T, lympho B và đơn nhân"
+        },
+        {
+          "key": "D",
+          "text": "Lympho không rời khỏi tủy xương trước khi chín"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q11",
+      "ordinal": 11,
+      "prompt": "Chức năng của eosinophil, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiết plasminogen"
+        },
+        {
+          "key": "B",
+          "text": "Đáp ứng trong dị ứng"
+        },
+        {
+          "key": "C",
+          "text": "Thực bào"
+        },
+        {
+          "key": "D",
+          "text": "Chống đông máu trong lòng mạch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q12",
+      "ordinal": 12,
+      "prompt": "Trong trường hợp nhiễm khuẩn cấp tính, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q13",
+      "ordinal": 13,
+      "prompt": "Trong trường hợp viêm mạn tính, tế bào nào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q14",
+      "ordinal": 14,
+      "prompt": "Trong trường hợp dị ứng với thức ăn, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Lymphocyte"
+        },
+        {
+          "key": "D",
+          "text": "Tiểu cầu"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q15",
+      "ordinal": 15,
+      "prompt": "Khi nhiễm ký sinh trùng, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Monocyte"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q16",
+      "ordinal": 16,
+      "prompt": "Plasminogen được giải phóng từ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q17",
+      "ordinal": 17,
+      "prompt": "Trong trường hợp viêm ruột thừa, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q18",
+      "ordinal": 18,
+      "prompt": "Bạch cầu chiếm số lượng thấp nhất trong công thức bạch cầu thông thường là.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Basophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q19",
+      "ordinal": 19,
+      "prompt": "Bạch cầu chiếm số lượng cao nhất trong công thức bạch cầu thông thường là.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "C",
+          "text": "Lymphocyte"
+        },
+        {
+          "key": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q20",
+      "ordinal": 20,
+      "prompt": "Lympho T cảm ứng phá hủy các tác nhân xâm lấn bằng cách.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tấn công trực tiếp vật xâm lấn"
+        },
+        {
+          "key": "B",
+          "text": "Hoạt hóa hệ thống bổ thể"
+        },
+        {
+          "key": "C",
+          "text": "Tấn công gián tiếp bằng cách giải phóng lymphokin"
+        },
+        {
+          "key": "D",
+          "text": "Ngưng kết, kết tụ, trung hòa và làm tan kháng nguyên"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q21",
+      "ordinal": 21,
+      "prompt": "Kháng thể miễn dịch khác với kháng thể tự nhiên ở chỗ, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kháng thể miễn dịch không qua được hàng rào nhau thai"
+        },
+        {
+          "key": "B",
+          "text": "Hoạt tính mạnh ở 37 °C"
+        },
+        {
+          "key": "C",
+          "text": "Nếu bị kích thích lặp lại thì hoạt tính tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Cường độ, hiệu giá và độ nhạy cao hơn nhiều"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q22",
+      "ordinal": 22,
+      "prompt": "Kháng thể của lympho B tấn công trực tiếp kháng nguyên bằng các cách sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngưng kết"
+        },
+        {
+          "key": "B",
+          "text": "Kết tủa"
+        },
+        {
+          "key": "C",
+          "text": "Trung hòa"
+        },
+        {
+          "key": "D",
+          "text": "Gây viêm"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q23",
+      "ordinal": 23,
+      "prompt": "Kháng thể của hệ thống lympho B tấn công trực tiếp vật xâm lấn bằng cách.",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 ý"
+        },
+        {
+          "key": "B",
+          "text": "3 ý"
+        },
+        {
+          "key": "C",
+          "text": "Tối đa 1 ý sai"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctKey": "C"
+    },
+    {
+      "id": "mau-q24",
+      "ordinal": 24,
+      "prompt": "Đặc tính thực bào, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tất cả bạch cầu đều có khả năng thực bào"
+        },
+        {
+          "key": "B",
+          "text": "Khả năng thực bào lớn nhất thuộc về đại thực bào"
+        },
+        {
+          "key": "C",
+          "text": "Khả năng thực bào của bạch cầu tăng lên khi vật lạ bị opsonin hóa"
+        },
+        {
+          "key": "D",
+          "text": "Những nơi viêm là nơi tập trung nhiều bạch cầu"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q25",
+      "ordinal": 25,
+      "prompt": "Phân loại các tế bào tạo máu, CHỌN CÂU SAI.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp tế bào giới hạn"
+        },
+        {
+          "key": "B",
+          "text": "Lớp tế bào gốc"
+        },
+        {
+          "key": "C",
+          "text": "Lớp tế bào tăng sinh và biệt hóa"
+        },
+        {
+          "key": "D",
+          "text": "Lớp tế bào thực hiện chức năng"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q26",
+      "ordinal": 26,
+      "prompt": "Các tế bào liên quan đến dị ứng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "B",
+          "text": "Macrophage"
+        },
+        {
+          "key": "C",
+          "text": "Monocyte"
+        },
+        {
+          "key": "D",
+          "text": "Eosinophil và basophil"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q27",
+      "ordinal": 27,
+      "prompt": "Đại thực bào tại mô có nguồn gốc từ tế bào.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tương bào"
+        },
+        {
+          "key": "B",
+          "text": "Monocyte"
+        },
+        {
+          "key": "C",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q28",
+      "ordinal": 28,
+      "prompt": "Trong trường hợp dị ứng với phấn hoa, loại tế bào sau đây sẽ tăng lên.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eosinophil"
+        },
+        {
+          "key": "B",
+          "text": "Neutrophil"
+        },
+        {
+          "key": "C",
+          "text": "Basophil"
+        },
+        {
+          "key": "D",
+          "text": "Lymphocyte"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q29",
+      "ordinal": 29,
+      "prompt": "Eosinophil thường tập trung nhiều ở.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạch bạch huyết"
+        },
+        {
+          "key": "B",
+          "text": "Niêm mạc đường tiêu hóa"
+        },
+        {
+          "key": "C",
+          "text": "Tổ chức phổi"
+        },
+        {
+          "key": "D",
+          "text": "B và C đúng"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q30",
+      "ordinal": 30,
+      "prompt": "Eosinophil tăng trong trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một số bệnh lý ngoài da"
+        },
+        {
+          "key": "B",
+          "text": "Nhiễm trùng cấp tính"
+        },
+        {
+          "key": "C",
+          "text": "Nhiễm ký sinh trùng"
+        },
+        {
+          "key": "D",
+          "text": "Dị ứng thuốc"
+        }
+      ],
+      "correctKey": "B"
+    },
+    {
+      "id": "mau-q31",
+      "ordinal": 31,
+      "prompt": "Chức năng của bạch cầu lympho T.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Miễn dịch dịch thể"
+        },
+        {
+          "key": "B",
+          "text": "Sản xuất kháng thể"
+        },
+        {
+          "key": "C",
+          "text": "Khởi động quá trình miễn dịch"
+        },
+        {
+          "key": "D",
+          "text": "Miễn dịch tế bào"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q32",
+      "ordinal": 32,
+      "prompt": "Basophil chứa các loại hóa chất sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heparin"
+        },
+        {
+          "key": "B",
+          "text": "Serotonin"
+        },
+        {
+          "key": "C",
+          "text": "Bradykinin"
+        },
+        {
+          "key": "D",
+          "text": "Plasminogen"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q33",
+      "ordinal": 33,
+      "prompt": "Neutrophil tăng lên trong các trường hợp sau, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiêm protein lạ vào cơ thể"
+        },
+        {
+          "key": "B",
+          "text": "Tiêm adrenalin"
+        },
+        {
+          "key": "C",
+          "text": "Tiêm noradrenalin"
+        },
+        {
+          "key": "D",
+          "text": "Ngay sau vận động mạnh"
+        }
+      ],
+      "correctKey": "A"
+    },
+    {
+      "id": "mau-q34",
+      "ordinal": 34,
+      "prompt": "Đại thực bào có khả năng.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiết ra histamin và leukotrien"
+        },
+        {
+          "key": "B",
+          "text": "Tiết ra plasminogen"
+        },
+        {
+          "key": "C",
+          "text": "Đáp ứng miễn dịch qua trung gian tế bào"
+        },
+        {
+          "key": "D",
+          "text": "Khởi động quá trình miễn dịch"
+        }
+      ],
+      "correctKey": "D"
+    },
+    {
+      "id": "mau-q35",
+      "ordinal": 35,
+      "prompt": "Các đặc điểm sau đây làm thực bào xảy ra nhanh hơn, NGOẠI TRỪ.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bề mặt vật lạ thô nhám, gồ ghề"
+        },
+        {
+          "key": "B",
+          "text": "Vật lạ mang điện tích trái dấu với bạch cầu"
+        },
+        {
+          "key": "C",
+          "text": "Vật lạ có kích thước càng lớn"
+        },
+        {
+          "key": "D",
+          "text": "Vật lạ được opsonin hóa"
+        }
+      ],
+      "correctKey": "C"
+    }
+  ]
+}
