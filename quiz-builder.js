@@ -159,7 +159,7 @@ async function generateQuestions() {
   // Step 3: Call AI model via OpenRouter to generate questions from PDF text
   try {
     document.getElementById('loading-text').textContent = 'AI đang tạo câu hỏi...';
-    document.getElementById('loading-hint').textContent = 'Đang gọi OpenRouter AI để tạo câu hỏi từ nội dung PDF';
+    document.getElementById('loading-hint').textContent = 'Đang gọi Server AI để tạo câu hỏi từ nội dung PDF';
     goToStep(2);
 
     state.generationAbortController = new AbortController();

@@ -1,233 +1,157 @@
-# 🧠 AI Quiz Builder — Triển khai lên Vercel
+# 🧠 AI Quiz Builder
 
-Hướng dẫn từng bước deploy toàn bộ ứng dụng (quiz trắc nghiệm Sinh Lý 2 + PDF Quiz Builder) lên Vercel.
+Ứng dụng tạo đề trắc nghiệm từ PDF bằng AI (OpenRouter) + hệ thống quiz Sinh Lý 2 có sẵn.
 
 ---
 
-## 📦 Những gì sẽ được deploy
+## 📋 Nội dung
 
 | Thành phần | Mô tả |
 |------------|-------|
-| `index.html` + `app.js` + `quizv2.html` | Trang chủ quiz Sinh Lý 2 (chọn chương, làm bài, thống kê) |
-| `quiz-builder.html` + `quiz-builder.js` + `quiz-builder.css` | PDF Quiz Builder (tải PDF → AI tạo câu hỏi → chỉnh sửa → làm bài) |
-| `quiz-player.html` + `quiz-player.js` | Trang làm bài trắc nghiệm (timer, review, retry sai) |
-| `api/parse-pdf.js` | Serverless Function: nhận PDF → trích xuất văn bản |
-| `api/generate-questions.js` | Serverless Function: gửi văn bản → OpenRouter AI → nhận câu hỏi |
-| api/package.json | Dependencies cho serverless functions |
+| `index.html` + `app.js` | Trang chủ quiz Sinh Lý 2 |
+| `quiz-builder.html` + `.js` + `.css` | **PDF Quiz Builder** — tải PDF → AI → chỉnh sửa → làm bài |
+| `quiz-player.html` + `quiz-player.js` | Trang làm bài trắc nghiệm |
+| `api/parse-pdf.js` | Serverless: nhận PDF → trích xuất văn bản |
+| `api/generate-questions.js` | Serverless: gửi text → OpenRouter AI → nhận câu hỏi |
+| `api/package.json` | Dependencies (`pdf-parse`) |
 
 ---
 
-## 🪜 Yêu cầu trước khi bắt đầu
+## ⚡ Chế độ hoạt động (2 mode)
 
-1. **Tài khoản GitHub** → [github.com/signup](https://github.com/signup)
-2. **Git installed** → [git-scm.com](https://git-scm.com/downloads)
-3. **Tài khoản Vercel** (miễn phí) → [vercel.com/signup](https://vercel.com/signup) (đăng nhập bằng GitHub)
-4. **Tài khoản OpenRouter** + **API Key** → [openrouter.ai/keys](https://openrouter.ai/keys) (cần nạp tối thiểu $1-5)
+### 1. Demo Mode (chạy local, không cần server)
+Mở file `.html` trực tiếp trên trình duyệt. Khi click "Tạo câu hỏi", app tự tạo **câu hỏi mẫu (mock)** — không cần AI.
+
+### 2. AI Mode (deploy Vercel + OpenRouter)
+Cần deploy lên Vercel + OpenRouter API key. App gửi PDF lên server → parse text → gọi AI → nhận câu hỏi thật dựa trên nội dung PDF.
 
 ---
 
-## 🚀 Bước 1: Push code lên GitHub
+## 🚀 Dùng thử ngay (Demo Mode)
 
-### 1.1. Tạo repository trên GitHub
+1. Mở **quiz-builder.html** trong Chrome / Edge / Firefox
+2. Click vùng upload để chọn file PDF (hoặc kéo thả)
+3. Click "Tiếp theo" → chọn số lượng, loại câu hỏi
+4. Click "Tạo câu hỏi" → app tạo câu hỏi mẫu (mock)
+5. Chỉnh sửa → bấm "Làm bài ngay" → làm bài
 
-- Vào [github.com/new](https://github.com/new)
-- Đặt tên: `ai-quiz` (hoặc tên bạn muốn)
-- Chọn **Public** hoặc **Private**
-- **Không** tích "Add a README" hay ".gitignore"
-- Click **Create repository**
+> **Lưu ý**: Demo tạo câu hỏi mẫu, không dựa trên nội dung PDF thật.
 
-### 1.2. Push code từ máy lên GitHub
+---
 
-Mở **Terminal** (CMD / PowerShell / Git Bash) trong thư mục dự án:
+## 💡 Luồng gọi AI (khi deploy)
+
+```
+Upload PDF → Click "Tạo câu hỏi"
+  → POST /api/parse-pdf → pdf-parse trích xuất text
+    → POST /api/generate-questions (text + config)
+      → OpenRouter (GPT-4o / Claude / Gemini) tạo câu hỏi
+        → Nhận JSON → Vào Editor
+```
+
+**Nếu thất bại**: app tự động fallback về mock questions.
+
+---
+
+## 📦 Yêu cầu deploy
+
+1. Tài khoản GitHub (github.com)
+2. Tài khoản Vercel (vercel.com, miễn phí)
+3. Tài khoản OpenRouter + API Key (openrouter.ai/keys, nạp $1-5)
+4. Git installed
+
+---
+
+## Bước 1: Push code lên GitHub
 
 ```bash
-# Nếu chưa có .gitignore, tạo file để không đẩy file không cần thiết
-echo "node_modules/
-.DS_Store
-*.log
-.env" > .gitignore
-
-# Khởi tạo git repo
 git init
-
-# Thêm tất cả file vào staging
 git add .
-
-# Commit lần đầu
-git commit -m "Initial commit: AI quiz builder with PDF support"
-
-# Thay YOUR_USERNAME và REPO_NAME bằng thông tin của bạn
-git branch -M main
+git commit -m "Initial commit: AI quiz builder"
 git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
-
-# Push lên GitHub
 git push -u origin main
 ```
 
-> **Nếu gặp lỗi "remote: Repository not found"**: Kiểm tra lại tên repo, hoặc tạo trên GitHub trước.
+## Bước 2: Import vào Vercel
 
----
+1. Vào vercel.com → Add New... → Project → Import repo
+2. Framework Preset: **Other**, Root: `./`, Build: để trống, Output: để trống
 
-## 🚀 Bước 2: Import vào Vercel
-
-### 2.1. Đăng nhập Vercel
-
-- Vào [vercel.com](https://vercel.com)
-- Click **Add New... → Project**
-- Chọn **Import Git Repository**
-- Tìm và chọn repository `YOUR_USERNAME/REPO_NAME`
-- Click **Import**
-
-### 2.2. Cấu hình Project
-
-Trong màn hình **Configure Project**:
-
-1. **Framework Preset**: Chọn **Other** (đây là static HTML + API, không dùng framework)
-2. **Root Directory**: Để mặc định là `./`
-3. **Build Command**: Để trống
-4. **Output Directory**: Để trống
-
-5. **Environment Variables** — Click **Add** và thêm:
-
-| Key | Value | Ghi chú |
-|-----|-------|---------|
-| `OPENROUTER_API_KEY` | `sk-or-v1-...` | 🔑 API key từ [openrouter.ai/keys](https://openrouter.ai/keys) |
-| `OPENROUTER_MODEL` | `openai/gpt-4o` | Model muốn dùng (xem danh sách model bên dưới) |
-
-> `OPENROUTER_MODEL` có thể đổi sau. Một số model gợi ý:
-> - `openai/gpt-4o` — chất lượng cao, giá ~$5/1M tokens
-> - `openai/gpt-4o-mini` — rẻ hơn, chất lượng khá
-> - `anthropic/claude-3.5-sonnet` — tốt cho nội dung tiếng Việt
-> - `google/gemini-2.0-flash-001` — miễn phí (có giới hạn)
-
-### 2.3. Deploy
-
-- Click **Deploy**
-- Đợi ~1-2 phút
-- Khi thấy **Congratulations!** — click **Continue to Dashboard**
-
-Vercel sẽ tự động:
-- Phục vụ file `.html`, `.css`, `.js` (static files)
-- Nhận diện thư mục `api/` và biên dịch thành Serverless Functions
-- Cài đặt `pdf-parse` từ `api/package.json`
-
----
-
-## 🚀 Bước 3: Kiểm tra & dùng thử
-
-### 3.1. Lấy URL
-
-Sau khi deploy, bạn có URL dạng:
-```
-https://REPO_NAME.vercel.app
-```
-Ví dụ: `https://ai-quiz.vercel.app`
-
-### 3.2. Các trang có thể truy cập
-
-| URL | Trang |
+### Environment Variables
+| Key | Value |
 |-----|-------|
-| `https://REPO_NAME.vercel.app/` | 🏠 Trang chủ quiz Sinh Lý 2 |
-| `https://REPO_NAME.vercel.app/quiz-builder.html` | 🧠 PDF Quiz Builder |
-| `https://REPO_NAME.vercel.app/quiz-player.html` | 🎮 Trang làm bài |
-| `https://REPO_NAME.vercel.app/quizv2.html` | 📝 Quiz v2 |
+| `OPENROUTER_API_KEY` | Key từ openrouter.ai/keys |
+| `OPENROUTER_MODEL` | `openai/gpt-4o` |
 
-### 3.3. Kiểm tra API hoạt động
+Model: `openai/gpt-4o`, `gpt-4o-mini`, `anthropic/claude-3.5-sonnet`, `google/gemini-2.0-flash-001`
 
-Mở **quiz-builder.html**, upload file PDF, cấu hình, click **"Tạo câu hỏi"**.
+3. Click **Deploy** → đợi ~1 phút → **Congratulations!**
 
-- ✅ **Thành công**: Loading xuất hiện → AI tạo câu hỏi → vào trang chỉnh sửa
-- ❌ **Thất bại**: Rơi vào mock data (câu hỏi giả) → kiểm tra `OPENROUTER_API_KEY`
+## Bước 3: Kiểm tra
 
-Nếu gặp lỗi:
-- Vào **Vercel Dashboard → Project → Functions** để xem log lỗi
-- Kiểm tra API key còn hạn không
-- Kiểm tra tài khoản OpenRouter còn đủ credit không
+URL: `https://REPO_NAME.vercel.app/quiz-builder.html`
 
-### 3.4. Kiểm tra quiz Sinh Lý 2
-
-Trang chủ cần có file JSON dữ liệu quiz. Hiện tại code tìm file trong:
-```
-data/generated/*.json
-```
-
-Nếu không có file này, bạn có thể tạo thủ công một file `data/generated/manifest.json`:
-```json
-{
-  "chapters": [
-    {
-      "id": "ho-hap",
-      "title": "Hô hấp",
-      "filename": "ho-hap.json"
-    }
-  ]
-}
-```
+Upload PDF → cấu hình → click "Tạo câu hỏi":
+- Loading "Đang tải lên và phân tích PDF..." → parse thành công
+- Loading "AI đang tạo câu hỏi..." → OpenRouter thành công
+- Vào mock → kiểm tra API key hoặc Vercel logs
 
 ---
 
-## 🔄 Cập nhật code sau khi deploy
-
-Mỗi lần bạn sửa code, push lên GitHub, Vercel tự động deploy lại:
+## 🔄 Cập nhật code
 
 ```bash
 git add .
-git commit -m "Mô tả thay đổi"
+git commit -m "message"
 git push
 ```
-
-Đợi ~1 phút là code mới online.
-
----
-
-## 🔧 Xử lý sự cố thường gặp
-
-### Lỗi: "OPENROUTER_API_KEY is not configured"
-→ Vào **Vercel Dashboard → Settings → Environment Variables** và thêm key.
-
-### Lỗi: 404 khi vào trang
-→ Kiểm tra URL, đảm bảo đúng dạng `https://ten-repo.vercel.app/quiz-builder.html`.
-
-### Lỗi: "Failed to fetch" khi generate questions
-→ Mở **DevTools (F12) → Console** xem lỗi chi tiết. Kiểm tra log Vercel Functions.
-
-### Muốn đổi model AI
-
-**Cách 1** (không cần deploy lại): Vào **Vercel Dashboard → Settings → Environment Variables** → sửa `OPENROUTER_MODEL` → Save → Deployments → Redeploy.
-
-**Cách 2** (sửa trong code): Sửa dòng này trong `api/generate-questions.js`:
-```javascript
-const OPENROUTER_MODEL = process.env.OPENROUTER_MODEL || 'openai/gpt-4o';
-// Đổi 'openai/gpt-4o' thành model bạn muốn
-```
-
-### Muốn dùng tên miền riêng
-Vào **Vercel Dashboard → Project → Settings → Domains** → Add domain.
+Vercel tự động deploy lại sau ~1 phút.
 
 ---
 
-## 📂 Cấu trúc thư mục sau deploy
+## 🔧 Xử lý sự cố
+
+### "OPENROUTER_API_KEY is not configured"
+Vào **Vercel Dashboard → Settings → Environment Variables** → thêm key.
+
+### 404
+Kiểm tra URL đúng dạng.
+
+### Chỉ thấy mock, không thấy câu hỏi từ AI
+Fallback tự động. Kiểm tra:
+1. API key trong Vercel?
+2. OpenRouter còn credit?
+3. Console (F12) → có dòng "Server generation failed"?
+
+### Đổi model
+**Vercel Dashboard → Settings → Environment Variables** → sửa OPENROUTER_MODEL → Redeploy.
+
+### Tên miền riêng
+**Vercel Dashboard → Project → Settings → Domains** → Add domain.
+
+---
+
+## 📂 Cấu trúc thư mục
 
 ```
 /
-├── index.html           → https://REPO.vercel.app/
-├── quiz-builder.html    → https://REPO.vercel.app/quiz-builder.html
-├── quiz-player.html     → https://REPO.vercel.app/quiz-player.html
-├── quizv2.html          → https://REPO.vercel.app/quizv2.html
-├── styles.css
-├── app.js
-├── quiz-builder.css
-├── quiz-builder.js
-├── quiz-player.js
-├── data/
-│   └── generated/       ← Dữ liệu quiz (manifest.json + các file .json)
+├── index.html              # Trang chủ
+├── app.js / styles.css      # Quiz Sinh Lý 2
+├── quiz-builder.html        # PDF Quiz Builder
+├── quiz-builder.js          # Logic builder
+├── quiz-builder.css         # Style OLED dark
+├── quiz-player.html         # Trang làm bài
+├── quiz-player.js           # Logic làm bài
+├── quizv2.html / lms.html   # Phiên bản khác
+├── data/generated/          # Dữ liệu quiz
 ├── api/
-│   ├── parse-pdf.js           → POST /api/parse-pdf
-│   ├── generate-questions.js  → POST /api/generate-questions
+│   ├── parse-pdf.js         # POST /api/parse-pdf
+│   ├── generate-questions.js # POST /api/generate-questions
 │   └── package.json
+├── pdf-quiz-builder-spec.md # Spec
 └── README.md
 ```
 
 ---
 
-*Deploy xong rồi! Giờ bạn có thể truy cập từ bất kỳ đâu, trên điện thoại hay máy tính.* 🎉
+*Deploy xong! Truy cập từ bất kỳ đâu.* 🎉

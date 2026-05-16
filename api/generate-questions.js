@@ -148,7 +148,7 @@ Return ONLY valid JSON in this exact structure:
           { role: 'user', content: prompt }
         ],
         temperature: 0.7,
-        max_tokens: 4096,
+        max_tokens: 8192,
         response_format: { type: 'json_object' }
       })
     });
