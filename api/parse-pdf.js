@@ -1,13 +1,20 @@
 const pdfParse = require('pdf-parse');
 
-// Simple in-memory cache (in production, use Vercel KV or similar)
-const pdfCache = new Map();
+// Helper to read stream into buffer
+function readStream(stream) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    stream.on('data', (chunk) => chunks.push(chunk));
+    stream.on('end', () => resolve(Buffer.concat(chunks)));
+    stream.on('error', (err) => reject(err));
+  });
+}
 
-module.exports = async (req, res) => {
+const handler = async (req, res) => {
   // Enable CORS
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, X-Filename');
 
   if (req.method === 'OPTIONS') {
     res.status(200).end();
@@ -19,48 +26,29 @@ module.exports = async (req, res) => {
   }
 
   try {
-    const buffer = req.body;
-    if (!buffer || buffer.length === 0) {
-      return res.status(400).json({ error: 'No PDF file provided' });
-    }
+    const buffer = await readStream(req);
 
-    if (buffer.length > 20 * 1024 * 1024) {
-      return res.status(400).json({ error: 'File too large. Maximum size is 20MB.' });
+    if (!buffer || buffer.length === 0) {
+      return res.status(400).json({ error: 'No PDF content provided' });
     }
 
     const data = await pdfParse(buffer);
     
-    const sessionId = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
-    
-    // Split text into pages
+    // Split text into pages for easier filtering later
     const pages = data.text
       .split(/\f/)
-      .filter(page => page.trim().length > 0)
       .map((text, index) => ({
         pageNumber: index + 1,
         text: text.trim()
-      }));
-
-    // Cache the extracted content
-    pdfCache.set(sessionId, {
-      filename: req.headers['x-filename'] || 'document.pdf',
-      pages,
-      totalPages: data.numpages || pages.length,
-      fullText: data.text
-    });
-
-    // Clean old cache entries (keep last 50)
-    if (pdfCache.size > 50) {
-      const oldestKey = pdfCache.keys().next().value;
-      pdfCache.delete(oldestKey);
-    }
+      }))
+      .filter(page => page.text.length > 0);
 
     return res.status(200).json({
       success: true,
-      sessionId,
       filename: req.headers['x-filename'] || 'document.pdf',
       totalPages: data.numpages || pages.length,
-      textLength: data.text.length,
+      fullText: data.text,
+      pages,
       message: `Successfully extracted ${pages.length} pages from PDF.`
     });
   } catch (error) {
@@ -72,5 +60,9 @@ module.exports = async (req, res) => {
   }
 };
 
-// Export cache for use by other functions
-module.exports.pdfCache = pdfCache;
+module.exports = handler;
+module.exports.config = {
+  api: {
+    bodyParser: false,
+  },
+};

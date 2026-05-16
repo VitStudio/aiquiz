@@ -7,7 +7,7 @@ const API_BASE = '/api'; // Vercel serverless path
 const state = {
   currentStep: 0,
   pdfFile: null,
-  pdfSessionId: null,
+  pdfContent: { fullText: '', pages: [], totalPages: 0 },
   questions: [],
   selectedQuestionIndex: null,
   generationAbortController: null,
@@ -112,48 +112,54 @@ function handleFileSelect(file) {
   document.getElementById('upload-next-btn').disabled = false;
 }
 
-async function uploadPdf() {
-  if (!state.pdfFile) return null;
-  const formData = new FormData();
-  formData.append('pdf', state.pdfFile);
-  formData.append('filename', state.pdfFile.name);
-
-  try {
-    document.getElementById('loading-text').textContent = '\u0110ang t\u1ea3i l\u00ean v\u00e0 ph\u00e2n t\u00edch PDF...';
-    goToStep(2);
-
-    const response = await fetch(API_BASE + '/parse-pdf', {
-      method: 'POST',
-      headers: { 'X-Filename': state.pdfFile.name },
-      body: formData
-    });
-
-    if (!response.ok) {
-      const err = await response.json().catch(() => ({ error: 'Upload failed' }));
-      throw new Error(err.error || 'Upload failed');
-    }
-
-    const result = await response.json();
-    state.pdfSessionId = result.sessionId;
-    return result;
-  } catch (error) {
-    document.getElementById('loading-text').textContent = 'L\u1ed7i: ' + error.message;
-    document.getElementById('loading-hint').textContent = 'Vui l\u00f2ng th\u1eed l\u1ea1i.';
-    throw error;
-  }
-}
-
 async function generateQuestions() {
-  if (!state.pdfSessionId) {
-    // Demo mode: generate mock questions if no server
+  // Step 1: If PDF was uploaded but not yet parsed, try to parse it via server
+  if (state.pdfFile && !state.pdfContent.fullText && state.pdfContent.pages.length === 0) {
+    try {
+      document.getElementById('loading-text').textContent = 'Đang tải lên và phân tích PDF...';
+      document.getElementById('loading-hint').textContent = 'Kết nối đến server Vercel để xử lý PDF';
+      goToStep(2);
+
+      const response = await fetch(API_BASE + '/parse-pdf', {
+        method: 'POST',
+        headers: { 
+          'Content-Type': 'application/pdf',
+          'X-Filename': state.pdfFile.name 
+        },
+        body: state.pdfFile
+      });
+
+      if (!response.ok) {
+        const err = await response.json().catch(() => ({ error: 'Parse failed' }));
+        throw new Error(err.error || 'Parse failed');
+      }
+
+      const result = await response.json();
+      state.pdfContent = {
+        fullText: result.fullText,
+        pages: result.pages || [],
+        totalPages: result.totalPages || 0
+      };
+    } catch (parseError) {
+      console.warn('PDF parse failed (server not available?), using mock:', parseError);
+      // Fallback: generate mock questions
+      state.questions = generateMockQuestions();
+      enterEditor();
+      return;
+    }
+  }
+
+  // Step 2: If we still have no PDF content (no file uploaded), use mock
+  if (!state.pdfContent.fullText && state.pdfContent.pages.length === 0) {
     state.questions = generateMockQuestions();
     enterEditor();
     return;
   }
 
+  // Step 3: Call AI model via OpenRouter to generate questions from PDF text
   try {
-    document.getElementById('loading-text').textContent = 'AI \u0111ang t\u1ea1o c\u00e2u h\u1ecfi...';
-    document.getElementById('loading-hint').textContent = 'Ph\u00e2n t\u00edch n\u1ed9i dung v\u00e0 t\u1ea1o c\u00e2u h\u1ecfi tr\u1eafc nghi\u1ec7m';
+    document.getElementById('loading-text').textContent = 'AI đang tạo câu hỏi...';
+    document.getElementById('loading-hint').textContent = 'Đang gọi OpenRouter AI để tạo câu hỏi từ nội dung PDF';
     goToStep(2);
 
     state.generationAbortController = new AbortController();
@@ -167,7 +173,9 @@ async function generateQuestions() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        sessionId: state.pdfSessionId,
+        fullText: state.pdfContent.fullText,
+        pages: state.pdfContent.pages,
+        totalPages: state.pdfContent.totalPages,
         questionCount: parseInt(document.getElementById('q-count').value) || 10,
         types,
         difficulty: document.getElementById('q-difficulty').value,
@@ -188,11 +196,11 @@ async function generateQuestions() {
     enterEditor();
   } catch (error) {
     if (error.name === 'AbortError') {
-      document.getElementById('loading-text').textContent = '\u0110\u00e3 h\u1ee7y t\u1ea1o c\u00e2u h\u1ecfi.';
+      document.getElementById('loading-text').textContent = 'Đã hủy tạo câu hỏi.';
       return;
     }
     // Fallback to mock on error
-    console.warn('Server generation failed, using mock data:', error);
+    console.warn('AI generation failed, using mock data:', error);
     state.questions = generateMockQuestions();
     enterEditor();
   }

@@ -1,12 +1,9 @@
 // ─── POST /api/generate-questions ───
 // Vercel serverless function that uses OpenRouter to generate quiz questions from extracted PDF text
-// Accepts JSON: { sessionId, questionCount, types[], difficulty, language, pageRange, topicContext }
+// Accepts JSON: { fullText, pages[], questionCount, types[], difficulty, language, pageRange, topicContext }
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const OPENROUTER_MODEL = process.env.OPENROUTER_MODEL || 'openai/gpt-4o';
-
-// Simple in-memory cache (in production, use Vercel KV)
-const textCache = new Map();
 
 module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -22,28 +19,32 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { sessionId, questionCount = 10, types = ['mcq', 'true-false'], difficulty = 'mixed', language = 'auto', pageRange = '', topicContext = '' } = req.body;
+    const { 
+      fullText, 
+      pages = [], 
+      questionCount = 10, 
+      types = ['mcq', 'true-false'], 
+      difficulty = 'mixed', 
+      language = 'auto', 
+      pageRange = '', 
+      topicContext = '' 
+    } = req.body;
 
-    if (!sessionId) {
-      return res.status(400).json({ error: 'Session ID is required' });
+    if (!fullText && pages.length === 0) {
+      return res.status(400).json({ error: 'Source text is required' });
     }
 
-    // Retrieve cached text
-    const cachedText = textCache.get(sessionId);
-    if (!cachedText) {
-      return res.status(404).json({ error: 'Session not found. Please re-upload the PDF.' });
-    }
-
-    let textContent = cachedText.text;
+    let textContent = fullText || pages.map(p => p.text).join('\n\n');
 
     // Apply page range filter if specified
-    if (pageRange) {
+    if (pageRange && pages.length > 0) {
       const match = pageRange.match(/^(\d+)\s*-\s*(\d+)$/);
       if (match) {
         const start = parseInt(match[1]);
         const end = parseInt(match[2]);
-        textContent = cachedText.pages
-          .filter((_, i) => i + 1 >= start && i + 1 <= end)
+        textContent = pages
+          .filter(p => p.pageNumber >= start && p.pageNumber <= end)
+          .map(p => p.text)
           .join('\n\n');
       }
     }
@@ -125,7 +126,6 @@ Return ONLY valid JSON in this exact structure:
 
     if (!OPENROUTER_API_KEY) {
       console.warn('OPENROUTER_API_KEY not configured');
-      // Return a descriptive error
       return res.status(503).json({ 
         error: 'AI service not configured',
         detail: 'OPENROUTER_API_KEY environment variable is not set. Please configure it in Vercel dashboard.',
@@ -137,7 +137,7 @@ Return ONLY valid JSON in this exact structure:
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': \`Bearer \${OPENROUTER_API_KEY}\`,
+        'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
         'HTTP-Referer': process.env.VERCEL_URL || 'https://quiz-builder.vercel.app',
         'X-Title': 'PDF Quiz Builder'
       },
@@ -156,8 +156,7 @@ Return ONLY valid JSON in this exact structure:
     if (!response.ok) {
       const errorText = await response.text();
       console.error('OpenRouter API error:', response.status, errorText);
-      return res.status(502).json({ error: \`OpenRouter API error: \${response.status}\
-`});
+      return res.status(502).json({ error: `OpenRouter API error: ${response.status}` });
     }
 
     const data = await response.json();
@@ -172,8 +171,7 @@ Return ONLY valid JSON in this exact structure:
     try {
       parsed = JSON.parse(generatedText);
     } catch {
-      // Try to extract JSON from markdown code block
-      const jsonMatch = generatedText.match(/\`\`\`json?\s*([\s\S]*?)\`\`\`/);
+      const jsonMatch = generatedText.match(/```json?\s*([\s\S]*?)\`\`\`/);
       if (jsonMatch) {
         parsed = JSON.parse(jsonMatch[1]);
       } else {
@@ -182,7 +180,7 @@ Return ONLY valid JSON in this exact structure:
     }
 
     const questions = (parsed.questions || []).map((q, i) => ({
-      id: \`gen-q-\${i + 1}\`,
+      id: `gen-q-${i + 1}`,
       ordinal: i + 1,
       type: q.type || 'mcq',
       prompt: q.prompt || '',
@@ -198,7 +196,6 @@ Return ONLY valid JSON in this exact structure:
     return res.status(200).json({
       questions,
       generatedAt: Date.now(),
-      sourcePdf: cachedText.filename,
       model: OPENROUTER_MODEL
     });
 
@@ -206,4 +203,4 @@ Return ONLY valid JSON in this exact structure:
     console.error('Generate questions error:', error);
     return res.status(500).json({ error: error.message || 'Internal server error' });
   }
-}
+};
