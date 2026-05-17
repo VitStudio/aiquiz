@@ -1,0 +1,14 @@
+{
+  "name": "ai-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static PDF quiz builder with Vercel serverless API functions",
+  "scripts": {
+    "start": "node server.js",
+    "verify:deploy-readiness": "node scripts/verify-vercel-deploy-readiness.js",
+    "verify:pdf-parser": "node scripts/verify-pdf-parser.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}

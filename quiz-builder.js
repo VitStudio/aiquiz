@@ -2,7 +2,7 @@
 const BUILDER_STORAGE_KEY = 'pdf_quiz_builder_quizzes';
 const BUILDER_SESSION_KEY = 'pdf_quiz_builder_session';
 const API_BASE = '/api'; // Vercel serverless path
-const MAX_PDF_UPLOAD_BYTES = 120 * 1024 * 1024;
+const MAX_PDF_UPLOAD_BYTES = 4 * 1024 * 1024;
 
 // ─── STATE ───
 const state = {
@@ -102,7 +102,7 @@ function handleFileSelect(file) {
     return;
   }
   if (file.size > MAX_PDF_UPLOAD_BYTES) {
-    getModal().alert({ title: 'File qu\u00e1 l\u1edbn', message: 'File PDF t\u1ed1i \u0111a 120MB.' });
+    getModal().alert({ title: 'File qu\u00e1 l\u1edbn', message: 'File PDF t\u1ed1i \u0111a 4MB khi deploy tr\u00ean Vercel.' });
     return;
   }
   state.pdfFile = file;
@@ -124,7 +124,7 @@ async function generateQuestions() {
       const response = await fetch(API_BASE + '/parse-pdf', {
         method: 'POST',
         headers: { 
-          'Content-Type': 'application/pdf',
+          'Content-Type': 'application/octet-stream',
           'X-Filename': encodeURIComponent(state.pdfFile.name)
         },
         body: state.pdfFile

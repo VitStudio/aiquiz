@@ -13,7 +13,7 @@
 | `quiz-player.html` + `quiz-player.js` | Trang làm bài trắc nghiệm |
 | `api/parse-pdf.js` | Serverless: nhận PDF → trích xuất văn bản |
 | `api/generate-questions.js` | Serverless: gửi text → OpenRouter AI → nhận câu hỏi |
-| `api/package.json` | Dependencies (`pdf-parse`, using bundled PDF.js for page parsing) |
+| `package.json` | Root dependencies for Vercel Functions (`pdf-parse`, using bundled PDF.js for page parsing) |
 
 ---
 
@@ -91,7 +91,15 @@ Model: `openai/gpt-4o`, `gpt-4o-mini`, `anthropic/claude-3.5-sonnet`, `google/ge
 
 URL: `https://REPO_NAME.vercel.app/quiz-builder.html`
 
-Upload PDF → cấu hình → click "Tạo câu hỏi":
+Local checks before deploy:
+```bash
+npm run verify:deploy-readiness
+npm run verify:pdf-parser
+```
+
+Dependency note: Vercel installs from the project root, so root `package.json` contains the function dependencies. The existing `api/package.json` is kept for the local API folder workflow.
+
+Upload PDF → cấu hình → click "Tạo câu hỏi" (PDF tối đa 4MB trên Vercel):
 - Loading "Đang tải lên và phân tích PDF..." → parse thành công
 - Loading "AI đang tạo câu hỏi..." → OpenRouter thành công
 - Vào mock → kiểm tra API key hoặc Vercel logs
@@ -123,6 +131,16 @@ Fallback tự động. Kiểm tra:
 2. OpenRouter còn credit?
 3. Console (F12) → có dòng "Server generation failed"?
 
+### Vercel CLI báo token không hợp lệ
+Chạy lại đăng nhập rồi kiểm tra build:
+
+```bash
+vercel login
+npx vercel@latest build --yes
+```
+
+Nếu build pass, deploy lại qua Git push hoặc Vercel Dashboard.
+
 ### Đổi model
 **Vercel Dashboard → Settings → Environment Variables** → sửa OPENROUTER_MODEL → Redeploy.
 
@@ -147,7 +165,7 @@ Fallback tự động. Kiểm tra:
 ├── api/
 │   ├── parse-pdf.js         # POST /api/parse-pdf
 │   ├── generate-questions.js # POST /api/generate-questions
-│   └── package.json
+├── package.json             # Vercel Function dependencies
 ├── pdf-quiz-builder-spec.md # Spec
 └── README.md
 ```

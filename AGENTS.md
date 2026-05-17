@@ -5,7 +5,7 @@
 This repository is a static quiz web app with small Node/Vercel API functions.
 
 - Root HTML/CSS/JS files are the browser UI: `index.html`, `app.js`, `styles.css`, `quiz-builder.html`, `quiz-builder.js`, `quiz-builder.css`, `quiz-player.html`, and `quiz-player.js`.
-- `api/` contains serverless handlers, including `parse-pdf.js` and `generate-questions.js`, plus `api/package.json` for API dependencies.
+- `api/` contains serverless handlers, including `parse-pdf.js` and `generate-questions.js`; root `package.json` owns dependencies used by Vercel Functions.
 - `data/` stores quiz source markdown and generated JSON under `data/generated/`.
 - `scripts/` contains utility and verification scripts, including `verify-pdf-parser.js`.
 - `admin/` contains the lightweight admin page.
@@ -16,7 +16,8 @@ This repository is a static quiz web app with small Node/Vercel API functions.
 - `node server.js` starts the local static/API server on `http://localhost:3000`.
 - `.\start-server.ps1` starts the same server from PowerShell.
 - `cd api; npm install` installs API dependencies when `node_modules/` is missing.
-- `node scripts\verify-pdf-parser.js` runs deterministic PDF parser verification, including mixed image/table PDFs, 50-page parsing, image-only handling, and a 100MB-plus upload buffer.
+- `npm run verify:deploy-readiness` checks Vercel-specific deployment constraints, including invalid `builds` config, dependency placement, upload caps, and response caps.
+- `node scripts\verify-pdf-parser.js` runs deterministic PDF parser verification, including mixed image/table PDFs, 50-page parsing, image-only handling, and Vercel-safe upload size rejection.
 - `node --check api\parse-pdf.js` checks JavaScript syntax for a changed file. Use the same pattern for other JS files.
 
 There is no central build step or `npm test` script at the repo root.

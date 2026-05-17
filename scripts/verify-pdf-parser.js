@@ -106,8 +106,22 @@ async function postPdf(buffer, filename = 'fixture.pdf') {
   const req = Readable.from([buffer]);
   req.method = 'POST';
   req.headers = {
-    'content-type': 'application/pdf',
+    'content-type': 'application/octet-stream',
     'x-filename': filename
+  };
+  const res = mockResponse();
+  await parsePdfHandler(req, res);
+  return res;
+}
+
+async function postParsedPdfBody(buffer, filename = 'fixture.pdf') {
+  const req = {
+    method: 'POST',
+    headers: {
+      'content-type': 'application/octet-stream',
+      'x-filename': filename
+    },
+    body: buffer
   };
   const res = mockResponse();
   await parsePdfHandler(req, res);
@@ -127,6 +141,26 @@ async function run() {
   assert(mixed.body.metadata.tableLikePages.length >= 1, 'mixed-layout should detect table-like rows');
   assert(mixed.body.fullText.includes('Page 1 physiology text'), 'mixed-layout should extract text');
 
+  const parsedBody = await postParsedPdfBody(mixedPdf, 'vercel-buffer-body.pdf');
+  assert(parsedBody.statusCode === 200, `vercel-buffer-body status ${parsedBody.statusCode}`);
+  assert(parsedBody.body.pages.length === 3, 'vercel-buffer-body should support parsed Buffer request bodies');
+
+  const cappedResult = parsePdfHandler.limitExtractedText({
+    totalPages: 2,
+    parsedPages: 2,
+    fullText: 'unused',
+    pages: [
+      { pageNumber: 1, text: 'a'.repeat(80), charCount: 80, imageCount: 0, hasImages: false, hasTables: false },
+      { pageNumber: 2, text: 'b'.repeat(80), charCount: 80, imageCount: 0, hasImages: false, hasTables: false }
+    ],
+    metadata: { extractableChars: 160, imageCount: 0, tableLikePages: [], truncated: false },
+    warnings: []
+  }, 100);
+  assert(cappedResult.metadata.responseTextTruncated === true, 'response text cap should mark truncation');
+  assert(cappedResult.pages[0].text.length === 80, 'response cap should keep page 1 text');
+  assert(cappedResult.pages[1].text.length === 20, 'response cap should trim page 2 text');
+  assert(cappedResult.fullText.includes('--- Page 2 ---'), 'response cap should rebuild fullText from capped pages');
+
   const fiftyPagePdf = buildPdf(50);
   const fifty = await postPdf(fiftyPagePdf, 'fifty-pages.pdf');
   assert(fifty.statusCode === 200, `fifty-pages status ${fifty.statusCode}`);
@@ -140,12 +174,11 @@ async function run() {
   assert(/OCR/.test(imageOnly.body.detail), 'image-only should explain OCR requirement');
 
   const baseLargePdf = buildPdf(2, { withImages: true });
-  const targetSize = 101 * 1024 * 1024;
+  const targetSize = 5 * 1024 * 1024;
   const largePdf = Buffer.concat([baseLargePdf, Buffer.alloc(targetSize - baseLargePdf.length, 0x20)]);
-  const large = await postPdf(largePdf, 'large-101mb.pdf');
-  assert(largePdf.length > 100 * 1024 * 1024, 'large fixture should be over 100MB');
-  assert(large.statusCode === 200, `large-101mb status ${large.statusCode}`);
-  assert(large.body.pages.length === 2, 'large-101mb should parse selectable text');
+  const large = await postPdf(largePdf, 'large-5mb.pdf');
+  assert(largePdf.length > 4 * 1024 * 1024, 'large fixture should be over the Vercel-safe 4MB app limit');
+  assert(large.statusCode === 413, `large-5mb status ${large.statusCode}`);
 
   let capturedAiRequest = null;
   const originalFetch = global.fetch;
@@ -204,6 +237,8 @@ async function run() {
       images: mixed.body.metadata.imageCount,
       tableLikePages: mixed.body.metadata.tableLikePages
     },
+    parsedBufferBodyStatus: parsedBody.statusCode,
+    responseTextCap: cappedResult.metadata.responseTextTruncated,
     fiftyPage: {
       totalPages: fifty.body.totalPages,
       parsedPages: fifty.body.parsedPages

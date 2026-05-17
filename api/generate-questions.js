@@ -7,6 +7,18 @@ const OPENROUTER_MODEL = process.env.OPENROUTER_MODEL || 'openai/gpt-4o';
 const MAX_SOURCE_CHARS = 120000;
 const MAX_SOURCE_PAGES = 50;
 
+function getOpenRouterReferer() {
+  if (!process.env.VERCEL_URL) return 'https://quiz-builder.vercel.app';
+  if (/^https?:\/\//.test(process.env.VERCEL_URL)) return process.env.VERCEL_URL;
+  return `https://${process.env.VERCEL_URL}`;
+}
+
+function parseRequestBody(body) {
+  if (Buffer.isBuffer(body)) return JSON.parse(body.toString('utf8') || '{}');
+  if (typeof body === 'string') return JSON.parse(body || '{}');
+  return body || {};
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
@@ -21,6 +33,7 @@ module.exports = async function handler(req, res) {
   }
 
   try {
+    const body = parseRequestBody(req.body);
     const { 
       fullText, 
       pages = [], 
@@ -30,7 +43,7 @@ module.exports = async function handler(req, res) {
       language = 'auto', 
       pageRange = '', 
       topicContext = '' 
-    } = req.body;
+    } = body;
 
     if (!fullText && pages.length === 0) {
       return res.status(400).json({ error: 'Source text is required' });
@@ -147,7 +160,7 @@ Return ONLY valid JSON in this exact structure:
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
-        'HTTP-Referer': process.env.VERCEL_URL || 'https://quiz-builder.vercel.app',
+        'HTTP-Referer': getOpenRouterReferer(),
         'X-Title': 'PDF Quiz Builder'
       },
       body: JSON.stringify({
@@ -213,3 +226,5 @@ Return ONLY valid JSON in this exact structure:
     return res.status(500).json({ error: error.message || 'Internal server error' });
   }
 };
+module.exports.getOpenRouterReferer = getOpenRouterReferer;
+module.exports.parseRequestBody = parseRequestBody;

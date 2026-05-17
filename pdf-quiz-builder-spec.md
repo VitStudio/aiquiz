@@ -52,7 +52,7 @@ A standalone feature that allows users to upload a PDF document and automaticall
 - Drag-and-drop file upload area (also click-to-browse).
 - Accepts .pdf files only.
 - Shows file name, size, and page count after upload.
-- Validates file size (max: 120MB).
+- Validates file size (max: 4MB on Vercel because Vercel Functions reject request bodies over 4.5MB).
 - Uploads file to /api/parse-pdf Vercel function.
 
 ### Step 2: Configure
@@ -164,9 +164,10 @@ Separate from existing quizv2.html with:
 
 ### POST /api/parse-pdf
 
-- Accepts raw application/pdf upload (max 120MB).
+- Accepts PDF bytes as application/octet-stream upload (max 4MB on Vercel because Vercel Functions reject request bodies over 4.5MB).
 - Uses PDF.js page-by-page extraction through the bundled pdf-parse dependency.
 - Detects image-heavy pages and table-like layouts; OCR is reported as required for image-only PDFs.
+- Truncates returned extracted text to 120,000 characters to stay below Vercel Function response limits; the AI generation endpoint applies the same source cap.
 - Returns: pages[], totalPages, parsedPages, fullText, filename, metadata, warnings.
 - Large PDFs: processes up to the first 50 pages per request and reports truncation when the PDF is longer.
 

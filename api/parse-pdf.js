@@ -1,7 +1,8 @@
 const pdfjs = require('pdf-parse/lib/pdf.js/v2.0.550/build/pdf.js');
 
-const MAX_FILE_BYTES = 120 * 1024 * 1024;
+const MAX_FILE_BYTES = 4 * 1024 * 1024;
 const MAX_PAGES_TO_PARSE = 50;
+const MAX_RESPONSE_TEXT_CHARS = 120000;
 const MIN_EXTRACTABLE_CHARS = 20;
 
 pdfjs.disableWorker = true;
@@ -33,6 +34,25 @@ function readStream(stream, maxBytes = MAX_FILE_BYTES) {
   });
 }
 
+async function readPdfBody(req) {
+  if (Buffer.isBuffer(req.body)) {
+    if (req.body.length > MAX_FILE_BYTES) {
+      throw new Error(`PDF is too large. Maximum supported size is ${Math.round(MAX_FILE_BYTES / 1024 / 1024)}MB.`);
+    }
+    return req.body;
+  }
+
+  if (typeof req.body === 'string') {
+    const buffer = Buffer.from(req.body);
+    if (buffer.length > MAX_FILE_BYTES) {
+      throw new Error(`PDF is too large. Maximum supported size is ${Math.round(MAX_FILE_BYTES / 1024 / 1024)}MB.`);
+    }
+    return buffer;
+  }
+
+  return readStream(req);
+}
+
 function normalizeSpaces(value) {
   return value.replace(/[ \t]+/g, ' ').replace(/\s+\n/g, '\n').trim();
 }
@@ -44,6 +64,51 @@ function decodeHeaderValue(value, fallback) {
   } catch {
     return value;
   }
+}
+
+function buildFullText(pages) {
+  return pages
+    .filter((page) => page.text)
+    .map((page) => `--- Page ${page.pageNumber} ---\n${page.text}`)
+    .join('\n\n');
+}
+
+function limitExtractedText(result, maxChars = MAX_RESPONSE_TEXT_CHARS) {
+  let remaining = maxChars;
+  let truncated = false;
+  const pages = result.pages.map((page) => {
+    if (remaining <= 0) {
+      truncated = truncated || page.text.length > 0;
+      return { ...page, text: '', responseTruncated: page.text.length > 0 };
+    }
+
+    if (page.text.length > remaining) {
+      truncated = true;
+      const text = page.text.slice(0, remaining);
+      remaining = 0;
+      return { ...page, text, charCount: text.length, responseTruncated: true };
+    }
+
+    remaining -= page.text.length;
+    return page;
+  });
+
+  if (!truncated) return result;
+
+  return {
+    ...result,
+    fullText: buildFullText(pages),
+    pages,
+    metadata: {
+      ...result.metadata,
+      responseTextChars: maxChars,
+      responseTextTruncated: true
+    },
+    warnings: [
+      ...result.warnings,
+      `Extracted text was truncated to ${maxChars} characters to stay within Vercel Function response limits.`
+    ]
+  };
 }
 
 function sortTextItemsIntoLines(items) {
@@ -159,10 +224,7 @@ async function parsePdfBuffer(buffer) {
     warnings.push(`Only the first ${MAX_PAGES_TO_PARSE} pages were parsed from this ${totalPages}-page PDF.`);
   }
 
-  const fullText = pages
-    .filter((page) => page.text)
-    .map((page) => `--- Page ${page.pageNumber} ---\n${page.text}`)
-    .join('\n\n');
+  const fullText = buildFullText(pages);
   const extractableChars = pages.reduce((sum, page) => sum + page.charCount, 0);
   const imageCount = pages.reduce((sum, page) => sum + page.imageCount, 0);
   const tableLikePages = pages.filter((page) => page.hasTables).map((page) => page.pageNumber);
@@ -181,6 +243,8 @@ async function parsePdfBuffer(buffer) {
     pages,
     metadata: {
       extractableChars,
+      responseTextChars: fullText.length,
+      responseTextTruncated: false,
       imageCount,
       tableLikePages,
       truncated: totalPages > MAX_PAGES_TO_PARSE
@@ -204,13 +268,13 @@ const handler = async (req, res) => {
   }
 
   try {
-    const buffer = await readStream(req);
+    const buffer = await readPdfBody(req);
 
     if (!buffer || buffer.length === 0) {
       return res.status(400).json({ error: 'No PDF content provided' });
     }
 
-    const result = await parsePdfBuffer(buffer);
+    const result = limitExtractedText(await parsePdfBuffer(buffer));
 
     if (result.metadata.extractableChars < MIN_EXTRACTABLE_CHARS) {
       return res.status(422).json({
@@ -237,8 +301,12 @@ const handler = async (req, res) => {
       message: `Successfully extracted ${result.metadata.extractableChars} characters from ${result.parsedPages} page(s).`
     });
   } catch (error) {
-    console.error('PDF parse error:', error);
     const status = /too large/i.test(error.message) ? 413 : 500;
+    if (status === 413) {
+      console.warn('PDF upload rejected:', error.message);
+    } else {
+      console.error('PDF parse error:', error);
+    }
     return res.status(status).json({
       error: status === 413 ? 'PDF file is too large' : 'Failed to parse PDF',
       details: error.message
@@ -251,11 +319,13 @@ module.exports.parsePdfBuffer = parsePdfBuffer;
 module.exports.constants = {
   MAX_FILE_BYTES,
   MAX_PAGES_TO_PARSE,
+  MAX_RESPONSE_TEXT_CHARS,
   MIN_EXTRACTABLE_CHARS
 };
+module.exports.readPdfBody = readPdfBody;
+module.exports.limitExtractedText = limitExtractedText;
 module.exports.config = {
   api: {
-    bodyParser: false,
-    responseLimit: false
+    bodyParser: false
   }
 };
