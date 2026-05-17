@@ -52,7 +52,7 @@ A standalone feature that allows users to upload a PDF document and automaticall
 - Drag-and-drop file upload area (also click-to-browse).
 - Accepts .pdf files only.
 - Shows file name, size, and page count after upload.
-- Validates file size (max: 20MB).
+- Validates file size (max: 120MB).
 - Uploads file to /api/parse-pdf Vercel function.
 
 ### Step 2: Configure
@@ -164,12 +164,11 @@ Separate from existing quizv2.html with:
 
 ### POST /api/parse-pdf
 
-- Accepts multipart/form-data with PDF file (max 20MB).
-- Uses pdf-parse to extract text content.
-- Optionally extracts images.
-- Caches extracted text server-side (Vercel KV or session token).
-- Returns: pages[], totalPages, images[], filename, sessionId.
-- Large PDFs: processed page by page, cached server-side.
+- Accepts raw application/pdf upload (max 120MB).
+- Uses PDF.js page-by-page extraction through the bundled pdf-parse dependency.
+- Detects image-heavy pages and table-like layouts; OCR is reported as required for image-only PDFs.
+- Returns: pages[], totalPages, parsedPages, fullText, filename, metadata, warnings.
+- Large PDFs: processes up to the first 50 pages per request and reports truncation when the PDF is longer.
 
 ### POST /api/generate-questions
 
@@ -203,8 +202,8 @@ Separate from existing quizv2.html with:
 | Edge Case | Handling |
 |-----------|----------|
 | Empty PDF | Error: "No extractable text found." |
-| Scanned PDF (image-only) | Warning: "OCR not supported yet." |
-| Very large PDF (100+ pages) | Page-by-page extraction, ask user which pages |
+| Scanned PDF (image-only) | Error: "No extractable text found"; detail explains OCR is required |
+| Very large PDF (100+ pages) | Page-by-page extraction of first 50 pages, warning reports truncation |
 | AI generation fails | Retry option with adjustable parameters |
 | Corrupted JSON response | Validate server-side, retry with stricter prompt |
 | Browser crash | Auto-save to localStorage on each edit |

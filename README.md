@@ -13,7 +13,7 @@
 | `quiz-player.html` + `quiz-player.js` | Trang làm bài trắc nghiệm |
 | `api/parse-pdf.js` | Serverless: nhận PDF → trích xuất văn bản |
 | `api/generate-questions.js` | Serverless: gửi text → OpenRouter AI → nhận câu hỏi |
-| `api/package.json` | Dependencies (`pdf-parse`) |
+| `api/package.json` | Dependencies (`pdf-parse`, using bundled PDF.js for page parsing) |
 
 ---
 
@@ -43,7 +43,7 @@ Cần deploy lên Vercel + OpenRouter API key. App gửi PDF lên server → par
 
 ```
 Upload PDF → Click "Tạo câu hỏi"
-  → POST /api/parse-pdf → pdf-parse trích xuất text
+  → POST /api/parse-pdf → PDF.js trích xuất text theo từng trang
     → POST /api/generate-questions (text + config)
       → OpenRouter (GPT-4o / Claude / Gemini) tạo câu hỏi
         → Nhận JSON → Vào Editor

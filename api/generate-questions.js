@@ -4,6 +4,8 @@
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const OPENROUTER_MODEL = process.env.OPENROUTER_MODEL || 'openai/gpt-4o';
+const MAX_SOURCE_CHARS = 120000;
+const MAX_SOURCE_PAGES = 50;
 
 module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -34,24 +36,31 @@ module.exports = async function handler(req, res) {
       return res.status(400).json({ error: 'Source text is required' });
     }
 
-    let textContent = fullText || pages.map(p => p.text).join('\n\n');
+    let selectedPages = Array.isArray(pages) ? pages.slice(0, MAX_SOURCE_PAGES) : [];
+    let textContent = selectedPages.length > 0
+      ? selectedPages
+          .filter(p => p && p.text)
+          .map(p => `--- Page ${p.pageNumber || '?'} ---\n${p.text}`)
+          .join('\n\n')
+      : (fullText || '');
 
     // Apply page range filter if specified
-    if (pageRange && pages.length > 0) {
+    if (pageRange && selectedPages.length > 0) {
       const match = pageRange.match(/^(\d+)\s*-\s*(\d+)$/);
       if (match) {
         const start = parseInt(match[1]);
         const end = parseInt(match[2]);
-        textContent = pages
+        textContent = selectedPages
           .filter(p => p.pageNumber >= start && p.pageNumber <= end)
+          .slice(0, MAX_SOURCE_PAGES)
           .map(p => p.text)
           .join('\n\n');
       }
     }
 
     // Truncate if too long (safe limit for context window)
-    if (textContent.length > 60000) {
-      textContent = textContent.slice(0, 60000) + '\n\n[...truncated]';
+    if (textContent.length > MAX_SOURCE_CHARS) {
+      textContent = textContent.slice(0, MAX_SOURCE_CHARS) + '\n\n[...truncated]';
     }
 
     // Build the prompt for OpenRouter
@@ -148,7 +157,7 @@ Return ONLY valid JSON in this exact structure:
           { role: 'user', content: prompt }
         ],
         temperature: 0.7,
-        max_tokens: 8192,
+        max_tokens: 16384,
         response_format: { type: 'json_object' }
       })
     });

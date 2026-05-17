@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ],
+  "functions": {
+    "api/parse-pdf.js": {
+      "maxDuration": 60
+    },
+    "api/generate-questions.js": {
+      "maxDuration": 60
+    }
+  },
+  "builds": [
+    { "src": "api/*.js", "use": "@vercel/node" },
+    { "src": "*.{html,js,css,json}", "use": "@vercel/static" }
+  ]
+}

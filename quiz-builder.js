@@ -2,6 +2,7 @@
 const BUILDER_STORAGE_KEY = 'pdf_quiz_builder_quizzes';
 const BUILDER_SESSION_KEY = 'pdf_quiz_builder_session';
 const API_BASE = '/api'; // Vercel serverless path
+const MAX_PDF_UPLOAD_BYTES = 120 * 1024 * 1024;
 
 // ─── STATE ───
 const state = {
@@ -100,8 +101,8 @@ function handleFileSelect(file) {
     getModal().alert({ title: 'L\u1ed7i', message: 'Vui l\u00f2ng ch\u1ecdn file PDF.' });
     return;
   }
-  if (file.size > 20 * 1024 * 1024) {
-    getModal().alert({ title: 'File qu\u00e1 l\u1edbn', message: 'File PDF t\u1ed1i \u0111a 20MB.' });
+  if (file.size > MAX_PDF_UPLOAD_BYTES) {
+    getModal().alert({ title: 'File qu\u00e1 l\u1edbn', message: 'File PDF t\u1ed1i \u0111a 120MB.' });
     return;
   }
   state.pdfFile = file;
@@ -124,7 +125,7 @@ async function generateQuestions() {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/pdf',
-          'X-Filename': state.pdfFile.name 
+          'X-Filename': encodeURIComponent(state.pdfFile.name)
         },
         body: state.pdfFile
       });
@@ -138,7 +139,10 @@ async function generateQuestions() {
       state.pdfContent = {
         fullText: result.fullText,
         pages: result.pages || [],
-        totalPages: result.totalPages || 0
+        totalPages: result.totalPages || 0,
+        parsedPages: result.parsedPages || (result.pages || []).length,
+        metadata: result.metadata || {},
+        warnings: result.warnings || []
       };
     } catch (parseError) {
       console.warn('PDF parse failed (server not available?), using mock:', parseError);
